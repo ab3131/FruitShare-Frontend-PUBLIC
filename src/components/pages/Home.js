@@ -7,13 +7,18 @@ function Home () {
     return (
         <>
             <div className='bodyContainer'>
-                <div className='leftColumn'>
-                    <h2>We don't let any fruits go to waste!</h2>
-                    <h4>Hi there! We are two high schoolers with a unique idea to improve our community. Throughout our lives, we have noticed that many homeowners have fruit trees that produce high volumes of fruit that either go unpicked or fall to the ground and go bad. Our solution to this issue is Fruit Distribution; without free service, homeowners with a surplus of fruits can register to have their fruit picked and keep a portion for themselves. The rest is donated to food-realted organizations and put to good use. We aim to take fresh, tasty fruit that would otherwise get wasted and give it to communities that need it.</h4>
+                <div className='columnLeft'>
+                    <h1>We don't let any fruits go to waste</h1>
+                    <h4>Join our mission to link homeowners with a surpluss of fruits to communities and organizations that could benefit from extra food. 
+                        By allowing our volunteers to come to your house and collect unpicked fruits, feel the satisfaction of knowing that your own garden 
+                        is a source of food for hundreds of other people. </h4>
+                    
+                    <button className='registerButton'>Donate</button>
+                    <button className='contactButton'>Contact</button>
                 </div>
                 
-                <div className='rightColumn'>
-                    <img src = {fpfi} alt="Cool Image"></img>
+                <div className='columnRight'>
+                    <img className="mainImage" src = {fpfi} alt="Cool Image"></img>
                 </div>
             </div>
         </>

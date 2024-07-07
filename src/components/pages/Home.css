@@ -1,13 +1,89 @@
+h1 {
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 2.5rem;   
+}
+
+h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(83, 83, 83);
+    font-size: 1.3rem;
+}
+
 .bodyContainer {
-    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin:0 auto;
+    padding-left: 3%;
+    padding-top: 3%;
+
+    /* border: 1px solid black; */
+    width: 80%;
 }
 
-.leftColumn {
-    Width: 50%;
-    justify-content: left;
-    align-items: left;
+.columnLeft {
+    flex: 50%;
+    height: 60%;
+    align-self: center;
+    margin-left: auto;
+    margin-top: 5%;
+
+    horizontal-align: center;
 }
 
-.rightColumn {
+.columnRight {
+    flex: 50%;
+    width: 50px;
+    height: auto;
+    margin: 0 auto;
+    padding: 10px;
+    position: relative;
+    left: 10%;
 
+    horizontal-align: center;
+
+    /* border: 1px solid black; */
+}
+
+.mainImage {
+    max-width: 70%;
+    height: auto; 
+    margin: none;
+    padding: none;
+}
+
+.registerButton {
+    font-weight: bold;
+    border-radius: 10px;
+    width: 18%;
+    padding: 2px;
+    margin-top: 3%;
+    margin-right: 3%;
+    
+    background-color: #5cbc33;
+    color: white;
+    border: none;
+}
+
+.registerButton:hover {
+    border: none;
+    background-color: #3d8e1a;
+    color: white;
+}
+
+.contactButton {
+    font-weight: bold;
+    border-radius: 10px;
+    width: 18%;
+    padding: 2px;
+    margin-top: 3%;
+    margin-right: 3%;
+    
+    background-color: white;
+    color: black;
+    border: 1px solid  lightgray;
+}
+
+.contactButton:hover {
+    border: 1px solid black;
 }
