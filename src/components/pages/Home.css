@@ -1,0 +1,13 @@
+.bodyContainer {
+    width: 100%;
+}
+
+.leftColumn {
+    Width: 50%;
+    justify-content: left;
+    align-items: left;
+}
+
+.rightColumn {
+
+}
