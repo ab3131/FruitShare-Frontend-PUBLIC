@@ -19,6 +19,11 @@ function Menu() {
                         </Link>
                     </li>
                     <li className='menu-item'>
+                        <Link to='/Homeowners' className='menu-links'>
+                            Homeowners
+                        </Link>
+                    </li>
+                    <li className='menu-item'>
                         <Link to='/Donations' className='menu-links'>
                             My Donations
                         </Link>
