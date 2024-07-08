@@ -30,7 +30,7 @@ function Donations() {
                         <form className='popupContainer'>
                           <>
                           <div className='columnContainer'>
-                              <center><h2>Enter your Information</h2></center>
+                              <center><h2>Thanks for signing up!</h2></center>
                               <div className='columnLeft2'>
                               <label>
                                 Your Name:{"\t"}

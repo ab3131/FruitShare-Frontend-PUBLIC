@@ -2,6 +2,14 @@ Input {
     margin-bottom: 15px;
 }
 
+h2 {
+    width: 80%;
+    font-weight: bold;
+
+    padding: none;
+    margin: none;
+}
+
 .popupContainer {
     display: flex;
     width: 60%;
