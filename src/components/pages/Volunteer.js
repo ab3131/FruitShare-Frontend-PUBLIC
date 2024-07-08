@@ -1,10 +1,13 @@
 import React from 'react'
-import '../../App.css'
+import './Volunteer.css'
 
 function Volunteer() {
   return (
     <>
-        Volunteer Page
+        <div className="contentContainer">
+          <h2>If you are intereted in volunteering for our organization, contact us at:</h2>
+          <h4>aditya2008jha@gmail.com</h4>
+        </div>
     </>
   )
 }

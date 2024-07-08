@@ -10,13 +10,35 @@ h2 {
     margin: none;
 }
 
+@keyframes flashyBorder {
+    0% {
+      border-color: #78ff81;
+    }
+    25% {
+      border-color: #61fe6c;
+    }
+    50% {
+      border-color: #47ff53;
+    }
+    75% {
+      border-color: #61fe6c;
+    }
+    100% {
+      border-color: #78ff81;
+    }
+  }
+
 .popupContainer {
     display: flex;
     width: 60%;
     margin: auto;
 
     border-radius: 5px;
+    border: 3px solid;
+    animation: flashyBorder 2s infinite;
 
+    background-color: white;
+    opacity: 100%;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
   
@@ -61,3 +83,11 @@ form {
 .buttons button, .buttons .variant1 {
     margin: 0 10px;
 } 
+
+.myDonationsBodyContent {
+    width: 85%;
+    margin: auto;
+    padding: 5%;
+    justify-content: center;
+    align-items: center;
+}

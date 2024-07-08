@@ -1,8 +1,9 @@
 import React from 'react'
-import { useState } from 'react';
+import { useState, useEffect} from 'react';
 import '../pages/Donations.css'
 import Button from '../Button'
 import Popup from 'reactjs-popup';
+import { Link } from 'react-router-dom';
 
 function Donations() {
   const [ownerName, setOwnerName] = useState("")
@@ -11,6 +12,8 @@ function Donations() {
   const [fruit, getFruit] = useState("")
   const [schedDay, getSchedDay] = useState("")
   const [schedTime, getSchedTime] = useState("")
+
+  const [isPopupOpen, setIsPopupOpen] = useState(false)
     
   const submitPickRequest = () => {
     //get values 
@@ -18,13 +21,27 @@ function Donations() {
     //confirmation notification
     return
   }
+
+  useEffect (() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has("request")) {
+      setIsPopupOpen(true);
+    }
+  }, []);
+
+  const closePopup = (close) => {
+    // Remove the "request" parameter from the URL
+    const url = new URL(window.location);
+    url.searchParams.delete("request");
+    window.history.replaceState(null, "", url.toString());
+    // Close the popup
+    close();
+  };
   
   return (
     <>
 
-        <Popup trigger=
-                {<button> Register to Have Your Fruits </button>} 
-                modal nested>
+        <Popup open={isPopupOpen} onClose={() => setIsPopupOpen(false)} modal nested>
                 {
                     close => (
                         <form className='popupContainer'>
@@ -62,12 +79,10 @@ function Donations() {
                               </div>
                         
                             <div className = 'buttons'>
-                                <Button className='variant1' onClick=
-                                    {() => close()}>
+                                <Button className='variant1' onClick={() => {submitPickRequest(); close(); }}>
                                         Submit Request
                                 </Button>
-                                <button className='variant2' onClick=
-                                    {() => close()}>
+                                <button className='variant2' onClick={() => closePopup(close)}>
                                         Cancel
                                 </button>
                                
@@ -77,6 +92,25 @@ function Donations() {
                     )
                 }
         </Popup>
+
+        <div className='myDonationsBodyContent'>
+          <h1>Current Donation Registrations</h1>
+          <h4>You have no ongoing registrations. Once you register for a fruit pick, relevant information will show up here</h4>
+          
+          <br></br>
+          <br></br>
+          <br></br>
+          <h1>Previous Donations</h1>
+          <h4>You have no previous donations. But you can register for one anytime!</h4>
+          
+          <br></br>
+          <br></br>
+          
+          <Link to='?request=new'>
+            <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
+          </Link>
+        </div>
+        
     </>
   )
 }

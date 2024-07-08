@@ -1,13 +1,16 @@
 .header {
-    width: 80%;
-    align-items: center;
+    width: 75%;
+    margin: auto;
+    margin-top: 5%;
+    padding: none;
+
     justify-content: center;
+    align-items: center;
 }
 
 .heady {
-    text-align: center;
-    margin: 5%;
+    text-align: left;
 }
 .firstStep{
-    width: 80%
+    width: 100%;
 }

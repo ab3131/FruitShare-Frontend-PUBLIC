@@ -13,7 +13,7 @@ function Home () {
                     <h1>We don't let any fruits go to waste</h1>
                     <h4>Join our mission to link homeowners with a surpluss of fruits to communities and organizations that could benefit from extra food. </h4>
                     
-                    <Link to='/Donations/?new'>
+                    <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate</Button>
                     </Link>
                     <Link to='/Homeowners'>
