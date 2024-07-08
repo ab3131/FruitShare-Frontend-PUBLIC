@@ -10,7 +10,7 @@ function Menu() {
         <nav className="menu">
             <div className="menu-container">
                 <Link to="/" className="menu-logo">
-                    Fruit Distribution
+                    Fruity Tooties
                 </Link>
                 <ul className='nav-menu'>
                     <li className='menu-item'>

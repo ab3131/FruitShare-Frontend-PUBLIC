@@ -1,39 +1,55 @@
-label {
-    margin-bottom: 10px; 
-    
-    border: 1px solid red;
+Input {
+    margin-bottom: 15px;
 }
 
 .popupContainer {
     display: flex;
-    align-items: center;
-    flex-direction: column;
     width: 60%;
-    height: 60%;
-
     margin: auto;
-    margin-top: -15%;
-    padding: none;
 
-    border: 1px solid black;
+    border-radius: 5px;
+
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+  
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-content: space-between;
+    padding: 20px;
+
 }
 
-.columnLeft {
-    width: 45%;
-    float: left;
-
-    margin: none;
-    padding: none;
-    
-    border: 1px solid blue;
+.columnContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 
-.columnRight {
-    width: 45%;
-    float: right;
+.columnLeft2 {
+    flex: 1;
+    margin: 10px;
+    width: fit-content;
+    width: 50%;
 
-    margin: none;
-    padding: none;
-    
-    border: 1px solid blue;
 }
+
+.columnRight2 {
+    flex: 1;
+    margin: 10px;
+    width: fit-content;
+    width: 50%;  
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.buttons button, .buttons .variant1 {
+    margin: 0 10px;
+} 

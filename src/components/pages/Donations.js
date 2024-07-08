@@ -1,60 +1,66 @@
 import React from 'react'
-import '../../App.css'
+import { useState } from 'react';
 import '../pages/Donations.css'
 import Button from '../Button'
 import Popup from 'reactjs-popup';
 
 function Donations() {
+  const [ownerName, setOwnerName] = useState("")
+  const [address, setAddress] = useState("")
+  const [phone, getPhone] = useState("")
+  const [fruit, getFruit] = useState("")
+  const [schedDay, getSchedDay] = useState("")
+  const [schedTime, getSchedTime] = useState("")
+    
   const submitPickRequest = () => {
     //get values 
-    
-    //interact with the api
+    //make api requests
+    //confirmation notification
     return
   }
-
   
   return (
     <>
 
         <Popup trigger=
-                {<button> Register to Have Your Fruits Picked </button>} 
+                {<button> Register to Have Your Fruits </button>} 
                 modal nested>
                 {
                     close => (
-                        
-                        <div className='newPost-popup'>
-                          
-                            <div className='popupContainer'>
-                              <div className='columnLeft'>
+                        <form className='popupContainer'>
+                          <>
+                          <div className='columnContainer'>
+                              <center><h2>Enter your Information</h2></center>
+                              <div className='columnLeft2'>
                               <label>
-                                Your Name:
-                                <input id= "homeownerName" name="homeownerName"type="text" />
+                                Your Name:{"\t"}
+                                <input id= "homeownerName" name={ownerName} onChange={(e) => setOwnerName(e.target.value)} type="text" />
                               </label>
                               <label>
-                                Enter your address:
-                                <input id="homeownerAddress" name = "homeownerAddress" type = "text"/>
+                                Enter your address:{"\t"}
+                                <input id="homeownerAddress" name = {address} onChange={(e) => setAddress(e.target.value)} type = "text"/>
                               </label>
                               <label>
-                                Phone Number:
-                                <input id= "homeownerPhone" name="homeownerPhone"type="text" />
-                              </label>
-                              </div>
-                              <div className='columnRight'>
-                              <label>
-                                Fruit Type:
-                                <input id= "fruitType" name="fruitType"type="text" />
-                              </label>
-                              <label>
-                                Enter a day for pickup:
-                                <input id="scheduledDay" name = "scheduledDay" type = "text"/>
-                              </label>
-                              <label>
-                                Enter a time for pickup:
-                                <input id="scheduledTime" name = "scheduledTime" type = "text"/>
+                                Phone Number:{"\t"}
+                                <input id= "homeownerPhone" name= {phone} onChange={(e) => getPhone(e.target.value)} type="text" />
                               </label>
                               </div>
+                              <div className='columnRight2'>
+                              <label>
+                                Fruit Type:{"\t"}
+                                <input id= "fruitType" name= {fruit} onChange={(e) => getFruit(e.target.value)} type="text" />
+                              </label>
+                              <label>
+                                Enter a day for pickup:{"\t"}
+                                <input id="scheduledDay" name = {schedDay} onChange={(e) => getSchedDay(e.target.value)} type = "text"/>
+                              </label>
+                              <label>
+                                Enter a time for pickup:{"\t"}
+                                <input id="scheduledTime" name = {schedTime} onChange={(e) => getSchedTime(e.target.value)} type = "text"/>
+                              </label>
+                              </div>
+                              </div>
                         
-                            </div>
                             <div className = 'buttons'>
                                 <Button className='variant1' onClick=
                                     {() => close()}>
@@ -66,7 +72,8 @@ function Donations() {
                                 </button>
                                
                             </div>
-                        </div>
+                          </>
+                        </form>
                     )
                 }
         </Popup>
