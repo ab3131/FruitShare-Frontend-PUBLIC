@@ -1,0 +1,39 @@
+label {
+    margin-bottom: 10px; 
+    
+    border: 1px solid red;
+}
+
+.popupContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 60%;
+    height: 60%;
+
+    margin: auto;
+    margin-top: -15%;
+    padding: none;
+
+    border: 1px solid black;
+}
+
+.columnLeft {
+    width: 45%;
+    float: left;
+
+    margin: none;
+    padding: none;
+    
+    border: 1px solid blue;
+}
+
+.columnRight {
+    width: 45%;
+    float: right;
+
+    margin: none;
+    padding: none;
+    
+    border: 1px solid blue;
+}

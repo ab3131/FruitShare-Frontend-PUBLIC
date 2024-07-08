@@ -2,6 +2,8 @@ import React from 'react'
 import '../../App.css'
 import './Home.css'
 import fpfi from '../images/fruitfestPlaceholder.png'
+import Button from '../Button'
+import { Link } from 'react-router-dom'
 
 function Home () {
     return (
@@ -13,8 +15,10 @@ function Home () {
                         By allowing our volunteers to come to your house and collect unpicked fruits, feel the satisfaction of knowing that your own garden 
                         is a source of food for hundreds of other people. </h4>
                     
-                    <button className='registerButton'>Donate</button>
-                    <button className='contactButton'>Contact</button>
+                    <Link to='/Donations/new'>
+                        <Button className='variant1'>Donate</Button>
+                    </Link>
+                    <Button className='variant2'>Contact</Button>
                 </div>
                 
                 <div className='columnRight'>
