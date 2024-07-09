@@ -14,3 +14,8 @@
 .firstStep{
     width: 100%;
 }
+.processinfo{
+    margin: auto;
+    padding: none;
+    max-width: 80%;
+}
