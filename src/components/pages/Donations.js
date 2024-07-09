@@ -3,6 +3,7 @@ import { useState, useEffect} from 'react';
 import '../pages/Donations.css'
 import Button from '../Button'
 import Popup from 'reactjs-popup';
+import {NotificationContainer, NotificationManager} from 'react-notifications';
 import { Link } from 'react-router-dom';
 
 function Donations() {
@@ -26,7 +27,7 @@ function Donations() {
 
   //add a new PickRequest
   const addRequest = (name, address, phone, fruit, schedDay, schedTime, currentDate, currentTime) => {
-
+    
     
   }
 
@@ -52,7 +53,6 @@ function Donations() {
   
   return (
     <>
-
         <Popup open={isPopupOpen} onClose={() => setIsPopupOpen(false)} modal nested>
                 {
                     close => (
