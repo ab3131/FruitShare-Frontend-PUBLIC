@@ -14,12 +14,24 @@ function Donations() {
   const [schedTime, getSchedTime] = useState("")
 
   const [isPopupOpen, setIsPopupOpen] = useState(false)
+
+  //get requests from API
+  const fetchRequests = () => {
+
+  }
+
+  useEffect(() => {
+    fetchRequests()
+  }, [])
+
+  //add a new PickRequest
+  const addRequest = (name, address, phone, fruit, schedDay, schedTime, currentDate, currentTime) => {
+
     
-  const submitPickRequest = () => {
-    //get values 
-    //make api requests
-    //confirmation notification
-    return
+  }
+
+  const deleteRequest = (id) => {
+
   }
 
   useEffect (() => {
@@ -79,7 +91,7 @@ function Donations() {
                               </div>
                         
                             <div className = 'buttons'>
-                                <Button className='variant1' onClick={() => {submitPickRequest(); close(); }}>
+                                <Button className='variant1' onClick={() => {addRequest(); close(); }}>
                                         Submit Request
                                 </Button>
                                 <button className='variant2' onClick={() => closePopup(close)}>
