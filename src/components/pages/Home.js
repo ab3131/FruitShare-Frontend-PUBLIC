@@ -45,7 +45,7 @@ function Home () {
                         
                     </div>
                     <div className = 'fruitStats'>
-                        <h2><CountUp end = {50} duration={5}></CountUp></h2>
+                        <h2><CountUp end = {50} duration={4}></CountUp></h2>
                         <h4 className = 'volunteerss'>lbs of fruit donated</h4>
                     </div>
                 </div>
