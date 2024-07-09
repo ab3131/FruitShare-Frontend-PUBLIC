@@ -133,5 +133,9 @@ h4 {
 }
 
 .himage{
-    max-width: 28%;
+    max-width: 32%;
+}
+.fimage{
+    
+    max-width: 25%;
 }

@@ -3,6 +3,7 @@ import '../../App.css'
 import './Home.css'
 import fpfi from '../images/fruitfestPlaceholder.png'
 import vsketch from '../images/volunteersketch.jpg'
+import fsketch from '../images/fruitsketch.jpg'
 import hsketch from '../images/homesketch.jpg'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
@@ -32,21 +33,21 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer Image"></img>
-                        
                         <h2><CountUp end = {2} duration={3} className = "vstats"></CountUp></h2>
-                        <h4 className = 'volunteerss'>volunteers</h4>
+                        <h4 className = 'volunteerss'>Volunteers</h4>
                         
 
                     </div>
                     <div className = 'homeownersStats'>
                         <img className="himage" src = {hsketch} alt="Home Image"></img>
                         <h2><CountUp end = {3} duration={3}></CountUp></h2>
-                        <h4 className = 'volunteerss'>homeowners</h4>
+                        <h4 className = 'volunteerss'>Homeowners</h4>
                         
                     </div>
                     <div className = 'fruitStats'>
+                        <img className="fimage" src = {fsketch} alt="Fruit Image"></img>
                         <h2><CountUp end = {50} duration={4}></CountUp></h2>
-                        <h4 className = 'volunteerss'>lbs of fruit donated</h4>
+                        <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
                 </div>
             </center>
