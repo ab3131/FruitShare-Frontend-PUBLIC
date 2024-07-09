@@ -14,12 +14,23 @@ function Donations() {
   const [schedTime, getSchedTime] = useState("")
 
   const [isPopupOpen, setIsPopupOpen] = useState(false)
+
+  //get requests from API
+  const fetchRequests = () => {
+
+  }
+
+  useEffect(() => {
+    fetchRequests()
+  }, [])
+
+  //add a new PickRequest
+  const addRequest = (name, address, phone, fruit, schedDay, schedTime, currentDate, currentTime) => {
+
+  }
+
+  const deleteRequest = (id) => {
     
-  const submitPickRequest = () => {
-    //get values 
-    //make api requests
-    //confirmation notification
-    return
   }
 
   useEffect (() => {
