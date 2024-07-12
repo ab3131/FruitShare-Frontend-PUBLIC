@@ -8,6 +8,8 @@ import hsketch from '../images/homesketch.jpg'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
 import CountUp from 'react-countup';
+import Card from 'react-bootstrap/Card';
+
 
 function Home () {
     return (
@@ -49,6 +51,37 @@ function Home () {
                         <h2><CountUp end = {50} duration={4}></CountUp></h2>
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
+                </div>
+            </center>
+            <br></br>
+            <br></br>
+            <br></br>
+            <center>
+                <div className = "blogs">
+                    
+                        <Card className = 'firstblog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>Get Started: Homeowners</Card.Title>
+                                <Card.Text>
+                                Do you want to sign up for Frooty Tooties? Click here to learn more:
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card>
+                        <Card className = 'secondblog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>Get Started: Volunteers</Card.Title>
+                                <Card.Text>
+                                Do you want to volunteer for Frooty Tooties? Click here to learn more:
+                                </Card.Text>
+                                <Link to='/Volunteer'>
+                                    <Button className="variant1">Read More</Button>
+                                </Link>
+                            </Card.Body>
+                        </Card>
+                    
                 </div>
             </center>
         </>
