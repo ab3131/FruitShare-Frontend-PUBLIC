@@ -8,6 +8,8 @@ import hsketch from '../images/homesketch.jpg'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
 import CountUp from 'react-countup';
+import Card from 'react-bootstrap/Card';
+
 
 function Home () {
     return (
@@ -51,6 +53,33 @@ function Home () {
                     </div>
                 </div>
             </center>
+            <br></br>
+            <br></br>
+            <br></br>
+            <div className = "blogs">
+                <center>
+                    <Card className = 'firstblog' style={{ width: '18rem' }}>
+                        <Card.Img variant="top" src={hsketch} />
+                        <Card.Body>
+                            <Card.Title>Get Started</Card.Title>
+                            <Card.Text>
+                            Do you want to sign up for Frooty Tooties? Click here to learn more:
+                            </Card.Text>
+                            <Button className="variant1">Read More</Button>
+                        </Card.Body>
+                    </Card>
+                    <Card className = 'secondblog' style={{ width: '18rem' }}>
+                        <Card.Img variant="top" src={vsketch} />
+                        <Card.Body>
+                            <Card.Title>Get Started</Card.Title>
+                            <Card.Text>
+                            Do you want to sign up for Frooty Tooties? Click here to learn more:
+                            </Card.Text>
+                            <Button className="variant1">Read More</Button>
+                        </Card.Body>
+                    </Card>
+                </center>
+            </div>
         </>
     )
 }

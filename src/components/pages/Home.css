@@ -138,3 +138,19 @@ h4 {
     
     max-width: 25%;
 }
+
+.firstblog {
+    flex: 15%;
+    margin: none;
+    padding:none;
+    justify-content: center;
+    align-items: center;
+    float: center;
+}
+.blogs{
+    flex: 50%;
+    margin: none;
+    padding:none;
+    justify-content: center;
+    align-items: center;
+}
