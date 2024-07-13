@@ -1,93 +1,80 @@
-Input {
-    margin-bottom: 15px;
-}
-
-h2 {
-    width: 80%;
-    font-weight: bold;
-
-    padding: none;
-    margin: none;
-}
-
-@keyframes flashyBorder {
-    0% {
-      border-color: #78ff81;
-    }
-    25% {
-      border-color: #61fe6c;
-    }
-    50% {
-      border-color: #47ff53;
-    }
-    75% {
-      border-color: #61fe6c;
-    }
-    100% {
-      border-color: #78ff81;
-    }
-  }
-
+/* popupContainer */
 .popupContainer {
-    display: flex;
-    width: 60%;
-    margin: auto;
-
-    border-radius: 5px;
-    border: 3px solid;
-    animation: flashyBorder 2s infinite;
-
-    background-color: white;
-    opacity: 100%;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-}
-  
-form {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    align-content: space-between;
-    padding: 20px;
-
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 0;
+  background-color: white;
+  overflow-x: hidden;
+  transition: width 0.5s ease-in-out;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.5);
+  padding: 20px;
+  z-index: 1000;
 }
 
+.popupContainer.open {
+  width: 40%;
+}
+
+/* mainContent */
+.mainContent {
+  width: 80%;
+  margin-top: 5%;
+  margin-left: 5%;
+  margin-right: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.5s ease-in-out;
+}
+
+.mainContent.shrink {
+  width: 60%;
+}
+
+/* columnContainer */
 .columnContainer {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
+  margin-top: 5%;
+  padding-left: 5%;
+  display: block;
+  width: 80%;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
 }
 
-.columnLeft2 {
-    flex: 1;
-    margin: 10px;
-    width: fit-content;
-    width: 50%;
-
+/* Labels and Inputs */
+.popupContainer label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
 }
 
-.columnRight2 {
-    flex: 1;
-    margin: 10px;
-    width: fit-content;
-    width: 50%;  
+.popupContainer input {
+  display: block;
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 8px;
+  box-sizing: border-box;
 }
 
+/* Columns */
+.columnLeft2, .columnRight2 {
+  flex: 1;
+  padding: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Buttons */
 .buttons {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
-    width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-left: 5%;
 }
 
 .buttons button, .buttons .variant1 {
-    margin: 0 10px;
-} 
-
-.myDonationsBodyContent {
-    width: 85%;
-    margin: auto;
-    padding: 5%;
-    justify-content: center;
-    align-items: center;
+  padding: 2%;
+  font-size: 16px;
 }
