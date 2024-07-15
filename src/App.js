@@ -8,6 +8,7 @@ import Homeowners from './components/pages/Homeowners';
 import Donations from './components/pages/Donations';
 import Volunteer from './components/pages/Volunteer';
 import PageNotFound from './components/pages/PageNotFound';
+import FAQ from './components/pages/FAQ';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path='/Donations' element={<Donations />}/>
         <Route path='/Volunteer' element={<Volunteer />}/>
         <Route path='/PageNotFound' element={<PageNotFound />}/>
+        <Route path='/FAQ' element={<FAQ />}/>
       </Routes>
     </Router>
     </>

@@ -39,7 +39,6 @@ h5 {
     margin-left: auto;
     margin-top: 5%;
 
-    horizontal-align: center;
 }
 
 .columnRight {
@@ -51,7 +50,6 @@ h5 {
     position: relative;
     left: 10%;
 
-    horizontal-align: center;
 
     /* border: 1px solid black; */
 }
