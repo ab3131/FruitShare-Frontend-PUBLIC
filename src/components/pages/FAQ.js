@@ -23,7 +23,6 @@ function FAQ() {
         </h4>
 
     </div>
-    <br></br>
     <div className = 'question'>
     <h2>How do I volunteer?</h2>
           <h4>Visit our volunteers page {'\t'}
@@ -37,24 +36,33 @@ function FAQ() {
     </div>
     <div className = 'question'>
     <h2>What fruit can I donate?</h2>
-          <h4>Visit our volunteers page {'\t'}
+          <h4>Visit our Homeowners page {'\t'}
           
-          <Link to='/Volunteer'>
+          <Link to='/Homeowners'>
                 here
         </Link>
         {'\t'}
-        to contact us about volunteering.
+        to check the calendar on fruits we pick.
         </h4>
     </div>
     <Question ask = "How long does the picking take?" 
     answer="The picking process can take anywhere from 30 minutes to up to an hour and a half, depending on the number of volunteers and fruits.">
-
     </Question>
     <Question ask = "When will the volunteers arrive?" 
     answer="You choose the date and time when the fruits will be picked when you submit a pick request, and the volunteers will show up at the scheduled time.">
-
     </Question>
+    <Question ask = "Does this cost money?" 
+    answer="No! The service is completely free of charge.">
+    </Question>
+    <Question ask = "How do I benefit?" 
+    answer="You get your fruits picked for free, and you help the less privileged in your community!">
+    </Question>
+    <Question ask = "Which regions do you serve?" 
+    answer="We currently only serve the San Francisco Bay Area, but hope to expand in the future. ">
+    </Question>   
+
     </>
+
     )
   }
   
