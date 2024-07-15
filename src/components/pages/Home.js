@@ -204,7 +204,7 @@ function Home () {
                         <Link className='customLink' to='/Volunteer'>
                         For Volunteers{' '}{' '}|{' '}{' '}
                         </Link>
-                        <Link className='customLink' to='/PageNotFound'>
+                        <Link className='customLink' to='/FAQ'>
                         FAQ{' '}{' '}|{' '}{' '}
                         </Link>
                         <Link className='customLink' to='/Volunteer'>
