@@ -62,42 +62,76 @@ function Home () {
             <br></br>
             <br></br>
                 <div className = "blogs">
+                    {/* modified carousel component: can hold multiple items in front */}
+                    {/* Tips and Guides */}
                     <Carousel show={3}>
-                    <Card className = 'blog' style={{ width: '18rem' }}>
-                        <Card.Body>
-                            <Card.Title>Get Started: Homeowners</Card.Title>
-                            <Card.Text>
-                            If you would like to play a part in reducing food waste, click here to learn about how you can contribute. 
-                            </Card.Text>
-                            <Link to='/Homeowners'>
-                                <Button className="variant1">Read More</Button>
-                                </Link>
-                        </Card.Body>
-                    </Card>
-                    <Card className = 'blog' style={{ width: '18rem' }}>
-                        <Card.Body>
-                            <Card.Title>Get Started: Volunteers</Card.Title>
-                            <Card.Text>
-                            Learn about what it means to be a volunteer and how you can get started helping your community.
-                            </Card.Text>
-                            <Link to='/Volunteer'>
-                                <Button className="variant1">Read More</Button>
-                            </Link>
-                        </Card.Body>
-                    </Card>
-                    <Card className = 'blog' style={{ width: '18rem' }}>
-                        <Card.Body>
-                            <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
-                            <Card.Text>
-                            Learn more about the kinds of fruits we love collecting from homeowners and how you 
-                            can play a part in producing donation-friendly fruit.
-                            </Card.Text>
-                            <Link to='/Homeowners'>
-                                <Button className="variant1">Read More</Button>
-                                </Link>
-                        </Card.Body>
-                    </Card>
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Get Started: Homeowners</Card.Title>
+                                    <Card.Text>
+                                    If you would like to play a part in reducing food waste, click here to learn about how you can contribute. 
+                                    </Card.Text>
+                                    <Link to='/Homeowners'>
+                                        <Button className="variant1">Read More</Button>
+                                        </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+                    
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Get Started: Volunteers</Card.Title>
+                                    <Card.Text>
+                                    Learn about what it means to be a volunteer and how you can get started helping your community.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>How to prepare to get your fruits picked</Card.Title>
+                                    <Card.Text>
+                                    Learn how to make your interaction between our volunteers and your precious trees as pproductive as possible.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+                    
                     </Carousel>
+
+                    
+                </div>
+                <div className = "blogs">
+                    {/* modified carousel component: can hold multiple items in front */}
+                    {/* Blog Content */}
+                    <Carousel show={3}>
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
+                                <Card.Text>
+                                Learn more about the kinds of fruits we love collecting from homeowners and how you 
+                                can play a part in producing donation-friendly fruit.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                        </div>
+                    
+                    </Carousel>
+
                     
                 </div>
             </center>
