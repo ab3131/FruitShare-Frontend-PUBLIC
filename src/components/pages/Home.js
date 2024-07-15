@@ -9,6 +9,7 @@ import Button from '../Button'
 import { Link } from 'react-router-dom'
 import CountUp from 'react-countup';
 import Card from 'react-bootstrap/Card';
+import Carousel from '../Carousel'
 
 
 function Home () {
@@ -57,33 +58,161 @@ function Home () {
             <br></br>
             <br></br>
             <center>
+            <h1>Resources and Blogs</h1>
+            <br></br>
+            <br></br>
                 <div className = "blogs">
+                    {/* modified carousel component: can hold multiple items in front */}
+                    {/* Tips and Guides */}
+                    <Carousel show={3}>
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Get Started: Homeowners</Card.Title>
+                                    <Card.Text>
+                                    If you would like to play a part in reducing food waste, click here to learn about how you can contribute. 
+                                    </Card.Text>
+                                    <Link to='/Homeowners'>
+                                        <Button className="variant1">Read More</Button>
+                                        </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
                     
-                        <Card className = 'firstblog' style={{ width: '18rem' }}>
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Get Started: Volunteers</Card.Title>
+                                    <Card.Text>
+                                    Learn about what it means to be a volunteer and how you can get started helping your community.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>How to prepare to get your fruits picked</Card.Title>
+                                    <Card.Text>
+                                    Learn how to make your interaction between our volunteers and your precious trees as pproductive as possible.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Become more than a volunteer</Card.Title>
+                                    <Card.Text>
+                                    If you would like to take your contributions to our initiative even further, check out how you can become a part of our leadership.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
+                    
+                    </Carousel>
+
+                    
+                </div>
+                <div className = "blogs">
+                    {/* modified carousel component: can hold multiple items in front */}
+                    {/* Blog Content */}
+                    <Carousel show={3}>
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
                             <Card.Body>
-                                <Card.Title>Get Started: Homeowners</Card.Title>
+                                <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
                                 <Card.Text>
-                                Do you want to sign up for Frooty Tooties? Click here to learn more:
+                                Learn more about the kinds of fruits we love collecting from homeowners and how you 
+                                can play a part in producing donation-friendly fruit.
                                 </Card.Text>
                                 <Link to='/Homeowners'>
                                     <Button className="variant1">Read More</Button>
                                     </Link>
                             </Card.Body>
-                        </Card>
-                        <Card className = 'secondblog' style={{ width: '18rem' }}>
+                        </Card> 
+                    </div>
+
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
                             <Card.Body>
-                                <Card.Title>Get Started: Volunteers</Card.Title>
+                                <Card.Title>How to revive a garden</Card.Title>
                                 <Card.Text>
-                                Do you want to volunteer for Frooty Tooties? Click here to learn more:
+                                if you have given up hope of fulfilling your gardening dreams, read this short piece to find out how you can renovate your garden.
                                 </Card.Text>
-                                <Link to='/Volunteer'>
+                                <Link to='/Homeowners'>
                                     <Button className="variant1">Read More</Button>
-                                </Link>
+                                    </Link>
                             </Card.Body>
-                        </Card>
+                        </Card> 
+                    </div>
                     
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>The healthiest fruits no one is growing</Card.Title>
+                                <Card.Text>
+                                Many popular fruits have great benefits, but these 3 superfruits are surprisingly known by few.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                    </div>
+
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>The most efficient way to water your plants</Card.Title>
+                                <Card.Text>
+                                Learn about a science and engineering backed way to hydrate your plants with speed and efficiency.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                    </div>
+                    
+                    </Carousel>
                 </div>
             </center>
+
+            <div className='footer'>
+                <center>
+                    <h3 className='footerTitle'>Fruit Distribution</h3>
+                    <h5>Copyright © 2024</h5>
+                    <div className='footerLinks'>
+                        <Link className='customLink' to='/PageNotFound'>
+                        Privacy Policy{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' to='/Homeowners'>
+                        For Homeowners{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' to='/Volunteer'>
+                        For Volunteers{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' to='/PageNotFound'>
+                        FAQ{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' to='/Volunteer'>
+                        Contact
+                        </Link>
+                    </div>
+                </center>
+            </div>
         </>
     )
 }
