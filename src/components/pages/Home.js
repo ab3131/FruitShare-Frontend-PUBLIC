@@ -191,7 +191,27 @@ function Home () {
             </center>
 
             <div className='footer'>
-                <div></div>
+                <center>
+                    <h3 className='footerTitle'>Fruit Distribution</h3>
+                    <h5>Copyright © 2024</h5>
+                    <div className='footerLinks'>
+                        <Link className='customLink' path='pageNotFound'>
+                        Privacy Policy{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' path='/Homeowners'>
+                        For Homeowners{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' path='/Volunteer'>
+                        For Volunteers{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' path='pageNotFound'>
+                        FAQ{' '}{' '}|{' '}{' '}
+                        </Link>
+                        <Link className='customLink' path='/Volunteer'>
+                        Contact
+                        </Link>
+                    </div>
+                </center>
             </div>
         </>
     )
