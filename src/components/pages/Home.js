@@ -58,7 +58,7 @@ function Home () {
             <br></br>
             <br></br>
             <center>
-            <h1>Blogs and Guides</h1>
+            <h1>Resources and Blogs</h1>
             <br></br>
             <br></br>
                 <div className = "blogs">
@@ -106,6 +106,20 @@ function Home () {
                                 </Card.Body>
                             </Card>
                         </div>
+
+                        <div>
+                            <Card className = 'blog' style={{ width: '18rem' }}>
+                                <Card.Body>
+                                    <Card.Title>Become more than a volunteer</Card.Title>
+                                    <Card.Text>
+                                    If you would like to take your contributions to our initiative even further, check out how you can become a part of our leadership.
+                                    </Card.Text>
+                                    <Link to='/Volunteer'>
+                                        <Button className="variant1">Read More</Button>
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </div>
                     
                     </Carousel>
 
@@ -128,13 +142,57 @@ function Home () {
                                     </Link>
                             </Card.Body>
                         </Card> 
-                        </div>
+                    </div>
+
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>How to revive a garden</Card.Title>
+                                <Card.Text>
+                                if you have given up hope of fulfilling your gardening dreams, read this short piece to find out how you can renovate your garden.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                    </div>
+                    
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>The healthiest fruits no one is growing</Card.Title>
+                                <Card.Text>
+                                Many popular fruits have great benefits, but these 3 superfruits are surprisingly known by few.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                    </div>
+
+                    <div>
+                        <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card.Body>
+                                <Card.Title>The most efficient way to water your plants</Card.Title>
+                                <Card.Text>
+                                Learn about a science and engineering backed way to hydrate your plants with speed and efficiency.
+                                </Card.Text>
+                                <Link to='/Homeowners'>
+                                    <Button className="variant1">Read More</Button>
+                                    </Link>
+                            </Card.Body>
+                        </Card> 
+                    </div>
                     
                     </Carousel>
-
-                    
                 </div>
             </center>
+
+            <div className='footer'>
+                <div></div>
+            </div>
         </>
     )
 }
