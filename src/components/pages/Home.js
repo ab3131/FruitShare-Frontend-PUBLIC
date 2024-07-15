@@ -9,6 +9,7 @@ import Button from '../Button'
 import { Link } from 'react-router-dom'
 import CountUp from 'react-countup';
 import Card from 'react-bootstrap/Card';
+import Carousel from '../Carousel'
 
 
 function Home () {
@@ -57,30 +58,46 @@ function Home () {
             <br></br>
             <br></br>
             <center>
+            <h1>Blogs and Guides</h1>
+            <br></br>
+            <br></br>
                 <div className = "blogs">
-                    
-                        <Card className = 'firstblog' style={{ width: '18rem' }}>
-                            <Card.Body>
-                                <Card.Title>Get Started: Homeowners</Card.Title>
-                                <Card.Text>
-                                Do you want to sign up for Frooty Tooties? Click here to learn more:
-                                </Card.Text>
-                                <Link to='/Homeowners'>
-                                    <Button className="variant1">Read More</Button>
-                                    </Link>
-                            </Card.Body>
-                        </Card>
-                        <Card className = 'secondblog' style={{ width: '18rem' }}>
-                            <Card.Body>
-                                <Card.Title>Get Started: Volunteers</Card.Title>
-                                <Card.Text>
-                                Do you want to volunteer for Frooty Tooties? Click here to learn more:
-                                </Card.Text>
-                                <Link to='/Volunteer'>
-                                    <Button className="variant1">Read More</Button>
+                    <Carousel show={3}>
+                    <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card.Body>
+                            <Card.Title>Get Started: Homeowners</Card.Title>
+                            <Card.Text>
+                            If you would like to play a part in reducing food waste, click here to learn about how you can contribute. 
+                            </Card.Text>
+                            <Link to='/Homeowners'>
+                                <Button className="variant1">Read More</Button>
                                 </Link>
-                            </Card.Body>
-                        </Card>
+                        </Card.Body>
+                    </Card>
+                    <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card.Body>
+                            <Card.Title>Get Started: Volunteers</Card.Title>
+                            <Card.Text>
+                            Learn about what it means to be a volunteer and how you can get started helping your community.
+                            </Card.Text>
+                            <Link to='/Volunteer'>
+                                <Button className="variant1">Read More</Button>
+                            </Link>
+                        </Card.Body>
+                    </Card>
+                    <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card.Body>
+                            <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
+                            <Card.Text>
+                            Learn more about the kinds of fruits we love collecting from homeowners and how you 
+                            can play a part in producing donation-friendly fruit.
+                            </Card.Text>
+                            <Link to='/Homeowners'>
+                                <Button className="variant1">Read More</Button>
+                                </Link>
+                        </Card.Body>
+                    </Card>
+                    </Carousel>
                     
                 </div>
             </center>
