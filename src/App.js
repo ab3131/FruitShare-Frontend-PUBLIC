@@ -14,6 +14,7 @@ import FAQ from './components/pages/FAQ';
 import { GoogleLogin } from '@react-oauth/google';
 
 function App() {
+  
   return (
     <>
     <Router>
