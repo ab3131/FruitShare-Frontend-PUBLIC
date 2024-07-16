@@ -190,29 +190,7 @@ function Home () {
                 </div>
             </center>
 
-            <div className='footer'>
-                <center>
-                    <h3 className='footerTitle'>Fruit Distribution</h3>
-                    <h5>Copyright © 2024</h5>
-                    <div className='footerLinks'>
-                        <Link className='customLink' to='/PageNotFound'>
-                        Privacy Policy{' '}{' '}|{' '}{' '}
-                        </Link>
-                        <Link className='customLink' to='/Homeowners'>
-                        For Homeowners{' '}{' '}|{' '}{' '}
-                        </Link>
-                        <Link className='customLink' to='/Volunteer'>
-                        For Volunteers{' '}{' '}|{' '}{' '}
-                        </Link>
-                        <Link className='customLink' to='/FAQ'>
-                        FAQ{' '}{' '}|{' '}{' '}
-                        </Link>
-                        <Link className='customLink' to='/Volunteer'>
-                        Contact
-                        </Link>
-                    </div>
-                </center>
-            </div>
+            
         </>
     )
 }
