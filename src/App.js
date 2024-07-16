@@ -11,6 +11,8 @@ import PageNotFound from './components/pages/PageNotFound';
 import Footer from './components/Footer'
 import FAQ from './components/pages/FAQ';
 
+import { GoogleLogin } from '@react-oauth/google';
+
 function App() {
   return (
     <>
@@ -26,7 +28,6 @@ function App() {
       </Routes>
       <Footer />
     </Router>
-    
     </>
   );
 }
