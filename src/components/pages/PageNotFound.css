@@ -11,10 +11,12 @@ h4 {
 }
 
 .bodyContent {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -55%)
+    width: 80%;
+    height: 70vh;
+    margin:auto;
+    padding: none;
+
+    z-index: 999;
 }
 
 .pnf {
