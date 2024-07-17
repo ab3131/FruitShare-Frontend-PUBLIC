@@ -4,8 +4,7 @@ import blankPfp from '../components/images/blank-pfp.png';
 import Dropdown from 'react-bootstrap/Dropdown';
 import Image from 'react-bootstrap/Image';
 
-import { GoogleLogin, googleLogout } from '@react-oauth/google';
-import { jwtDecode } from 'jwt-decode'; // Corrected import
+import { useNavigate } from 'react-router-dom'
 
 const CustomToggle = React.forwardRef(({ children, onClick }, ref) => (
   <a
@@ -22,27 +21,44 @@ const CustomToggle = React.forwardRef(({ children, onClick }, ref) => (
 ));
 
 function Login() {
+  const navigate = useNavigate();
   const [user, setUser] = useState({
     name: '',
   });
 
-  useEffect(() => {
-    const storedUser = JSON.parse(localStorage.getItem('user'));
-    if (storedUser) {
-      setUser(storedUser);
+  const checkForUser = () => {
+    const storedEmail = localStorage.getItem('userEmail');
+    if (storedEmail) {
+      setUser({ name: storedEmail });
+    } else {
+      setUser({ name: '' });
     }
+  };
+
+  useEffect(() => {
+    // Initial check for user
+    checkForUser();
+    // Event listener for storage changes
+    const intervalId = setInterval(() => {
+      checkForUser();
+    }, 1000);
+
+    // Cleanup interval on component unmount
+    return () => {
+      clearInterval(intervalId);
+    };
   }, []);
 
   const handleLogout = () => {
     setUser({
       name: '',
     });
-    localStorage.removeItem('user');
-    googleLogout();
+    localStorage.removeItem('userEmail');
+    navigate('/')
   };
 
   const renderDropdownMenu = () => {
-    if (user.userId) {
+    if (user.name) {
       return (
         <>
           <Dropdown.Item>
@@ -61,13 +77,11 @@ function Login() {
       return (
         <>
             <Dropdown.Item>
-                {/* login popup */}
                 <Link className="dropdownLinks" to='/LoginPage'>
                     Login
                 </Link>
             </Dropdown.Item>
             <Dropdown.Item>
-                {/* login popup */}
                 <Link className="dropdownLinks" to='/SignUpPage'>
                     Sign Up
                 </Link> 
