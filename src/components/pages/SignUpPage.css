@@ -1,0 +1,22 @@
+.signUpContainer {
+    height: fit-content;
+    z-index: 996;
+    background-color: white;
+    display: block;
+    margin: auto;
+    padding: auto;
+}
+.parentdiv {
+    width:100%;
+    height:80vh;
+    display:flex;
+    align-items: center;
+}
+.inputElementsParent{
+    margin:auto;
+
+    align-items:center;
+}
+.inputfield{
+    width: 100%;
+}

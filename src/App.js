@@ -10,6 +10,8 @@ import Volunteer from './components/pages/Volunteer';
 import PageNotFound from './components/pages/PageNotFound';
 import Footer from './components/Footer'
 import FAQ from './components/pages/FAQ';
+import LoginPage from './components/pages/LoginPage'
+import SignUpPage from './components/pages/SignUpPage'
 
 import { GoogleLogin } from '@react-oauth/google';
 
@@ -26,6 +28,8 @@ function App() {
         <Route path='/Volunteer' element={<Volunteer />}/>
         <Route path='/PageNotFound' element={<PageNotFound />}/>
         <Route path='/FAQ' element={<FAQ />}/>
+        <Route path='/LoginPage' element={<LoginPage/>}/>
+        <Route path='/SignUpPage' element={<SignUpPage/>}/>
       </Routes>
       <Footer />
     </Router>
