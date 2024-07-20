@@ -37,7 +37,6 @@ function Donations() {
           "scheduledTime": schedTime.toString(),
           "address": address.toString(),
           "fruitType": fruit.toString(),
-          
           "imageURL": "",
           "isCompleted": false
         });
