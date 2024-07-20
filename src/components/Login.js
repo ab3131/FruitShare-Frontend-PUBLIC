@@ -62,10 +62,10 @@ function Login() {
       return (
         <>
           <Dropdown.Item>
-            <Link className="dropdownLinks" to="/PageNotFound">My profile</Link>
+            <Link className="dropdownLinks" to="/Donations">My Donations</Link>
           </Dropdown.Item>
           <Dropdown.Item>
-            <Link className="dropdownLinks" to="/Homeowners">Dashboard</Link>
+            <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
           </Dropdown.Item>
           <Dropdown.Divider />
           <Dropdown.Item onClick={handleLogout}>

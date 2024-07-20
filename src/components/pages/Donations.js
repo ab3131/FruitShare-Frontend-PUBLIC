@@ -4,6 +4,9 @@ import axios from 'axios';
 import '../pages/Donations.css';
 import Button from '../Button';
 import Popup from 'reactjs-popup';
+import createRoot from 'react-dom/client';
+import Card from 'react-bootstrap/Card';
+
 
 function Donations() {
   const [ownerName, setOwnerName] = useState("");
@@ -16,24 +19,38 @@ function Donations() {
 
   // Add a new PickRequest
   const addRequest = async (name, address, phone, fruit, schedDay, schedTime) => {
-    try {
-      const dateObj = new Date();
-      await axios.post('http://localhost:9090/api/addNewPickRequest', {
-        "homeownerName": name.toString(),
-        "postDate": dateObj.toISOString().split('T')[0],
-        "postTime": dateObj.toTimeString().split(' ')[0],
-        "scheduledDate": schedDay.toString(),
-        "scheduledTime": schedTime.toString(),
-        "address": address.toString(),
-        "fruitType": fruit.toString(),
-        "imageURL": "",
-        "isCompleted": false
-      });
-      alert("Your request has been submitted!");
-      console.log('done');
-    } catch (error) {
-      console.error("Something went wrong:", error);
-      alert("Something went wrong: " + error.message);
+    if(localStorage.getItem('userEmail') != null) {
+      try {
+        var email = localStorage.getItem('userEmail');
+        const response = await axios.get(`http://localhost:9090/api/findUserByEmail/${email}`);
+        
+        const userData = response.data;
+        const id = userData.id;
+        
+        const dateObj = new Date();
+        await axios.post('http://localhost:9090/api/addNewPickRequest', {
+          'userId': id.toString(),
+          "homeownerName": name.toString(),
+          "postDate": dateObj.toISOString().split('T')[0],
+          "postTime": dateObj.toTimeString().split(' ')[0],
+          "scheduledDate": schedDay.toString(),
+          "scheduledTime": schedTime.toString(),
+          "address": address.toString(),
+          "fruitType": fruit.toString(),
+          
+          "imageURL": "",
+          "isCompleted": false
+        });
+        alert("Your request has been submitted!");
+        window.location.reload()
+        console.log('done');
+      } catch (error) {
+        console.error("Something went wrong:", error);
+        alert("Something went wrong: " + error.message);
+      }
+    }
+    else {
+      alert('Please sign in to make a pick request')
     }
   };
 
@@ -52,6 +69,59 @@ function Donations() {
     if (params.has("request")) {
       setIsPopupOpen(true);
     }
+  }, []);
+
+  //
+  //Past and ongoing request stuff
+  //
+  const getUserArchives = async (email) => {
+    try {
+        const response = await axios.get(`http://localhost:9090/api/findUserByEmail/${email}`);
+        const h4Past = document.querySelector("h4.pastDonates");
+        const h4Current = document.querySelector('h4.currentDonates');
+        
+        const userData = response.data;
+        const id = userData.id;
+        
+        const pastRequests = await axios.get(`http://localhost:9090/api/getFinishedRequests/${id}`);
+        const pastRequestData = pastRequests.data;
+        
+        const currentRequests = await axios.get(`http://localhost:9090/api/getUnfinishedRequests/${id}`);
+        const currentRequestData = currentRequests.data;
+        
+        if (pastRequestData && pastRequestData.length > 0) {
+            const pastRequestDisplay = pastRequestData.map((obj, index) => `${index + 1}. Date: ${obj.scheduledDate}. Time: ${obj.scheduledTime}`).join('\n');
+            h4Past.innerText = pastRequestDisplay;
+        } else {
+            h4Past.innerText = "You do not have any past donations.";
+        }
+
+        if (currentRequestData && currentRequestData.length > 0) {
+            const currentRequestDisplay = currentRequestData.map((obj, index) => `${index + 1}. Date: ${obj.scheduledDate}. Time: ${obj.scheduledTime}`).join('\n');
+            h4Current.innerText = currentRequestDisplay;
+        } else {
+            h4Current.innerText = "You do not have any current donations, please submit a new pick request.";
+        }
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}
+
+
+  useEffect(() => {
+    const email = localStorage.getItem('userEmail');
+    const h4Current = document.querySelector("h4.currentDonates");
+    const h4Past = document.querySelector('h4.pastDonates');
+    if(email == null) {
+      //tell the user to sign in to view their past and current donations
+      h4Current.innerText = "Please sign in to view your current donations.";
+      h4Past.innerText = "Please sign in to view your past donations."
+    }
+    else {
+      getUserArchives(email);
+    }
+    
+    
   }, []);
 
   return (
@@ -107,14 +177,13 @@ function Donations() {
 
       <div className='myDonationsBodyContent'>
         <h1>Current Donation Registrations</h1>
-        <h4>This feature is currently under development, you should receive a confirmation email concerning your donation and additional information</h4>
-        
+        <h4 className = "currentDonates">This feature is currently under development, you should receive a confirmation email concerning your donation and additional information</h4>
         <br></br>
         <br></br>
         <br></br>
 
         <h1>Previous Donations</h1>
-        <h4>This feature is currently under development.</h4>
+        <h4 className = 'pastDonates'>This feature is currently under development.</h4>
         <Link to='?request=new'>
           <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
         </Link>
