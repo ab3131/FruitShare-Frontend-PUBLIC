@@ -10,9 +10,14 @@ code {
 }
  
 :root {
-  --title-size: 3.5vw;
-  --header-size: 3vw;
-  --content-text-size: 1.5vw;
+  --title-size-laptop: 3.5vw;
+  --header-size-laptop: 3vw;
+  --content-text-size-laptop: 1.5vw;
+
+  --title-size-mobile: 8vw;
+  --header-size-mobile: 8vw;
+  --content-text-size-mobile: 4vw;
+
   --primary-color: #515251;
   --text-color: rgb(83, 83, 83);
   --body-color: hsl(0, 0%, 6%);

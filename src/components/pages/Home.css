@@ -5,19 +5,19 @@ body {
 h1 {
     font-family: sans-serif;
     font-weight: bold;
-    font-size: var(--title-size);
+    font-size: var(--title-size-laptop);
 }
 
 h2 {
     font-family: sans-serif;
     font-weight: bold;
-    font-size: var(--header-size);   
+    font-size: var(--header-size-laptop);   
 }
 
 h4 {
     font-family: Arial, Helvetica, sans-serif;
     color: var(--text-color);
-    font-size: var(--content-text-size);
+    font-size: var(--content-text-size-laptop);
 }
 
 h5 {
@@ -171,7 +171,7 @@ h5 {
 }
 
 .customLink {
-    text-decoration: none; /* Removes the underline */
+    text-decoration: none;
     color: inherit;
 }
 
@@ -180,10 +180,28 @@ h5 {
     color: #2f601b;
 }
 
-@media screen and (max-width: 480vw) {
+@media screen and (max-width: 480px) {
+    /* words and headers */
     .stats {
         flex-direction: column;
     }
+    .columnRight {
+        visibility: collapse;
+    }
+    .columnLeft {
+        flex: 100%;
+        width: 100%;
+    }
     
+    h1 {
+        font-size: var(--title-size-mobile)
+    }
     
+    h2 {
+        font-size: var(--header-size-mobile);
+    }
+
+    h4 {
+        font-size: var(--content-text-size-mobile)
+    }
   }
