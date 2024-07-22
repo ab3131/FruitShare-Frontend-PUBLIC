@@ -36,14 +36,14 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer Image"></img>
-                        <h2><CountUp end = {2} duration={3} className = "vstats"></CountUp></h2>
+                        <h2><CountUp end = {3} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
                         
 
                     </div>
                     <div className = 'homeownersStats'>
                         <img className="himage" src = {hsketch} alt="Home Image"></img>
-                        <h2><CountUp end = {3} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {4} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                         
                     </div>
