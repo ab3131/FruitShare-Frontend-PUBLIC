@@ -18,7 +18,7 @@ function Donations() {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   // Add a new PickRequest
-  const addRequest = async (name, address, phone, fruit, schedDay, schedTime) => {
+  const addRequest = async (name, address, fruit, schedDay, schedTime) => {
     if(localStorage.getItem('userEmail') != null) {
       try {
         var email = localStorage.getItem('userEmail');
@@ -129,19 +129,15 @@ function Donations() {
         {close => (
           <form className={`popupContainer ${isPopupOpen ? 'open' : ''}`}>
             <div className='columnContainer'>
-              <center><h2>Thanks for signing up!</h2></center>
+              <center><h3>Thanks for signing up!</h3></center>
               <div className='columnLeft2'>
-                <label>
+              <label>
                   Your Name:
-                  <input id="homeownerName" value={ownerName} onChange={(e) => setOwnerName(e.target.value)} type="text" />
+                  <input id="name" value={ownerName} onChange={(e) => setOwnerName(e.target.value)} type="text" />
                 </label>
                 <label>
                   Enter your address:
-                  <input id="homeownerAddress" value={address} onChange={(e) => setAddress(e.target.value)} type="text" />
-                </label>
-                <label>
-                  Phone Number:
-                  <input id="homeownerPhone" value={phone} onChange={(e) => setPhone(e.target.value)} type="text" />
+                  <input id="homeownerAddress" value={address} onChange={(e) => setAddress(e.target.value)} type="address" />
                 </label>
               </div>
               <div className='columnRight2'>
@@ -151,11 +147,11 @@ function Donations() {
                 </label>
                 <label>
                   Enter a day for pickup:
-                  <input id="scheduledDay" value={schedDay} onChange={(e) => setSchedDay(e.target.value)} type="text" />
+                  <input id="scheduledDay" value={schedDay} onChange={(e) => setSchedDay(e.target.value)} type="date" />
                 </label>
                 <label>
                   Enter a time for pickup:
-                  <input id="scheduledTime" value={schedTime} onChange={(e) => setSchedTime(e.target.value)} type="text" />
+                  <input id="scheduledTime" value={schedTime} onChange={(e) => setSchedTime(e.target.value)} type="time" />
                 </label>
               </div>
             </div>
@@ -175,13 +171,13 @@ function Donations() {
       </Popup>
 
       <div className='myDonationsBodyContent'>
-        <h1>Current Donation Registrations</h1>
+        <h2>Current Donation Registrations</h2>
         <h4 className = "currentDonates">This feature is currently under development, you should receive a confirmation email concerning your donation and additional information</h4>
         <br></br>
         <br></br>
         <br></br>
 
-        <h1>Previous Donations</h1>
+        <h2>Previous Donations</h2>
         <h4 className = 'pastDonates'>This feature is currently under development.</h4>
         <Link to='?request=new'>
           <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>

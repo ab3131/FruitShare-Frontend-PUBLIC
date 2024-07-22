@@ -61,22 +61,45 @@ function Login() {
     if (user.name) {
       return (
         <>
-          <Dropdown.Item>
-            <Link className="dropdownLinks" to="/Donations">My Donations</Link>
-          </Dropdown.Item>
-          <Dropdown.Item>
-            <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
-          </Dropdown.Item>
-          <Dropdown.Divider />
-          <Dropdown.Item onClick={handleLogout}>
-            Logout
-          </Dropdown.Item>
+          <Dropdown>
+            <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
+              <Image className='menu-links' src={blankPfp} alt='PFP' />
+            </Dropdown.Toggle>
+
+            <Dropdown.Menu>
+              <Dropdown.Item>
+               <Link className="dropdownLinks" to="/Donations">My Donations</Link>
+              </Dropdown.Item>
+              <Dropdown.Item>
+                <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
+              </Dropdown.Item>
+              <Dropdown.Divider />
+              <Dropdown.Item onClick={handleLogout}>
+               Logout
+              </Dropdown.Item>
+            </Dropdown.Menu>
+        </Dropdown>
+          
+          
         </>
       );
     } else {
       return (
         <>
-            <Dropdown.Item>
+            <div className='loginButtons'>
+              <Link to='/LoginPage'>
+                <div className='loginTitle'>
+                  Login
+                </div>
+              </Link>
+              <Link to='/SignUpPage'>
+                <div className='signupTitle'>
+                      Sign Up
+                </div>
+              </Link>
+            </div>
+            
+            {/* <Dropdown.Item>
                 <Link className="dropdownLinks" to='/LoginPage'>
                     Login
                 </Link>
@@ -85,22 +108,17 @@ function Login() {
                 <Link className="dropdownLinks" to='/SignUpPage'>
                     Sign Up
                 </Link> 
-            </Dropdown.Item>
+            </Dropdown.Item> */}
         </>
       );
     }
   };
 
   return (
-    <Dropdown>
-      <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
-        <Image className='menu-links' src={blankPfp} alt='PFP' />
-      </Dropdown.Toggle>
-
-      <Dropdown.Menu>
-        {renderDropdownMenu()}
-      </Dropdown.Menu>
-    </Dropdown>
+    <div className='loginStuff'>
+      {renderDropdownMenu()}
+    </div>
+    
   );
 }
 

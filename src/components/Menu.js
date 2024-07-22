@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useState } from "react";
 import { Link } from 'react-router-dom';
+import { IoClose, IoMenu } from "react-icons/io5";
 import './Menu.css';
 import Login from './Login'; // Import the Login component
 
@@ -10,7 +11,7 @@ function Menu() {
       <nav className="menu">
         <div className="menu-container">
           <Link to="/" className="menu-logo">
-            Fruitful
+            FruitShare
           </Link>
           <div className='navmenuContainer'>
             <ul className='nav-menu'>
