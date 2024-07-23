@@ -42,11 +42,16 @@ function Menu() {
             </button>
           </div>
           {isMenuOpen && (
+            <div className = 'allmenuopen'>
+
             <nav className="menu-mobile">
-              <button onClick={toggleMenu} className="menu-toggle-button">
+            
+              <button onClick={toggleMenu} className="menu-toggle-open">
                 {isMenuOpen ? <IoClose /> : <IoMenu />}
               </button>
+              
               <h2 className='mobile-menu-title'>FruitShare</h2>
+              <div className = 'menu-items'>
               <ul className="nav-menu-mobile">
                 <li className='menu-item'>
                   <Link to='/Homeowners' className='menu-links'>
@@ -67,7 +72,9 @@ function Menu() {
                   <Login /> 
                 </li>
               </ul>
+              </div>
             </nav>
+            </div>
           )}
         </>
       ) : (

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import blankPfp from '../components/images/blank-pfp.png';
 import Dropdown from 'react-bootstrap/Dropdown';
 import Image from 'react-bootstrap/Image';
+import './Login.css'
 
 import { useNavigate } from 'react-router-dom'
 
@@ -88,14 +89,14 @@ function Login() {
         <>
             <div className='loginButtons'>
               <Link to='/LoginPage'>
-                <div className='loginTitle'>
+                <button className='loginTitle'>
                   Login
-                </div>
+                </button>
               </Link>
               <Link to='/SignUpPage'>
-                <div className='signupTitle'>
+                <button className='signupTitle'>
                       Sign Up
-                </div>
+                </button>
               </Link>
             </div>
             

@@ -73,8 +73,7 @@ h5 {
     margin-top: 3%;
     margin-right: 3%;
     
-    background-color: #5cbc33;
-    color: white;
+    background: linear-gradient(to right, #79d252, rgb(74, 213, 176));
     border: none;
 }
 
