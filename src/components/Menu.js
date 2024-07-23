@@ -1,48 +1,107 @@
-import React, { useState } from "react";
-import { Link } from 'react-router-dom';
+import React, { useEffect, useState } from "react";
+import { Link, useLocation } from 'react-router-dom';
 import { IoClose, IoMenu } from "react-icons/io5";
 import './Menu.css';
 import Login from './Login'; // Import the Login component
 
 function Menu() {
-  
-    return (
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 1000);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth < 1000);
+      if (window.innerWidth >= 1000) {
+        setIsMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [location]);
+
+  const toggleMenu = () => {
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  return (
     <>
-      <nav className="menu">
-        <div className="menu-container">
-          <Link to="/" className="menu-logo">
-            FruitShare
-          </Link>
-          <div className='navmenuContainer'>
-            <ul className='nav-menu'>
-              <li className='menu-item'>
-                <Link to='/' className='menu-links'>
-                  Home
-                </Link>
-              </li>
-              <li className='menu-item'>
-                <Link to='/Homeowners' className='menu-links'>
-                  Homeowners
-                </Link>
-              </li>
-              <li className='menu-item'>
-                <Link to='/Donations' className='menu-links'>
-                  My Donations
-                </Link>
-              </li>
-              <li className='menu-item'>
-                <Link to='/Volunteer' className='menu-links'>
-                  Volunteer
-                </Link>
-              </li>
-              <li>
-                {/* PFP Dropdown menu */}
-                <Login /> {/* Use the Login component here */}
-              </li>
-            </ul>
+      {isMobile ? (
+        <>
+          <div className='mobileMenuBar'>
+            <Link to="/" className="menu-logo">
+               FruitShare
+             </Link>
+            <button onClick={toggleMenu} className="menu-toggle-button">
+              {isMenuOpen ? <IoClose /> : <IoMenu />}
+            </button>
           </div>
-        </div>
-      </nav>
+          {isMenuOpen && (
+            <nav className="menu-mobile">
+              <button onClick={toggleMenu} className="menu-toggle-button">
+                {isMenuOpen ? <IoClose /> : <IoMenu />}
+              </button>
+              <h2 className='mobile-menu-title'>FruitShare</h2>
+              <ul className="nav-menu-mobile">
+                <li className='menu-item'>
+                  <Link to='/Homeowners' className='menu-links'>
+                    Homeowners
+                  </Link>
+                </li>
+                <li className='menu-item'>
+                  <Link to='/Donations' className='menu-links'>
+                    My Donations
+                  </Link>
+                </li>
+                <li className='menu-item'>
+                  <Link to='/Volunteer' className='menu-links'>
+                    Volunteer
+                  </Link>
+                </li>
+                <li>
+                  <Login /> 
+                </li>
+              </ul>
+            </nav>
+          )}
+        </>
+      ) : (
+        <nav className="menu">
+          <div className="menu-container">
+             <Link to="/" className="menu-logo">
+               FruitShare
+             </Link>
+             <div className='navmenuContainer'>
+               <ul className='nav-menu'>
+                 <li className='menu-item'>
+                  <Link to='/Homeowners' className='menu-links'>
+                     Homeowners
+                   </Link>
+                 </li>
+                 <li className='menu-item'>
+                   <Link to='/Donations' className='menu-links'>
+                     My Donations
+                   </Link>
+                 </li>
+                 <li className='menu-item'>
+                   <Link to='/Volunteer' className='menu-links'>
+                     Volunteer
+                   </Link>
+                 </li>
+                 <li>
+                   
+                   <Login />
+                 </li>
+               </ul>
+             </div>
+           </div>
+         </nav>
+      )}
     </>
   );
 }
