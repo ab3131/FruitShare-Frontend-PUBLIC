@@ -69,20 +69,55 @@ li img {
 }
 
 #dropdown-basic {
-    background-color: blue;
     border-radius: 0.1;
-    color: none;
+
+    font-size: 1.5rem;
+    color: rgb(83, 83, 83);
     margin: none;
 
     scale: 1;
 }
 
-.dropdownLinks {
+.customDropDownToggle {
+    background-color: transparent !important;
+    font-size: 1.5rem;
+    color: rgb(83, 83, 83) !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.customDropDownToggle:hover, .customDropDownToggle:focus, .customDropDownToggle:active {
+    background-color: transparent !important;
+    color: #3b4041 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.submenuLink {
+    font-size: 1.5rem;
+    color: #3b4041;
     text-decoration: none;
-    color: black;
+}
+
+.dropdownLinks {
+    padding: 0.5rem 1rem;
+    height: 80px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #3b4041;
+}
+
+.resourcesDropdown {
+    background-color: white;
+    font-size: 1.5rem;
+    color: #3b4041;
+    text-decoration: none;
 }
 
 @media screen and (max-width: 1000px) {
+    .dropdownMobile {
+        width: 100%;
+    }
     
     .menu-mobile {
         z-index: 999;

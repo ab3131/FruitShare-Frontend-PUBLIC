@@ -2,7 +2,12 @@ import React, { useEffect, useState } from "react";
 import { Link, useLocation } from 'react-router-dom';
 import { IoClose, IoMenu } from "react-icons/io5";
 import './Menu.css';
-import Login from './Login'; // Import the Login component
+import Login from './Login'; 
+import 'react-dropdown/style.css';
+
+import Button from 'react-bootstrap/Button';
+import ButtonGroup from 'react-bootstrap/ButtonGroup';
+import Dropdown from 'react-bootstrap/Dropdown';
 
 function Menu() {
   const [isMobile, setIsMobile] = useState(window.innerWidth < 1000);
@@ -53,10 +58,23 @@ function Menu() {
               <h2 className='mobile-menu-title'>FruitShare</h2>
               <div className = 'menu-items'>
               <ul className="nav-menu-mobile">
-                <li className='menu-item'>
-                  <Link to='/Homeowners' className='menu-links'>
-                    Homeowners
-                  </Link>
+              <li className='menu-item'>
+                  <Dropdown className='menu-links' as={ButtonGroup}>
+                    <Link to='/Homeowners' className='submenuLink'>Homeowners</Link>
+                    <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
+
+                    <Dropdown.Menu className='dropdownMobile'>
+                      <Dropdown.Item>
+                        <Link to='/Blog' className='submenuLink'>Blog</Link>
+                      </Dropdown.Item>
+                      <Dropdown.Item>
+                        <Link to='/Feedback' className='submenuLink'>Feedback</Link>
+                      </Dropdown.Item>
+                      <Dropdown.Item>
+                        <Link to='/FAQ' className='submenuLink'>FAQ</Link>
+                      </Dropdown.Item>
+                    </Dropdown.Menu>
+                  </Dropdown>
                 </li>
                 <li className='menu-item'>
                   <Link to='/Donations' className='menu-links'>
@@ -85,11 +103,24 @@ function Menu() {
              </Link>
              <div className='navmenuContainer'>
                <ul className='nav-menu'>
-                 <li className='menu-item'>
-                  <Link to='/Homeowners' className='menu-links'>
-                     Homeowners
-                   </Link>
-                 </li>
+               <li className='menu-item'>
+                  <Dropdown className='menu-links' as={ButtonGroup}>
+                    <Link to='/Homeowners' className='submenuLink'>Homeowners</Link>
+                    <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
+
+                    <Dropdown.Menu>
+                      <Dropdown.Item>
+                        <Link to='/Blog' className='submenuLink'>Blog</Link>
+                      </Dropdown.Item>
+                      <Dropdown.Item>
+                        <Link to='/Feedback' className='submenuLink'>Feedback</Link>
+                      </Dropdown.Item>
+                      <Dropdown.Item>
+                        <Link to='/FAQ' className='submenuLink'>FAQ</Link>
+                      </Dropdown.Item>
+                    </Dropdown.Menu>
+                  </Dropdown>
+                </li>
                  <li className='menu-item'>
                    <Link to='/Donations' className='menu-links'>
                      My Donations

@@ -99,17 +99,6 @@ function Login() {
                 </button>
               </Link>
             </div>
-            
-            {/* <Dropdown.Item>
-                <Link className="dropdownLinks" to='/LoginPage'>
-                    Login
-                </Link>
-            </Dropdown.Item>
-            <Dropdown.Item>
-                <Link className="dropdownLinks" to='/SignUpPage'>
-                    Sign Up
-                </Link> 
-            </Dropdown.Item> */}
         </>
       );
     }

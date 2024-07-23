@@ -5,7 +5,11 @@
     background-color: white;
     display: block;
     margin: auto;
-    padding: auto;
+    padding: 2%;
+
+    background-color: #f9f9f9;
+    box-shadow: 12px 12px 12px rgba(0, 0, 0, 0.1),
+    -10px -10px 10px white;
     
 }
 .parentdiv1 {

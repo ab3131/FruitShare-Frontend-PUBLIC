@@ -15,6 +15,8 @@
     "react-countup": "^6.5.3",
     "react-datepicker": "^7.3.0",
     "react-dom": "^18.3.1",
+    "react-dropdown": "^1.11.0",
+    "react-google-forms-hooks": "^1.2.4",
     "react-icons": "^5.2.1",
     "react-multi-carousel": "^2.8.5",
     "react-notifications": "^1.7.4",
