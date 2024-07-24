@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
 import '../pages/Donations.css';
@@ -6,6 +6,8 @@ import Button from '../Button';
 import Popup from 'reactjs-popup';
 import createRoot from 'react-dom/client';
 import Card from 'react-bootstrap/Card';
+import emailjs from '@emailjs/browser';
+
 
 
 function Donations() {
@@ -16,7 +18,32 @@ function Donations() {
   const [schedDay, setSchedDay] = useState("");
   const [schedTime, setSchedTime] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
+ 
+  //confirmation email code
+  const sendEmail = (toName, date, time, to_email) => {
 
+    const templateParams = {
+      to_name: toName,
+      date: date,
+      time: time,
+      to_email: to_email, 
+    };
+
+    emailjs.send(
+      'fruitshare',
+      'pick_request_confirm', 
+      templateParams,
+      'hw-e4NXTuzPQ4Tys-'
+    )
+    .then((response) => {
+      console.log('SUCCESS!', response.status, response.text);
+    })
+    .catch((err) => {
+      console.log('FAILED...', err);
+    });
+  };
+
+  
   // Add a new PickRequest
   const addRequest = async (name, address, fruit, schedDay, schedTime) => {
     if(localStorage.getItem('userEmail') != null) {
@@ -41,7 +68,9 @@ function Donations() {
           "isCompleted": false
         });
         alert("Your request has been submitted!");
+        sendEmail(name.toString(), schedDay.toString(), schedTime.toString(), localStorage.getItem('userEmail'))
         window.location.reload()
+        
         console.log('done');
       } catch (error) {
         console.error("Something went wrong:", error);
@@ -49,6 +78,7 @@ function Donations() {
       }
     }
     else {
+      await sendEmail('Arav', '7/22/2024', '3:45', 'aditya2008jha@gmail.com')
       alert('Please sign in to make a pick request')
     }
   };
