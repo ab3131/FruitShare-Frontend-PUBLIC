@@ -11,7 +11,7 @@ function About() {
                 <h4>
                     Hi there! <br /><br />
 
-                    We are two high schoolers from the San Francisco Bay Area with an idea to help our community. 
+                    We are a group of high schoolers from the San Francisco Bay Area with an idea to help our community. 
                     Have you ever been walking outside and noticed trees with hundreds of unpicked fruits falling 
                     to the ground? We have, and we’ve realized that many homeowners have more fruits than they 
                     can use. <br /><br />
@@ -27,7 +27,7 @@ function About() {
                 </h4>
             </div>
             <div className='imgContainer'>
-                <img src={banner}></img>
+                <img src={banner} alt='About banner'></img>
             </div>
         </div></center>
     </>

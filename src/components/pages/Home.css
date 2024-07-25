@@ -3,19 +3,19 @@ body {
 }
 
 h1 {
-    font-family: sans-serif;
+    font-family: var(--large-font);
     font-weight: bold;
     font-size: var(--title-size-laptop);
 }
 
 h2 {
-    font-family: sans-serif;
+    font-family: var(--large-font);
     font-weight: bold;
     font-size: var(--header-size-laptop);   
 }
 
 h4 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--body-font);
     color: var(--text-color);
     font-size: var(--content-text-size-laptop);
 }

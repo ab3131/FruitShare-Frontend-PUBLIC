@@ -1,5 +1,5 @@
 .aboutContainer {
-    display: grid;
+    display: flex;
     grid-template-columns: 40% 60%;
     column-gap: 5%;
 
@@ -9,20 +9,25 @@
 
 .blurb {
     text-align: left;
+    flex: 1;
 }
 
 .blurb .signature {
-    font-style: italic;
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    color: black;
 }
 
 .imgContainer {
     margin: none;
     padding: none;
+
+    flex: 1;
 }
 
 .imgContainer img {
     width: 100%;
-    height: 100%;
+    height: 90%;
     object-fit: cover;
     object-position: 0 0 0 0;
 }
