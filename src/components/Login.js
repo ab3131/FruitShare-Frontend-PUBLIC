@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import blankPfp from '../components/images/blank-pfp.png';
 import Dropdown from 'react-bootstrap/Dropdown';
 import Image from 'react-bootstrap/Image';
+import './Login.css'
 
 import { useNavigate } from 'react-router-dom'
 
@@ -61,46 +62,53 @@ function Login() {
     if (user.name) {
       return (
         <>
-          <Dropdown.Item>
-            <Link className="dropdownLinks" to="/PageNotFound">My profile</Link>
-          </Dropdown.Item>
-          <Dropdown.Item>
-            <Link className="dropdownLinks" to="/Homeowners">Dashboard</Link>
-          </Dropdown.Item>
-          <Dropdown.Divider />
-          <Dropdown.Item onClick={handleLogout}>
-            Logout
-          </Dropdown.Item>
+          <Dropdown>
+            <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
+              <Image className='menu-links' src={blankPfp} alt='PFP' />
+            </Dropdown.Toggle>
+
+            <Dropdown.Menu>
+              <Dropdown.Item>
+               <Link className="dropdownLinks" to="/Donations">My Donations</Link>
+              </Dropdown.Item>
+              <Dropdown.Item>
+                <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
+              </Dropdown.Item>
+              <Dropdown.Divider />
+              <Dropdown.Item onClick={handleLogout}>
+               Logout
+              </Dropdown.Item>
+            </Dropdown.Menu>
+        </Dropdown>
+          
+          
         </>
       );
     } else {
       return (
         <>
-            <Dropdown.Item>
-                <Link className="dropdownLinks" to='/LoginPage'>
-                    Login
-                </Link>
-            </Dropdown.Item>
-            <Dropdown.Item>
-                <Link className="dropdownLinks" to='/SignUpPage'>
-                    Sign Up
-                </Link> 
-            </Dropdown.Item>
+            <div className='loginButtons'>
+              <Link to='/LoginPage'>
+                <button className='loginTitle'>
+                  Login
+                </button>
+              </Link>
+              <Link to='/SignUpPage'>
+                <button className='signupTitle'>
+                      Sign Up
+                </button>
+              </Link>
+            </div>
         </>
       );
     }
   };
 
   return (
-    <Dropdown>
-      <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
-        <Image className='menu-links' src={blankPfp} alt='PFP' />
-      </Dropdown.Toggle>
-
-      <Dropdown.Menu>
-        {renderDropdownMenu()}
-      </Dropdown.Menu>
-    </Dropdown>
+    <div className='loginStuff'>
+      {renderDropdownMenu()}
+    </div>
+    
   );
 }
 

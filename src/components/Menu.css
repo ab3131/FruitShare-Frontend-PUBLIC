@@ -25,26 +25,28 @@
 
 .menu-logo {
     text-decoration: none;
-    color: #34a203;
+    background: linear-gradient(to right, #5cbc33, rgb(48, 159, 129));
+    background-clip: text;
+    color: transparent;
+    
     font-weight: 800;
-
-    font-size: 2.2rem;
+    font-size: 2.5rem;
 }
 
 .navmenuContainer {
     height: 80px;
-    width: 60% vw;
+    width: 80% vw;
     margin: none;
     padding: none;
 }
 
 .nav-menu {
     display: grid;
-    grid-template-columns: repeat(5, auto);
+    grid-template-columns: repeat(4, auto);
     grid-gap: 10px;
     list-style: none;
     text-align: center;
-    width: 60vw;
+    width: 70vw;
     justify-content: end;
 }
 
@@ -67,15 +69,140 @@ li img {
 }
 
 #dropdown-basic {
-    background-color: blue;
     border-radius: 0.1;
-    color: none;
+
+    font-size: 1.5rem;
+    color: rgb(83, 83, 83);
     margin: none;
 
     scale: 1;
 }
 
-.dropdownLinks {
+.customDropDownToggle {
+    background-color: transparent !important;
+    font-size: 1.5rem;
+    color: rgb(83, 83, 83) !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.customDropDownToggle:hover, .customDropDownToggle:focus, .customDropDownToggle:active {
+    background-color: transparent !important;
+    color: #3b4041 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.submenuLink {
+    font-size: 1.5rem;
+    color: #3b4041;
     text-decoration: none;
-    color: black;
+}
+
+.dropdownLinks {
+    padding: 0.5rem 1rem;
+    height: 80px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #3b4041;
+}
+
+.resourcesDropdown {
+    background-color: white;
+    font-size: 1.5rem;
+    color: #3b4041;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 1000px) {
+    .dropdownMobile {
+        width: 100%;
+    }
+    
+    .menu-mobile {
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+
+        padding-left: 5%;
+        padding-top: 5%;
+        margin-bottom: none;
+        padding-bottom: none;
+
+        position: absolute;
+        left: 0%;
+        top: 0%;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+
+        background-color: white;
+        color: black;
+        align-items:left;
+    }
+
+    .mobileMenuBar {
+        padding: 5%;
+        width: 100%;
+    }
+
+    .mobile-menu-title {
+        text-decoration: none;
+        background: linear-gradient(to right, #5cbc33, rgb(48, 159, 129));
+        background-clip: text;
+        color: transparent;
+        
+        font-weight: 800;
+        font-size: 2.2rem;
+    }
+
+    .menu-toggle-button {
+        display: flex;
+        justify-content: right;
+        float: right;
+        flex-direction:right;
+        margin: 5px;
+        padding: 5px;
+        border-radius: 4px;
+        background-color: var(--primary-color);
+        scale: 5vw;
+    }
+
+    .menu-toggle-open{
+        justify-content:center;
+        float:right;
+        width: 6%;
+        display:flex;
+        flex-direction:right;
+        margin: 5px;
+        margin-bottom: 3%;
+        padding: 5px;
+        border-radius: 4px;
+        background-color: var(--primary-color);
+        scale: 5vw;
+    }
+
+    .mobileMenuBarItems {
+        float: right;
+        padding: none;
+        margin: none;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .mobileMenuBarItems .menu-toggle-button {
+        margin-top: 10%;
+        flex: 1;
+
+        font-size: 1.4rem;
+        padding: 5px;
+    }
+
+    .mobileMenuBarItems Login {
+        margin-top: 10%;
+        flex: 1;
+    }
+    
 }

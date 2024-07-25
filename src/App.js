@@ -3,6 +3,7 @@ import logo from './logo.svg';
 import Menu from './components/Menu';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
+import './index.css'
 import Home from './components/pages/Home';
 import Homeowners from './components/pages/Homeowners';
 import Donations from './components/pages/Donations';
@@ -12,6 +13,7 @@ import Footer from './components/Footer'
 import FAQ from './components/pages/FAQ';
 import LoginPage from './components/pages/LoginPage'
 import SignUpPage from './components/pages/SignUpPage'
+import Feedback from './components/pages/Feedback'
 
 import { GoogleLogin } from '@react-oauth/google';
 
@@ -28,8 +30,9 @@ function App() {
         <Route path='/Volunteer' element={<Volunteer />}/>
         <Route path='/PageNotFound' element={<PageNotFound />}/>
         <Route path='/FAQ' element={<FAQ />}/>
-        <Route path='/LoginPage' element={<LoginPage/>}/>
-        <Route path='/SignUpPage' element={<SignUpPage/>}/>
+        <Route path='/LoginPage' element={<LoginPage />}/>
+        <Route path='/SignUpPage' element={<SignUpPage />}/>
+        <Route path='/Feedback' element = {<Feedback />}/>
       </Routes>
       <Footer />
     </Router>

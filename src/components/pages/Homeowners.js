@@ -20,7 +20,7 @@ function Homeowners() {
   return (
     <>
       <div className = "header">
-          <h1 className = "heady"> The Process </h1>
+          <h2> The Process </h2>
         
           <div className = "section">
               <h4>To begin, please submit a {"\t"}
@@ -41,7 +41,7 @@ function Homeowners() {
           <br></br>
           <br></br>
 
-          <h1 className = 'heady'>What Can I Donate?</h1>
+          <h2>What Can I Donate?</h2>
           <div className = 'section'>
             <h4>Different fruits have varying windows in which they grow. Make sure your fruit is ripe, and ready to pick to ensure that no fruit goes to waste during harvests. 
               If you tree hasn't started to bear fruit yet, use the information below to learn more about fruit growing patterns. </h4>

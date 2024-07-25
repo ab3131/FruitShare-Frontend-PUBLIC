@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react';
 import '../../App.css'
 import './Home.css'
 import fpfi from '../images/fruitfestPlaceholder.png'
@@ -13,6 +13,24 @@ import Carousel from '../Carousel'
 
 
 function Home () {
+    const [show, setShow] = useState(3);
+
+    const handleResize = () => {
+        if (window.innerWidth < 700) {
+            setShow(1);
+        } else if(window.innerWidth < 1000) {
+            setShow(2);
+        } else {
+            setShow(3);
+        }
+    };
+
+    useEffect(() => {
+        handleResize(); // Set initial value
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+    
     return (
         <>
             <div className='bodyContainer'>
@@ -36,14 +54,14 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer Image"></img>
-                        <h2><CountUp end = {2} duration={3} className = "vstats"></CountUp></h2>
+                        <h2><CountUp end = {4} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
                         
 
                     </div>
                     <div className = 'homeownersStats'>
                         <img className="himage" src = {hsketch} alt="Home Image"></img>
-                        <h2><CountUp end = {3} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {4} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                         
                     </div>
@@ -58,13 +76,13 @@ function Home () {
             <br></br>
             <br></br>
             <center>
-            <h1>Resources and Blogs</h1>
+            <h2>Resources and Blogs</h2>
             <br></br>
             <br></br>
                 <div className = "blogs">
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Tips and Guides */}
-                    <Carousel show={3}>
+                    <Carousel show={show}>
                         <div>
                             <Card className = 'blog' style={{ width: '18rem' }}>
                                 <Card.Body>
@@ -128,7 +146,7 @@ function Home () {
                 <div className = "blogs">
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Blog Content */}
-                    <Carousel show={3}>
+                    <Carousel show={show}>
                     <div>
                         <Card className = 'blog' style={{ width: '18rem' }}>
                             <Card.Body>

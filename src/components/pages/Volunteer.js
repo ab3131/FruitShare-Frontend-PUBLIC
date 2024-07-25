@@ -7,7 +7,7 @@ function Volunteer() {
     <center>
         <div className="contentContainer">
           <h2>If you are interested in volunteering for our organization, contact us at:</h2>
-          <h4>adityajha2008@gmail.com</h4>
+          <h4>aditya2008jha@gmail.com</h4>
         </div>
         </center>
     </>

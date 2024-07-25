@@ -1,13 +1,37 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+ 
+:root {
+  --title-size-laptop: 3.5vw;
+  --header-size-laptop: 3vw;
+  --content-text-size-laptop: 1.5vw;
+
+  --title-size-mobile: 8vw;
+  --header-size-mobile: 8vw;
+  --content-text-size-mobile: 4vw;
+
+  --primary-color: ##5cbc33;
+  --text-color: rgb(83, 83, 83);
+  --body-color: hsl(0, 0%, 6%);
+  --body-font: Arial, Helvetica, sans-serif;
+  --second-font: "Dancing Script", cursive;
+  --h2-font-size: 1.25rem;
+  --small-font-size: 0.813rem;
+  --font-semi-bold: 600;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
 }
