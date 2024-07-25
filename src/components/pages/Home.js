@@ -16,8 +16,10 @@ function Home () {
     const [show, setShow] = useState(3);
 
     const handleResize = () => {
-        if (window.innerWidth < 780) {
+        if (window.innerWidth < 700) {
             setShow(1);
+        } else if(window.innerWidth < 1000) {
+            setShow(2);
         } else {
             setShow(3);
         }

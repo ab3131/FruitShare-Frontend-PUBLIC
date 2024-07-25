@@ -181,5 +181,28 @@ li img {
         background-color: var(--primary-color);
         scale: 5vw;
     }
+
+    .mobileMenuBarItems {
+        float: right;
+        padding: none;
+        margin: none;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .mobileMenuBarItems .menu-toggle-button {
+        margin-top: 10%;
+        flex: 1;
+
+        font-size: 1.4rem;
+        padding: 5px;
+    }
+
+    .mobileMenuBarItems Login {
+        margin-top: 10%;
+        flex: 1;
+    }
     
 }
