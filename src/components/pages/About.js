@@ -1,0 +1,37 @@
+import React from 'react'
+import './About.css'
+import banner from '../images/aboutUsBanner.png'
+
+function About() {
+  return (
+    <>
+        <center><div className='aboutContainer'>
+            <div className='blurb'>
+                <h1>About Us</h1>
+                <h4>
+                    Hi there! <br /><br />
+
+                    We are two high schoolers from the San Francisco Bay Area with an idea to help our community. 
+                    Have you ever been walking outside and noticed trees with hundreds of unpicked fruits falling 
+                    to the ground? We have, and we’ve realized that many homeowners have more fruits than they 
+                    can use. <br /><br />
+
+                    Our mission is to reduce this wastage by providing homeowners with the resources they need to 
+                    put their surplus fruits to good use. If you have extra fruits and want to help your community, 
+                    register to get your fruits picked and make a difference today. <br /><br />
+
+                    Thanks! <br /><br />
+
+                    <h4 className='signature'>Aditya Jha and Arav Bansal</h4>
+
+                </h4>
+            </div>
+            <div className='imgContainer'>
+                <img src={banner}></img>
+            </div>
+        </div></center>
+    </>
+  )
+}
+
+export default About

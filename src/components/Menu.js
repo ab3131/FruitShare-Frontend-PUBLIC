@@ -89,6 +89,11 @@ function Menu() {
                     Volunteer
                   </Link>
                 </li>
+                <li className='menu-item'>
+                  <Link to='/About' className='menu-links'>
+                    About Us
+                  </Link>
+                </li>
               </ul>
               </div>
             </nav>
@@ -131,6 +136,11 @@ function Menu() {
                      Volunteer
                    </Link>
                  </li>
+                 <li className='menu-item'>
+                  <Link to='/About' className='menu-links'>
+                    About Us
+                  </Link>
+                </li>
                  <li>
                    
                    <Login />

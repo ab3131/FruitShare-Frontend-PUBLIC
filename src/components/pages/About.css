@@ -1,0 +1,28 @@
+.aboutContainer {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    column-gap: 5%;
+
+    padding: 5%;
+    width: 80%;
+}
+
+.blurb {
+    text-align: left;
+}
+
+.blurb .signature {
+    font-style: italic;
+}
+
+.imgContainer {
+    margin: none;
+    padding: none;
+}
+
+.imgContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0 0 0 0;
+}

@@ -14,6 +14,7 @@ import FAQ from './components/pages/FAQ';
 import LoginPage from './components/pages/LoginPage'
 import SignUpPage from './components/pages/SignUpPage'
 import Feedback from './components/pages/Feedback'
+import About from './components/pages/About'
 
 import { GoogleLogin } from '@react-oauth/google';
 
@@ -24,15 +25,16 @@ function App() {
     <Router>
       <Menu />
       <Routes>
-        <Route path='/' element={<Home />}/>
-        <Route path = "/Homeowners" element={<Homeowners />}/>
-        <Route path='/Donations' element={<Donations />}/>
-        <Route path='/Volunteer' element={<Volunteer />}/>
-        <Route path='/PageNotFound' element={<PageNotFound />}/>
+        <Route path='/' element={<Home />} />
+        <Route path = "/Homeowners" element={<Homeowners />} />
+        <Route path='/Donations' element={<Donations />} />
+        <Route path='/Volunteer' element={<Volunteer />} />
+        <Route path='/PageNotFound' element={<PageNotFound />} />
         <Route path='/FAQ' element={<FAQ />}/>
-        <Route path='/LoginPage' element={<LoginPage />}/>
-        <Route path='/SignUpPage' element={<SignUpPage />}/>
-        <Route path='/Feedback' element = {<Feedback />}/>
+        <Route path='/LoginPage' element={<LoginPage />} />
+        <Route path='/SignUpPage' element={<SignUpPage />} />
+        <Route path='/Feedback' element = {<Feedback />} />
+        <Route path='/About' element = {<About />} />
       </Routes>
       <Footer />
     </Router>
