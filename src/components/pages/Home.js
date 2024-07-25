@@ -52,20 +52,19 @@ function Home () {
                 );
                 if (isVisible) {
                     cardRefs.current.forEach((card, index) => {
-                        card.classList.add('animate');
-                        card.style.animationDelay = `${index * 0.2}s`;
+                        if (card) {
+                            card.classList.add('animate');
+                            card.style.animationDelay = `${index * 0.2}s`;
+                        }
                     });
                 }
             }
         };
-
+    
         window.addEventListener('scroll', handleScroll);
-        // Initial check on component mount
-        handleScroll();
-
-        return () => {
-            window.removeEventListener('scroll', handleScroll);
-        };
+        handleScroll(); // Initial check on component mount
+    
+        return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
     return (
@@ -83,7 +82,7 @@ function Home () {
                         }}
                         options={{
                         delay: 40,
-                        cursor: '🍎',
+                        cursor: '',
                         loop: false,
 
                         }}
@@ -133,7 +132,7 @@ function Home () {
             <br></br>
             <br></br>
             
-                <div className = "blogs">
+                <div className = "blogs" ref={elementRef}>
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Tips and Guides */}
                     <Carousel className='animationHook' show={show}>
