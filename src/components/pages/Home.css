@@ -107,37 +107,19 @@ h5 {
     margin: auto;
     padding: none;
     justify-content: center;
-    align-items:center;
+    align-items: center;
     flex: 45%;
-  }
-  
-.volunteerStats {
+}
+
+.volunteerStats, .homeownersStats, .fruitStats {
     position: relative;
-    float: left;
     flex: 15%;
     margin: none;
     padding: none;
     justify-content: center;
-    align-items:center;
+    align-items: center;
 }
 
-.homeownersStats {
-    float: middle;
-    flex: 15%;
-    margin: none;
-    padding: none;
-    justify-content: center;
-    align-items:center;
-}
-
-.fruitStats {
-    float: right;
-    flex: 15%;
-    margin: none;
-    padding: none;
-    justify-content: center;
-    align-items:center;
-}
 .vimage{
     max-width: 20%;
     width: auto;
@@ -160,6 +142,29 @@ h5 {
 
     margin-bottom: 3%;
 }
+
+/* css for the cool blogs and resources animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.card {
+    opacity: 0; /* Start invisible */
+    transform: scale(0.9); /* Slightly scaled down initially */
+    animation: fadeIn 1s forwards;
+}
+
+.card.animate {
+    animation: fadeIn 1s forwards;
+}
+
 
 .footer {
     padding: 3%;

@@ -82,9 +82,9 @@ function Home () {
                 <div className = "blogs">
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Tips and Guides */}
-                    <Carousel show={show}>
+                    <Carousel className='animationHook' show={show}>
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade1 card' style={{ width: '18rem', animationDelay: '0.2s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Homeowners</Card.Title>
                                     <Card.Text>
@@ -98,7 +98,7 @@ function Home () {
                         </div>
                     
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade2 card' style={{ width: '18rem', animationDelay: '0.4s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Volunteers</Card.Title>
                                     <Card.Text>
@@ -112,7 +112,7 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade3 card' style={{ width: '18rem', animationDelay: '0.6' }}>
                                 <Card.Body>
                                     <Card.Title>How to prepare to get your fruits picked</Card.Title>
                                     <Card.Text>
@@ -126,7 +126,7 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card style={{ width: '18rem' }}>
                                 <Card.Body>
                                     <Card.Title>Become more than a volunteer</Card.Title>
                                     <Card.Text>
@@ -148,7 +148,7 @@ function Home () {
                     {/* Blog Content */}
                     <Carousel show={show}>
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade6 card' style={{ width: '18rem', animationDelay: '1.2s' }}>
                             <Card.Body>
                                 <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
                                 <Card.Text>
@@ -163,7 +163,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade5 card' style={{ width: '18rem', animationDelay: '1s' }}>
                             <Card.Body>
                                 <Card.Title>How to revive a garden</Card.Title>
                                 <Card.Text>
@@ -177,7 +177,7 @@ function Home () {
                     </div>
                     
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade4 card' style={{ width: '18rem', animationDelay: '0.8s' }}>
                             <Card.Body>
                                 <Card.Title>The healthiest fruits no one is growing</Card.Title>
                                 <Card.Text>
@@ -191,7 +191,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card style={{ width: '18rem' }}>
                             <Card.Body>
                                 <Card.Title>The most efficient way to water your plants</Card.Title>
                                 <Card.Text>
