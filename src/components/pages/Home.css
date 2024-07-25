@@ -156,13 +156,12 @@ h5 {
 }
 
 .card {
-    opacity: 0; /* Start invisible */
-    transform: scale(0.9); /* Slightly scaled down initially */
-    animation: fadeIn 1s forwards;
+    opacity: 0; 
+    transform: scale(0.9);
 }
 
 .card.animate {
-    animation: fadeIn 1s forwards;
+    animation: fadeIn 1s forwards; 
 }
 
 

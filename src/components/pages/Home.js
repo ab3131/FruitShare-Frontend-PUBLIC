@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { useInViewport } from 'react-in-viewport';
 import '../../App.css'
 import './Home.css'
 import fpfi from '../images/fruitfestPlaceholder.png'
@@ -14,6 +15,8 @@ import Carousel from '../Carousel'
 import './About.css'
 import banner from '../images/aboutUsBanner.png'
 import fillerImage from '../images/blank-pfp.png'
+
+import Typewriter from "typewriter-effect";
 
 
 function Home () {
@@ -35,11 +38,57 @@ function Home () {
         return () => window.removeEventListener('resize', handleResize);
     }, []);
     
+    const elementRef = useRef(null); // Ref for visibility check
+    const cardRefs = useRef([]);
+    useEffect(() => {
+        const handleScroll = () => {
+            if (elementRef.current) {
+                const rect = elementRef.current.getBoundingClientRect();
+                const isVisible = (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+                if (isVisible) {
+                    cardRefs.current.forEach((card, index) => {
+                        card.classList.add('animate');
+                        card.style.animationDelay = `${index * 0.2}s`;
+                    });
+                }
+            }
+        };
+
+        window.addEventListener('scroll', handleScroll);
+        // Initial check on component mount
+        handleScroll();
+
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+        };
+    }, []);
+
     return (
         <>
             <div className='bodyContainer'>
                 <div className='columnLeft'>
-                    <h1>We don't let any fruits go to waste</h1>
+                    <h1></h1>
+                    <h1>
+                    <Typewriter
+                        onInit={(typewriter) => {
+                        typewriter
+                            .typeString("We don't let any fruits go to waste.")
+                            .pauseFor(1000) // Optional pause after typing is complete
+                            .start();
+                        }}
+                        options={{
+                        delay: 40,
+                        cursor: '🍎',
+                        loop: false,
+
+                        }}
+                    />
+                    </h1>
                     <h4>Join our mission to link homeowners who have a surplus of fruits to communities and organizations that could benefit from that extra produce. </h4>
                     
                     <Link to='/Donations?request=new'>
@@ -83,12 +132,13 @@ function Home () {
             <h2>Resources and Blogs</h2>
             <br></br>
             <br></br>
+            
                 <div className = "blogs">
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Tips and Guides */}
                     <Carousel className='animationHook' show={show}>
                         <div>
-                            <Card className = 'fade1 card' style={{ width: '18rem', animationDelay: '0.2s' }}>
+                            <Card className = 'fade1 card' ref={(el) => cardRefs.current[0] = el} style={{ width: '18rem', animationDelay: '0.2s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Homeowners</Card.Title>
                                     <Card.Text>
@@ -102,7 +152,7 @@ function Home () {
                         </div>
                     
                         <div>
-                            <Card className = 'fade2 card' style={{ width: '18rem', animationDelay: '0.4s' }}>
+                            <Card className = 'fade2 card' ref={(el) => cardRefs.current[1] = el} style={{ width: '18rem', animationDelay: '0.4s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Volunteers</Card.Title>
                                     <Card.Text>
@@ -116,7 +166,7 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'fade3 card' style={{ width: '18rem', animationDelay: '0.6' }}>
+                            <Card className = 'fade3 card' ref={(el) => cardRefs.current[2] = el} style={{ width: '18rem', animationDelay: '0.6' }}>
                                 <Card.Body>
                                     <Card.Title>How to prepare to get your fruits picked</Card.Title>
                                     <Card.Text>
@@ -152,7 +202,7 @@ function Home () {
                     {/* Blog Content */}
                     <Carousel show={show}>
                     <div>
-                        <Card className = 'fade6 card' style={{ width: '18rem', animationDelay: '1.2s' }}>
+                        <Card className = 'fade6 card' ref={(el) => cardRefs.current[6] = el} style={{ width: '18rem', animationDelay: '1.2s' }}>
                             <Card.Body>
                                 <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
                                 <Card.Text>
@@ -167,7 +217,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'fade5 card' style={{ width: '18rem', animationDelay: '1s' }}>
+                        <Card className = 'fade5 card' ref={(el) => cardRefs.current[5] = el} style={{ width: '18rem', animationDelay: '1s' }}>
                             <Card.Body>
                                 <Card.Title>How to revive a garden</Card.Title>
                                 <Card.Text>
@@ -181,7 +231,7 @@ function Home () {
                     </div>
                     
                     <div>
-                        <Card className = 'fade4 card' style={{ width: '18rem', animationDelay: '0.8s' }}>
+                        <Card className = 'fade4 card' ref={(el) => cardRefs.current[4] = el} style={{ width: '18rem', animationDelay: '0.8s' }}>
                             <Card.Body>
                                 <Card.Title>The healthiest fruits no one is growing</Card.Title>
                                 <Card.Text>
