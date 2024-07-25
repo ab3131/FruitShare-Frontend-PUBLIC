@@ -68,7 +68,7 @@ function Donations() {
           "isCompleted": false
         });
         alert("Your request has been submitted!");
-        sendEmail(name.toString(), schedDay.toString(), schedTime.toString(), localStorage.getItem('userEmail'))
+        //sendEmail(name.toString(), schedDay.toString(), schedTime.toString(), localStorage.getItem('userEmail'))
         window.location.reload()
         
         console.log('done');
@@ -78,7 +78,7 @@ function Donations() {
       }
     }
     else {
-      await sendEmail('Arav', '7/22/2024', '3:45', 'aditya2008jha@gmail.com')
+      //sendEmail('Arav', '7/22/2024', '3:45', 'aditya2008jha@gmail.com')
       alert('Please sign in to make a pick request')
     }
   };
