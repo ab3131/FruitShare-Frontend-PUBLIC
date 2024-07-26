@@ -1,5 +1,5 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import Menu from './components/Menu';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
@@ -14,28 +14,28 @@ import FAQ from './components/pages/FAQ';
 import LoginPage from './components/pages/LoginPage'
 import SignUpPage from './components/pages/SignUpPage'
 import Feedback from './components/pages/Feedback'
-
-import { GoogleLogin } from '@react-oauth/google';
+import About from './components/pages/About'
 
 function App() {
   
   return (
     <>
-    <Router>
-      <Menu />
-      <Routes>
-        <Route path='/' element={<Home />}/>
-        <Route path = "/Homeowners" element={<Homeowners />}/>
-        <Route path='/Donations' element={<Donations />}/>
-        <Route path='/Volunteer' element={<Volunteer />}/>
-        <Route path='/PageNotFound' element={<PageNotFound />}/>
-        <Route path='/FAQ' element={<FAQ />}/>
-        <Route path='/LoginPage' element={<LoginPage />}/>
-        <Route path='/SignUpPage' element={<SignUpPage />}/>
-        <Route path='/Feedback' element = {<Feedback />}/>
-      </Routes>
-      <Footer />
-    </Router>
+      <Router>
+        <Menu />
+        <Routes>
+          <Route path='/' element={<Home />} />
+          <Route path = "/Homeowners" element={<Homeowners />} />
+          <Route path='/Donations' element={<Donations />} />
+          <Route path='/Volunteer' element={<Volunteer />} />
+          <Route path='/PageNotFound' element={<PageNotFound />} />
+          <Route path='/FAQ' element={<FAQ />}/>
+          <Route path='/LoginPage' element={<LoginPage />} />
+          <Route path='/SignUpPage' element={<SignUpPage />} />
+          <Route path='/Feedback' element = {<Feedback />} />
+          <Route path='/About' element = {<About />} />
+        </Routes>
+        <Footer />
+      </Router>
     </>
   );
 }

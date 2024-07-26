@@ -42,7 +42,7 @@
 
 .nav-menu {
     display: grid;
-    grid-template-columns: repeat(4, auto);
+    grid-template-columns: repeat(5, auto);
     grid-gap: 10px;
     list-style: none;
     text-align: center;
@@ -78,10 +78,12 @@ li img {
     scale: 1;
 }
 
+/* Homeowners dropdown triangle */
 .customDropDownToggle {
     background-color: transparent !important;
-    font-size: 1.5rem;
-    color: rgb(83, 83, 83) !important;
+    font-size: 1.6rem;
+    color: #3b4041;
+    text-decoration: none !important;
     border: none !important;
     box-shadow: none !important;
 }
@@ -93,9 +95,10 @@ li img {
     box-shadow: none !important;
 }
 
+/* Homeowner dropdown word */
 .submenuLink {
-    font-size: 1.5rem;
-    color: #3b4041;
+    font-size: 1.6rem;
+    color: #474a4a;
     text-decoration: none;
 }
 

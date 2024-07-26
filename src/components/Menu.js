@@ -5,7 +5,7 @@ import './Menu.css';
 import Login from './Login'; 
 import 'react-dropdown/style.css';
 
-import Button from 'react-bootstrap/Button';
+
 import ButtonGroup from 'react-bootstrap/ButtonGroup';
 import Dropdown from 'react-bootstrap/Dropdown';
 
@@ -89,6 +89,11 @@ function Menu() {
                     Volunteer
                   </Link>
                 </li>
+                <li className='menu-item'>
+                  <Link to='/About' className='menu-links'>
+                    About Us
+                  </Link>
+                </li>
               </ul>
               </div>
             </nav>
@@ -131,6 +136,11 @@ function Menu() {
                      Volunteer
                    </Link>
                  </li>
+                 <li className='menu-item'>
+                  <Link to='/About' className='menu-links'>
+                    About Us
+                  </Link>
+                </li>
                  <li>
                    
                    <Login />

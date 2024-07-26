@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { useInViewport } from 'react-in-viewport';
 import '../../App.css'
 import './Home.css'
 import fpfi from '../images/fruitfestPlaceholder.png'
@@ -10,6 +11,17 @@ import { Link } from 'react-router-dom'
 import CountUp from 'react-countup';
 import Card from 'react-bootstrap/Card';
 import Carousel from '../Carousel'
+
+import Infographic from '../Infographic';
+
+import './About.css'
+import banner from '../images/aboutUsBanner.png'
+import fillerImage from '../images/blank-pfp.png'
+
+import Typewriter from "typewriter-effect";
+
+import homepageBanner from '../images/Homepage Banner.png'
+import homepageBannerv2 from '../images/Homepage Banner V2.png'
 
 
 function Home () {
@@ -31,11 +43,56 @@ function Home () {
         return () => window.removeEventListener('resize', handleResize);
     }, []);
     
+    const elementRef = useRef(null); // Ref for visibility check
+    const cardRefs = useRef([]);
+    useEffect(() => {
+        const handleScroll = () => {
+            if (elementRef.current) {
+                const rect = elementRef.current.getBoundingClientRect();
+                const isVisible = (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+                if (isVisible) {
+                    cardRefs.current.forEach((card, index) => {
+                        if (card) {
+                            card.classList.add('animate');
+                            card.style.animationDelay = `${index * 0.2}s`;
+                        }
+                    });
+                }
+            }
+        };
+    
+        window.addEventListener('scroll', handleScroll);
+        handleScroll(); // Initial check on component mount
+    
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
     return (
         <>
             <div className='bodyContainer'>
                 <div className='columnLeft'>
-                    <h1>We don't let any fruits go to waste</h1>
+                    <h1></h1>
+                    <h1>
+                    <Typewriter
+                        onInit={(typewriter) => {
+                        typewriter
+                            .typeString("We don't let any fruits go to waste.")
+                            .pauseFor(1000) // Optional pause after typing is complete
+                            .start();
+                        }}
+                        options={{
+                        delay: 40,
+                        cursor: '',
+                        loop: false,
+
+                        }}
+                    />
+                    </h1>
                     <h4>Join our mission to link homeowners who have a surplus of fruits to communities and organizations that could benefit from that extra produce. </h4>
                     
                     <Link to='/Donations?request=new'>
@@ -47,7 +104,7 @@ function Home () {
                 </div>
                 
                 <div className='columnRight'>
-                    <img className="mainImage" src = {fpfi} alt="Cool Image"></img>
+                    <img className="mainImage" src = {homepageBannerv2} alt="Cool Image"></img>
                 </div>
             </div>
             <center>
@@ -79,12 +136,13 @@ function Home () {
             <h2>Resources and Blogs</h2>
             <br></br>
             <br></br>
-                <div className = "blogs">
+            
+                <div className = "blogs" ref={elementRef}>
                     {/* modified carousel component: can hold multiple items in front */}
                     {/* Tips and Guides */}
-                    <Carousel show={show}>
+                    <Carousel className='animationHook' show={show}>
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade1 fadecard' ref={(el) => cardRefs.current[0] = el} style={{ width: '18rem', animationDelay: '0.2s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Homeowners</Card.Title>
                                     <Card.Text>
@@ -98,7 +156,7 @@ function Home () {
                         </div>
                     
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade2 fadecard' ref={(el) => cardRefs.current[1] = el} style={{ width: '18rem', animationDelay: '0.4s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Volunteers</Card.Title>
                                     <Card.Text>
@@ -112,11 +170,11 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card className = 'fade3 fadecard' ref={(el) => cardRefs.current[2] = el} style={{ width: '18rem', animationDelay: '0.6' }}>
                                 <Card.Body>
                                     <Card.Title>How to prepare to get your fruits picked</Card.Title>
                                     <Card.Text>
-                                    Learn how to make your interaction between our volunteers and your precious trees as pproductive as possible.
+                                    Learn how to make your interaction between our volunteers and your precious trees as productive as possible.
                                     </Card.Text>
                                     <Link to='/Volunteer'>
                                         <Button className="variant1">Read More</Button>
@@ -126,7 +184,7 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'blog' style={{ width: '18rem' }}>
+                            <Card style={{ width: '18rem' }}>
                                 <Card.Body>
                                     <Card.Title>Become more than a volunteer</Card.Title>
                                     <Card.Text>
@@ -148,7 +206,7 @@ function Home () {
                     {/* Blog Content */}
                     <Carousel show={show}>
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade6 fadecard' ref={(el) => cardRefs.current[6] = el} style={{ width: '18rem', animationDelay: '1.2s' }}>
                             <Card.Body>
                                 <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
                                 <Card.Text>
@@ -163,7 +221,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade5 fadecard' ref={(el) => cardRefs.current[5] = el} style={{ width: '18rem', animationDelay: '1s' }}>
                             <Card.Body>
                                 <Card.Title>How to revive a garden</Card.Title>
                                 <Card.Text>
@@ -177,7 +235,7 @@ function Home () {
                     </div>
                     
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card className = 'fade4 fadecard' ref={(el) => cardRefs.current[4] = el} style={{ width: '18rem', animationDelay: '0.8s' }}>
                             <Card.Body>
                                 <Card.Title>The healthiest fruits no one is growing</Card.Title>
                                 <Card.Text>
@@ -191,7 +249,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'blog' style={{ width: '18rem' }}>
+                        <Card style={{ width: '18rem' }}>
                             <Card.Body>
                                 <Card.Title>The most efficient way to water your plants</Card.Title>
                                 <Card.Text>
@@ -208,6 +266,62 @@ function Home () {
                 </div>
             </center>
 
+            <br />
+            <br />
+            <div className='aboutBody'>
+            <center>
+            <div className='aboutContainer'>
+                <div className='blurb'>
+                    <Infographic bodyContent={<h1>About Us</h1>}></Infographic>
+                    <h4>
+                        Hi there! <br /><br />
+
+                        We are a group of high schoolers from the San Francisco Bay Area with an idea to help our community. 
+                        Have you ever been walking outside and noticed trees with hundreds of unpicked fruits falling 
+                        to the ground? We have, and we’ve realized that many homeowners have more fruits than they 
+                        can use. <br /><br />
+
+                        Our mission is to reduce this wastage by providing homeowners with the resources they need to 
+                        put their surplus fruits to good use. If you have extra fruits and want to help your community, 
+                        register to get your fruits picked and make a difference today. <br /><br />
+
+                        Thanks! <br /><br />
+
+                        <h4 className='signature'>Aditya Jha and Arav Bansal</h4>
+
+                    </h4>
+                </div>
+                <div className='imgContainer'>
+                    <img src={banner} alt='About banner'></img>
+                </div>
+            </div>
+            <center><h2>Meet Our Team</h2></center>
+            </center>
+
+            <center>
+            <div className='profiles'>
+                <div className='person'>
+                    <img src={fillerImage}></img>
+                    <h3>Aditya Jha</h3>
+                    <h4>Co-Founder</h4>
+                    <h4>Junior at Leigh High School</h4>
+                </div>
+                <div className='person'>
+                    <img src={fillerImage}></img>
+                    <h3>Arav Bansal</h3>
+                    <h4>Co-Founder</h4>
+                    <h4>Junior at Saint Francis High</h4>
+                </div>
+                <div className='person'>
+                    <img src={fillerImage}></img>
+                    <h3>Aishani Bansal</h3>
+                    <h4>Creative Director</h4>
+                    <h4>Freshman at Saint Francis High</h4>
+                </div>
+                
+            </div>
+            </center>
+        </div>
             
         </>
     )

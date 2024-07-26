@@ -21,7 +21,9 @@ code {
   --primary-color: ##5cbc33;
   --text-color: rgb(83, 83, 83);
   --body-color: hsl(0, 0%, 6%);
-  --body-font: Arial, Helvetica, sans-serif;
+  --body-font: Titillium Web;
+  --large-font-modern: Bebas Neue;
+  --large-font: sans;
   --second-font: "Dancing Script", cursive;
   --h2-font-size: 1.25rem;
   --small-font-size: 0.813rem;
