@@ -12,11 +12,16 @@ import CountUp from 'react-countup';
 import Card from 'react-bootstrap/Card';
 import Carousel from '../Carousel'
 
+import Infographic from '../Infographic';
+
 import './About.css'
 import banner from '../images/aboutUsBanner.png'
 import fillerImage from '../images/blank-pfp.png'
 
 import Typewriter from "typewriter-effect";
+
+import homepageBanner from '../images/Homepage Banner.png'
+import homepageBannerv2 from '../images/Homepage Banner V2.png'
 
 
 function Home () {
@@ -99,7 +104,7 @@ function Home () {
                 </div>
                 
                 <div className='columnRight'>
-                    <img className="mainImage" src = {fpfi} alt="Cool Image"></img>
+                    <img className="mainImage" src = {homepageBannerv2} alt="Cool Image"></img>
                 </div>
             </div>
             <center>
@@ -137,7 +142,7 @@ function Home () {
                     {/* Tips and Guides */}
                     <Carousel className='animationHook' show={show}>
                         <div>
-                            <Card className = 'fade1 card' ref={(el) => cardRefs.current[0] = el} style={{ width: '18rem', animationDelay: '0.2s' }}>
+                            <Card className = 'fade1 fadecard' ref={(el) => cardRefs.current[0] = el} style={{ width: '18rem', animationDelay: '0.2s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Homeowners</Card.Title>
                                     <Card.Text>
@@ -151,7 +156,7 @@ function Home () {
                         </div>
                     
                         <div>
-                            <Card className = 'fade2 card' ref={(el) => cardRefs.current[1] = el} style={{ width: '18rem', animationDelay: '0.4s' }}>
+                            <Card className = 'fade2 fadecard' ref={(el) => cardRefs.current[1] = el} style={{ width: '18rem', animationDelay: '0.4s' }}>
                                 <Card.Body>
                                     <Card.Title>Get Started: Volunteers</Card.Title>
                                     <Card.Text>
@@ -165,11 +170,11 @@ function Home () {
                         </div>
 
                         <div>
-                            <Card className = 'fade3 card' ref={(el) => cardRefs.current[2] = el} style={{ width: '18rem', animationDelay: '0.6' }}>
+                            <Card className = 'fade3 fadecard' ref={(el) => cardRefs.current[2] = el} style={{ width: '18rem', animationDelay: '0.6' }}>
                                 <Card.Body>
                                     <Card.Title>How to prepare to get your fruits picked</Card.Title>
                                     <Card.Text>
-                                    Learn how to make your interaction between our volunteers and your precious trees as pproductive as possible.
+                                    Learn how to make your interaction between our volunteers and your precious trees as productive as possible.
                                     </Card.Text>
                                     <Link to='/Volunteer'>
                                         <Button className="variant1">Read More</Button>
@@ -201,7 +206,7 @@ function Home () {
                     {/* Blog Content */}
                     <Carousel show={show}>
                     <div>
-                        <Card className = 'fade6 card' ref={(el) => cardRefs.current[6] = el} style={{ width: '18rem', animationDelay: '1.2s' }}>
+                        <Card className = 'fade6 fadecard' ref={(el) => cardRefs.current[6] = el} style={{ width: '18rem', animationDelay: '1.2s' }}>
                             <Card.Body>
                                 <Card.Title>Our favorite fruits and why you should grow them</Card.Title>
                                 <Card.Text>
@@ -216,7 +221,7 @@ function Home () {
                     </div>
 
                     <div>
-                        <Card className = 'fade5 card' ref={(el) => cardRefs.current[5] = el} style={{ width: '18rem', animationDelay: '1s' }}>
+                        <Card className = 'fade5 fadecard' ref={(el) => cardRefs.current[5] = el} style={{ width: '18rem', animationDelay: '1s' }}>
                             <Card.Body>
                                 <Card.Title>How to revive a garden</Card.Title>
                                 <Card.Text>
@@ -230,7 +235,7 @@ function Home () {
                     </div>
                     
                     <div>
-                        <Card className = 'fade4 card' ref={(el) => cardRefs.current[4] = el} style={{ width: '18rem', animationDelay: '0.8s' }}>
+                        <Card className = 'fade4 fadecard' ref={(el) => cardRefs.current[4] = el} style={{ width: '18rem', animationDelay: '0.8s' }}>
                             <Card.Body>
                                 <Card.Title>The healthiest fruits no one is growing</Card.Title>
                                 <Card.Text>
@@ -267,7 +272,7 @@ function Home () {
             <center>
             <div className='aboutContainer'>
                 <div className='blurb'>
-                    <h1>About Us</h1>
+                    <Infographic bodyContent={<h1>About Us</h1>}></Infographic>
                     <h4>
                         Hi there! <br /><br />
 

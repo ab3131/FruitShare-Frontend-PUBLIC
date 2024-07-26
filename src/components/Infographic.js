@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import './Infographic.css'; // Ensure this path is correct
 
-const Infographic = ({ imagePath }) => {
+const Infographic = ({ imagePath, bodyContent }) => {
   const [isVisible, setIsVisible] = useState(false);
   const infographicRef = useRef(null);
 
@@ -29,7 +29,8 @@ const Infographic = ({ imagePath }) => {
 
   return (
     <div ref={infographicRef} className={`infographic ${isVisible ? 'slide-in' : ''}`}>
-      <img src={imagePath} alt="Infographic" />
+      <img src={imagePath} />
+      {bodyContent}
     </div>
   );
 };

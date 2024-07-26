@@ -3,6 +3,8 @@ import './About.css'
 import banner from '../images/aboutUsBanner.png'
 import fillerImage from '../images/blank-pfp.png'
 
+import mike from '../images/mike.png'
+
 function About() {
   return (
     <>

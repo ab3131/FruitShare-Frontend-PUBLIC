@@ -62,7 +62,8 @@ h5 {
     max-width: 70%;
     height: auto; 
     margin: none;
-    padding: none;
+    padding: 5%;
+    scale: 1.2;
 }
 
 .registerButton {
@@ -155,12 +156,12 @@ h5 {
     }
 }
 
-.card {
+.fadecard {
     opacity: 0; 
     transform: scale(0.9);
 }
 
-.card.animate {
+.fadecard.animate {
     animation: fadeIn 1s forwards; 
 }
 
