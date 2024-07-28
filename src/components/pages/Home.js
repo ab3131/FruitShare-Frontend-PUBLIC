@@ -23,6 +23,8 @@ import Typewriter from "typewriter-effect";
 import homepageBanner from '../images/Homepage Banner.png'
 import homepageBannerv2 from '../images/Homepage Banner V2.png'
 
+import Feedback from '../Feedback';
+
 
 function Home () {
     const [show, setShow] = useState(3);
@@ -264,6 +266,16 @@ function Home () {
                     
                     </Carousel>
                 </div>
+            </center>
+
+            <br />
+            <br />
+
+            <center>
+            <div className='feedbackBody'>
+                <h1>What Homeowners Have to Say</h1>
+                <Feedback />
+            </div>
             </center>
 
             <br />

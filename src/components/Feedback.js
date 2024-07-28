@@ -1,0 +1,63 @@
+import React, {useState, useEffect, useRef} from 'react'
+import './Feedback.css'
+import Carousel from '../components/Carousel'
+
+function Feedback() {
+    const [show, setShow] = useState(3);
+
+    const handleResize = () => {
+        if (window.innerWidth < 700) {
+            setShow(1);
+        } else if(window.innerWidth < 1000) {
+            setShow(2);
+        } else {
+            setShow(3);
+        }
+    };
+
+    useEffect(() => {
+        handleResize(); // Set initial value
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+
+  return (
+    <>
+        <div className='feedbackContainer'>
+            <Carousel className='feedbackCarousel' show={show}>
+                <div className='feedback'>
+                    <h3 className='name'>MaryAnn W</h3>
+                    <h4 className='ref'>Nextdoor.com</h4>
+                    <h4 className='content'>Please allow me to Compliment your Wonderful, Thoughtful, Caring, Compassionate idea to reach out to our Communities to help them!</h4>
+                </div>
+
+                <div className='feedback'>
+                    <h3 className='name'>Sharon S</h3>
+                    <h4 className='ref'>Nextdoor.com</h4>
+                    <h4 className='content'>That is a great service that you are providing!  Many people benefit!</h4>
+                </div>
+                
+                <div className='feedback'>
+                    <h3 className='name'>Mary F</h3>
+                    <h4 className='ref'>Nextdoor.com</h4>
+                    <h4 className='content'>Thank you for doing this. Something I’ve always thought about doing. So many homeowners just ignore their fruit trees.</h4>
+                </div>
+
+                <div className='feedback'>
+                    <h3 className='name'>Denise H</h3>
+                    <h4 className='ref'>Nextdoor.com</h4>
+                    <h4 className='content'>Thank you for doing this</h4>
+                </div>
+
+                <div className='feedback'>
+                    <h3 className='name'>Nima K</h3>
+                    <h4 className='ref'>Nextdoor.com</h4>
+                    <h4 className='content'>What an amazing idea you kids have come up with🙏</h4>
+                </div>
+            </Carousel>
+        </div>
+    </>
+  )
+}
+
+export default Feedback
