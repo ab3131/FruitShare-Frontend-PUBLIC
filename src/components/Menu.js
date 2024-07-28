@@ -39,7 +39,7 @@ function Menu() {
       {isMobile ? (
         <>
           <div className='mobileMenuBar'>
-            <Link to="/" className="menu-logo">
+          <Link to="/" className="menu-logo">
                FruitShare
              </Link>
              <div className='mobileMenuBarItems'>
@@ -58,7 +58,9 @@ function Menu() {
                 {isMenuOpen ? <IoClose /> : <IoMenu />}
               </button>
               
-              <h2 className='mobile-menu-title'>FruitShare</h2>
+              <Link to="/" className="menu-logo">
+               FruitShare
+             </Link>
               <div className = 'menu-items'>
               <ul className="nav-menu-mobile">
               <li className='menu-item'>

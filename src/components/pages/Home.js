@@ -23,6 +23,9 @@ import Typewriter from "typewriter-effect";
 import homepageBanner from '../images/Homepage Banner.png'
 import homepageBannerv2 from '../images/Homepage Banner V2.png'
 
+import Feedback from '../Feedback';
+import TransitionText from '../TransitionText';
+
 
 function Home () {
     const [show, setShow] = useState(3);
@@ -59,7 +62,7 @@ function Home () {
                     cardRefs.current.forEach((card, index) => {
                         if (card) {
                             card.classList.add('animate');
-                            card.style.animationDelay = `${index * 0.2}s`;
+                            card.style.animationDelay = `${index * 0.15}s`;
                         }
                     });
                 }
@@ -268,6 +271,16 @@ function Home () {
 
             <br />
             <br />
+
+            <center>
+            <div className='feedbackBody'>
+                <TransitionText text="What Homeowners Have to Say" Tag="h1" />
+                <Feedback />
+            </div>
+            </center>
+
+            <br />
+            <br />
             <div className='aboutBody'>
             <center>
             <div className='aboutContainer'>
@@ -295,7 +308,8 @@ function Home () {
                     <img src={banner} alt='About banner'></img>
                 </div>
             </div>
-            <center><h2>Meet Our Team</h2></center>
+            <center><TransitionText text="Meet Our Team" Tag="h2" /></center>
+            {/* <center><h2>Meet Our Team</h2></center> */}
             </center>
 
             <center>
