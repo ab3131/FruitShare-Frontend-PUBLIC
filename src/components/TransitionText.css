@@ -1,0 +1,19 @@
+/* TransitionText.css */
+.transition-text {
+    display: inline-block;
+    overflow: hidden;
+  }
+  
+  .letter {
+    display: inline-block;
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  
+  @keyframes fade-in {
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
