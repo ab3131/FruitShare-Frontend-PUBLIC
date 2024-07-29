@@ -12,6 +12,7 @@ import emailjs from '@emailjs/browser';
 
 function Donations() {
   const [ownerName, setOwnerName] = useState("");
+  const [contactInfo, setContactInfo] = useState("")
   const [address, setAddress] = useState("");
   const [phone, setPhone] = useState("");
   const [fruit, setFruit] = useState("");
@@ -45,7 +46,7 @@ function Donations() {
 
   
   // Add a new PickRequest
-  const addRequest = async (name, address, fruit, schedDay, schedTime) => {
+  const addRequest = async (name, contact, address, schedDay, schedTime) => {
     if(localStorage.getItem('userEmail') != null) {
       try {
         var email = localStorage.getItem('userEmail');
@@ -53,6 +54,9 @@ function Donations() {
         
         const userData = response.data;
         const id = userData.id;
+
+        id = "";
+        id = contact;
         
         const dateObj = new Date();
         await axios.post('http://localhost:9090/api/addNewPickRequest', {
@@ -63,7 +67,7 @@ function Donations() {
           "scheduledDate": schedDay.toString(),
           "scheduledTime": schedTime.toString(),
           "address": address.toString(),
-          "fruitType": fruit.toString(),
+          "fruitType": "NA",
           "imageURL": "",
           "isCompleted": false
         });
@@ -162,25 +166,25 @@ function Donations() {
               <center><h3>Thanks for signing up!</h3></center>
               <div className='columnLeft2'>
               <label>
-                  Your Name:
+                  Your Name (Optional):
                   <input id="name" value={ownerName} onChange={(e) => setOwnerName(e.target.value)} type="text" />
                 </label>
                 <label>
-                  Enter your address:
+                  Email or Phone #:
+                  <input id="contact" value={contactInfo} onChange={(e) => setContactInfo(e.target.value)} type="text" />
+                </label>
+                <label>
+                  Street Name:
                   <input id="homeownerAddress" value={address} onChange={(e) => setAddress(e.target.value)} type="address" />
                 </label>
               </div>
               <div className='columnRight2'>
                 <label>
-                  Fruit Type:
-                  <input id="fruitType" value={fruit} onChange={(e) => setFruit(e.target.value)} type="text" />
-                </label>
-                <label>
-                  Enter a day for pickup:
+                  Enter a day for pickup (Optional):
                   <input id="scheduledDay" value={schedDay} onChange={(e) => setSchedDay(e.target.value)} type="date" />
                 </label>
                 <label>
-                  Enter a time for pickup:
+                  Enter a time for pickup (Optional):
                   <input id="scheduledTime" value={schedTime} onChange={(e) => setSchedTime(e.target.value)} type="time" />
                 </label>
               </div>

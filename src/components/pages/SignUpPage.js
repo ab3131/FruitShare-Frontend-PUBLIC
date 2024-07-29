@@ -48,7 +48,7 @@ function SignUpPage() {
   return (
     <div className='parentdiv'>
       <div className='signUpContainer'>
-        <h1>Create a Fruitful Account</h1>
+        <h1>Create a FruitShare Account</h1>
         <div className='inputElementsParent'>
           <div className='inputElements'>
             <h4>Email:</h4>
