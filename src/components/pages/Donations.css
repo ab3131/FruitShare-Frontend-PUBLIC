@@ -85,12 +85,12 @@
 }
 
 .donationsColumnLeft {
-  flex: 20%;
-  margin-right: 10%;
+  flex: 30%;
+  margin-right: 7%;
 }
 
 .donationsColumnRight {
-  flex: 80%;
+  flex: 70%;
 }
 
 .queryEmailForm {
@@ -110,6 +110,10 @@
   
   .popupContainer.open {
     width: 100%;
+  }
+
+  .columnContainer {
+    width: 95%;
   }
 }
 

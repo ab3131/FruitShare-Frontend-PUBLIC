@@ -190,7 +190,7 @@ function Donations() {
         {close => (
           <form className={`popupContainer ${isPopupOpen ? 'open' : ''}`}>
             <div className='columnContainer'>
-              <center><h3>Thanks for signing up!</h3></center>
+              <center><h2>Sign Up to Have Your Fruits Picked</h2></center>
               <center><Link to='/PrivacyPolicy'>How we use your information</Link></center>
               <br />
               <div className='columnLeft2'>
@@ -237,7 +237,7 @@ function Donations() {
         <div className='donationsColumnLeft'>
           <label className='queryEmailForm'>
             <h3>Enter your email or phone number to see your request history:</h3>
-            <input id="queryEmail" value={queryEmail} onChange={(e) => setQueryEmail(e.target.value)} type="text" />
+            <input id="queryEmail" value={queryEmail} placeholder='example@email.com or xxx-xxx-xxxx' onChange={(e) => setQueryEmail(e.target.value)} type="text" />
             <Button className='variant1' onClick={() => handleQueryEmail(queryEmail)}>Submit</Button>
           </label>
         </div>

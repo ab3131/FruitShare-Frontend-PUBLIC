@@ -147,6 +147,13 @@ li img {
     .mobileMenuBar {
         padding: 5%;
         width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        
+        position: sticky;
     }
 
     .mobile-menu-title {
@@ -197,7 +204,7 @@ li img {
 
     .mobileMenuBarItems .menu-toggle-button {
         margin-top: 10%;
-        flex: 1;
+        flex: 60%;
 
         font-size: 1.4rem;
         padding: 5px;
@@ -206,6 +213,14 @@ li img {
     .mobileMenuBarItems Login {
         margin-top: 10%;
         flex: 1;
+    }
+
+    .menu-logo {
+        font-size: 2rem;
+    }
+
+    .menu-logo-mobile-container {
+        flex: 20%;
     }
     
 }

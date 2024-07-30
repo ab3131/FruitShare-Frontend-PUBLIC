@@ -39,9 +39,11 @@ function Menu() {
       {isMobile ? (
         <>
           <div className='mobileMenuBar'>
-          <Link to="/" className="menu-logo">
-               FruitShare
-             </Link>
+            <div className='menu-logo-mobile-container'>
+              <Link to="/" className="menu-logo">
+                FruitShare
+              </Link>
+            </div>
              <div className='mobileMenuBarItems'>
               <Login />
                 <button onClick={toggleMenu} className="menu-toggle-button">

@@ -122,16 +122,14 @@ h5 {
 }
 
 .vimage{
-    max-width: 20%;
-    width: auto;
-    height: 20%;
+    max-width: 35%;
 }
 
 .himage{
-    max-width: 32%;
+    max-width: 35%;
 }
 .fimage{
-    max-width: 25%;
+    max-width: 35%;
 }
 
 .blogs{
@@ -189,9 +187,7 @@ h5 {
     .stats {
         flex-direction: column;
     }
-    .columnRight {
-        visibility: collapse;
-    }
+    
     .columnLeft {
         flex: 100%;
         width: 100%;
@@ -207,5 +203,22 @@ h5 {
 
     h4 {
         font-size: var(--content-text-size-mobile)
+    }
+
+    .bodyContainer {
+        flex-direction: column;
+    }
+
+    .columnRight {
+        width: 100%;
+        height: auto;
+    }
+    
+    .mainImage {
+        height: auto; 
+        align-items: center;
+        justify-content: center;
+        padding: 5%;
+        scale: 1;
     }
   }
