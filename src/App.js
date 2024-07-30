@@ -15,6 +15,7 @@ import LoginPage from './components/pages/LoginPage'
 import SignUpPage from './components/pages/SignUpPage'
 import Feedback from './components/pages/Feedback'
 import About from './components/pages/About'
+import PrivacyPolicy from './components/pages/PrivacyPolicy';
 
 function App() {
   
@@ -33,6 +34,7 @@ function App() {
           <Route path='/SignUpPage' element={<SignUpPage />} />
           <Route path='/Feedback' element = {<Feedback />} />
           <Route path='/About' element = {<About />} />
+          <Route path='PrivacyPolicy' element = {<PrivacyPolicy />} />
         </Routes>
         <Footer />
       </Router>
