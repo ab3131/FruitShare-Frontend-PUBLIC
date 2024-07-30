@@ -79,8 +79,37 @@
   font-size: 16px;
 }
 
+.myDonationsBodyContent {
+  display: flex;
+  flex-direction: row;
+}
+
+.donationsColumnLeft {
+  flex: 20%;
+  margin-right: 10%;
+}
+
+.donationsColumnRight {
+  flex: 80%;
+}
+
+.queryEmailForm {
+  display: flex;
+  flex-direction: column;
+}
+
 @media screen and (max-width: 780px) {
+  .myDonationsBodyContent {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .donationsColumnLeft {
+    margin-bottom: 10%;
+  }
+  
   .popupContainer.open {
     width: 100%;
   }
 }
+
