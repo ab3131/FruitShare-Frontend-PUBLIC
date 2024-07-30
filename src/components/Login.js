@@ -76,7 +76,7 @@ function Login() {
               </Dropdown.Item>
               <Dropdown.Divider />
               <Dropdown.Item onClick={handleLogout}>
-               Logout
+               <Link className='dropdownLinks'>Logout</Link>
               </Dropdown.Item>
             </Dropdown.Menu>
         </Dropdown>

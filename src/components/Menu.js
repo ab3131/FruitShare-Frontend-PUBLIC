@@ -39,69 +39,61 @@ function Menu() {
       {isMobile ? (
         <>
           <div className='mobileMenuBar'>
-            <div className='menu-logo-mobile-container'>
-              <Link to="/" className="menu-logo">
-                FruitShare
-              </Link>
-            </div>
-             <div className='mobileMenuBarItems'>
-              <Login />
-                <button onClick={toggleMenu} className="menu-toggle-button">
-                  {isMenuOpen ? <IoClose /> : <IoMenu />}
-                </button>
-             </div>
-          </div>
-          {isMenuOpen && (
-            <div className = 'allmenuopen'>
-
-            <nav className="menu-mobile">
-            
-              <button onClick={toggleMenu} className="menu-toggle-open">
+            <div className='mobile-menu-left-column'>
+              <button onClick={toggleMenu} className="menu-toggle-button">
                 {isMenuOpen ? <IoClose /> : <IoMenu />}
               </button>
-              
-              <Link to="/" className="menu-logo">
-               FruitShare
-             </Link>
-              <div className = 'menu-items'>
-              <ul className="nav-menu-mobile">
-              <li className='menu-item'>
-                  <Dropdown className='menu-links' as={ButtonGroup}>
-                    <Link to='/Homeowners' className='submenuLink'>Homeowners</Link>
-                    <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
-
-                    <Dropdown.Menu className='dropdownMobile'>
-                      <Dropdown.Item>
-                        <Link to='/Blog' className='submenuLink'>Blog</Link>
-                      </Dropdown.Item>
-                      <Dropdown.Item>
-                        <Link to='/Feedback' className='submenuLink'>Feedback</Link>
-                      </Dropdown.Item>
-                      <Dropdown.Item>
-                        <Link to='/FAQ' className='submenuLink'>FAQ</Link>
-                      </Dropdown.Item>
-                    </Dropdown.Menu>
-                  </Dropdown>
-                </li>
-                <li className='menu-item'>
-                  <Link to='/Donations' className='menu-links'>
-                    My Donations
-                  </Link>
-                </li>
-                <li className='menu-item'>
-                  <Link to='/Volunteer' className='menu-links'>
-                    Volunteer
-                  </Link>
-                </li>
-                <li className='menu-item'>
-                  <Link to='/About' className='menu-links'>
-                    About Us
-                  </Link>
-                </li>
-              </ul>
-              </div>
-            </nav>
+              <Link to="/" className="menu-logo">FruitShare</Link>
             </div>
+             <div className='mobile-menu-right-column'>
+                <Login />
+              </div>
+          </div>
+          {isMenuOpen && (
+            <>
+              <nav className="menu-mobile">
+                <button onClick={toggleMenu} className="menu-toggle-button-inner">
+                  {isMenuOpen ? <IoClose /> : <IoMenu />}
+                </button>
+                <div className = 'menu-items'>
+                <ul className="nav-menu-mobile">
+                <li className='menu-item'>
+                    <Dropdown className='menu-links' as={ButtonGroup}>
+                      <Link to='/Homeowners' className='submenuLink'>Homeowners</Link>
+                      <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
+
+                      <Dropdown.Menu className='dropdownMobile'>
+                        <Dropdown.Item>
+                          <Link to='/Blog' className='submenuLink'>Blog</Link>
+                        </Dropdown.Item>
+                        <Dropdown.Item>
+                          <Link to='/Feedback' className='submenuLink'>Feedback</Link>
+                        </Dropdown.Item>
+                        <Dropdown.Item>
+                          <Link to='/FAQ' className='submenuLink'>FAQ</Link>
+                        </Dropdown.Item>
+                      </Dropdown.Menu>
+                    </Dropdown>
+                  </li>
+                  <li className='menu-item'>
+                    <Link to='/Donations' className='menu-links'>
+                      My Donations
+                    </Link>
+                  </li>
+                  <li className='menu-item'>
+                    <Link to='/Volunteer' className='menu-links'>
+                      Volunteer
+                    </Link>
+                  </li>
+                  <li className='menu-item'>
+                    <Link to='/About' className='menu-links'>
+                      About Us
+                    </Link>
+                  </li>
+                </ul>
+                </div>
+              </nav>
+            </>
           )}
         </>
       ) : (
