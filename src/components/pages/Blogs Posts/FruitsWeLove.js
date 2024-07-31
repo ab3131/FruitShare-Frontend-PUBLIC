@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import apple from './postImages/apple.jpg'
+import GoToTop from '../../GoToTop'
 
 function FruitsWeLove() {
   return (
     <>
+    <GoToTop />
         <center><div className='singularBlogPostContainer'>
         <img className='blogImage' src={apple} />
         <h2 className='blogTitle'>The Bounty of Backyard Harvests: Fruits We Love and How You Can Contribute</h2>

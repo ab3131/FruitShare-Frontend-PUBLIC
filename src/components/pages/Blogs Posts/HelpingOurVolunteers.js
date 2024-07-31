@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import appletree from './postImages/appletree.jpg'
+import GoToTop from '../../GoToTop'
 
 function HelpingOurVolunteers() {
   return (
     <>
+    <GoToTop />
     <center>
       <div className='singularBlogPostContainer'>
       <img className='blogImage' src={appletree} />

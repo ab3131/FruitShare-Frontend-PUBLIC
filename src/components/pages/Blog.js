@@ -7,6 +7,7 @@ import apple from './Blogs Posts/postImages/apple.jpg'
 import appletree from './Blogs Posts/postImages/appletree.jpg'
 import gardening from './Blogs Posts/postImages/gardening.jpg'
 import fruitpickingvolunteers from './Blogs Posts/postImages/fruitpickingvolunteers.png'
+import GoToTop from '../GoToTop';
 
 
 
@@ -14,6 +15,7 @@ import fruitpickingvolunteers from './Blogs Posts/postImages/fruitpickingvolunte
 function Blog() {
   return (
     <>
+    <GoToTop />
         <center><h1 className='blogPostsTitle'>Blog Posts</h1></center>
         <div className='postContainer'>
             <BlogSummary linkPath = '/Blogs/FruitsWeLove' image={apple} title='The Bounty of Backyard Harvests: Fruits We Love and How You Can Contribute' content="At Fruit Share, we're passionate about collecting surplus fruits from generous homeowners to share with those in need. The fruits we gather are diverse, reflecting the rich variety of backyard gardens. Some of our favorites include apples, oranges, lemons, pears, and peaches. Each fruit not only adds delicious flavors to meals but also provides essential nutrients to those who might not otherwise have access to fresh produce."/>

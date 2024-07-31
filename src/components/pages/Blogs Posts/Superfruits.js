@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import chokeberry from './postImages/chokeberry.jpg'
+import GoToTop from '../../GoToTop'
 
 function Superfruits() {
   return (
     <>
+    <GoToTop />
         <center><div className='singularBlogPostContainer'>
         <img className='blogImage' src={chokeberry} />
     <h2 className='blogTitle'>Discover the Hidden Power of These 3 Superfruits</h2>

@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import fruitpickingvolunteers from './postImages/fruitpickingvolunteers.png'
+import GoToTop from '../../GoToTop'
 
 function GetLeadership() {
   return (
     <>
+    <GoToTop />
     <center>
       <div className='singularBlogPostContainer'>
       <img className='blogImage' src={fruitpickingvolunteers} />

@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import sprinkler from './postImages/sprinkler.jpg'
+import GoToTop from '../../GoToTop'
 
 function EffectivePlantHydration() {
   return (
     <>
+    <GoToTop />
         <center><div className='singularBlogPostContainer'>
     <img className='blogImage' src={sprinkler} />
     <h2 className='blogTitle'>Effective Plant Hydration: The Science and Engineering of Drip Irrigation</h2>

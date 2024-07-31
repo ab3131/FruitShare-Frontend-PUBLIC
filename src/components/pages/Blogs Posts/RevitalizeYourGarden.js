@@ -1,10 +1,12 @@
 import React from 'react'
 import './blogPosts.css'
 import gardening from './postImages/gardening.jpg'
+import GoToTop from '../../GoToTop'
 
 function RevitalizeYourGarden() {
   return (
     <>
+    <GoToTop />
         <center><div className='singularBlogPostContainer'>
         <img className='blogImage' src={gardening} />
         <h2 className='blogTitle'>Revitalize Your Garden and Reignite Your Gardening Dreams</h2>

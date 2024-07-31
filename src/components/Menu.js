@@ -64,7 +64,7 @@ function Menu() {
 
                       <Dropdown.Menu className='dropdownMobile'>
                         <Dropdown.Item>
-                          <Link to='/Blogs' className='submenuLink'>Blogs</Link>
+                          <Link to='/Blogs' className='submenuLink'>Blog</Link>
                         </Dropdown.Item>
                         <Dropdown.Item>
                           <Link to='/Feedback' className='submenuLink'>Feedback</Link>
@@ -111,7 +111,7 @@ function Menu() {
 
                     <Dropdown.Menu>
                       <Dropdown.Item>
-                        <Link to='/Blogs' className='submenuLink'>Blogs</Link>
+                        <Link to='/Blogs' className='submenuLink'>Blog</Link>
                       </Dropdown.Item>
                       <Dropdown.Item>
                         <Link to='/Feedback' className='submenuLink'>Feedback</Link>
