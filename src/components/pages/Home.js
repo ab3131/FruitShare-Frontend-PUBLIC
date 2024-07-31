@@ -132,9 +132,22 @@ function Home () {
                     </div>
                 </div>
             </center>
-            <br></br>
-            <br></br>
-            <br></br>
+            
+            <br />
+            <br />
+            <br />
+
+            <center>
+            <div className='feedbackBody'>
+                <TransitionText text="What Homeowners Have to Say" Tag="h1" />
+                <Feedback />
+            </div>
+            </center>
+            
+            <br />
+            <br />
+            <br />
+            <br />
             <center>
             <h2>Resources and Blogs</h2>
             <br></br>
@@ -267,16 +280,6 @@ function Home () {
                     
                     </Carousel>
                 </div>
-            </center>
-
-            <br />
-            <br />
-
-            <center>
-            <div className='feedbackBody'>
-                <TransitionText text="What Homeowners Have to Say" Tag="h1" />
-                <Feedback />
-            </div>
             </center>
 
             <br />

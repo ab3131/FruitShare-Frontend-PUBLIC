@@ -145,67 +145,62 @@ li img {
     }
 
     .mobileMenuBar {
-        padding: 5%;
-        width: 100%;
-    }
-
-    .mobile-menu-title {
-        text-decoration: none;
-        background: linear-gradient(to right, #5cbc33, rgb(48, 159, 129));
-        background-clip: text;
-        color: transparent;
-        
-        font-weight: 800;
-        font-size: 2.2rem;
-    }
-
-    .menu-toggle-button {
-        display: flex;
-        justify-content: right;
-        float: right;
-        flex-direction:right;
-        margin: 5px;
-        padding: 5px;
-        border-radius: 4px;
-        background-color: var(--primary-color);
-        scale: 5vw;
-    }
-
-    .menu-toggle-open{
-        justify-content:center;
-        float:right;
-        width: 6%;
-        display:flex;
-        flex-direction:right;
-        margin: 5px;
-        margin-bottom: 3%;
-        padding: 5px;
-        border-radius: 4px;
-        background-color: var(--primary-color);
-        scale: 5vw;
-    }
-
-    .mobileMenuBarItems {
-        float: right;
-        padding: none;
-        margin: none;
-
         display: flex;
         flex-direction: row;
         align-items: center;
+
+        padding: 5%;
+        padding-top: none;
     }
 
-    .mobileMenuBarItems .menu-toggle-button {
-        margin-top: 10%;
-        flex: 1;
+    .mobile-menu-right-column {
+        display: flex;
+        flex-direction: row;
+        margin-left: 5%;
+        margin-top: -3%;
 
-        font-size: 1.4rem;
-        padding: 5px;
+        scale: 0.8;
     }
 
-    .mobileMenuBarItems Login {
-        margin-top: 10%;
-        flex: 1;
+    .menu-toggle-button {
+        border: none;
+        font-size: 1.6rem;
+        height: 20px;
+        width: 25px;
+        background-color: white;
+        position: relative;
+        top: -5px;
     }
-    
+
+    .mobile-menu-left-column .menu-logo {
+        font-size: 1.8rem;
+        position: relative;
+        left: 5%;
+    }
+
+    .menu-toggle-button-inner {
+        border: none;
+        background-color: white;
+        
+        display: flex;
+        
+        width: 35px;
+        height: 35px;
+        font-size: 1.8rem;
+
+        margin: none;
+        padding: none;
+
+        position: relative;
+        top: 10px;
+        right: 2px;
+    }
 }
+
+/*
+mobileMenuBar
+    mobile-menu-left-column
+        menu-logo
+    mobile-menu-right-column
+        menu-toggle-button
+*/
