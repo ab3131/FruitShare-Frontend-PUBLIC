@@ -76,7 +76,7 @@ function Donations() {
       try {
         const dateObj = new Date();
         await axios.post('http://localhost:9090/api/addNewPickRequest', {
-          'userId': contactInfo.toString(),
+          'userId': contactInfo.replaceAll("-", "").replaceAll(" ", "").toString(),
           "homeownerName": name.toString(),
           "postDate": dateObj.toISOString().split('T')[0],
           "postTime": dateObj.toTimeString().split(' ')[0],
@@ -172,12 +172,8 @@ function Donations() {
 
   async function handleQueryEmail(queryEmail) {
     try {
-      const response = await axios.get(`http://localhost:9090/api/findUserByEmail/${queryEmail}`);
-      if (response.data) {
-        getUserArchives(queryEmail);
-      } else {
-        alert('This email has no associated pick requests');
-      }
+      queryEmail = queryEmail.replaceAll("-", "").replaceAll(" ", "").toString();
+      getUserArchives(queryEmail);
     } catch (error) {
       console.error('Error fetching user data:', error);
       alert('Error fetching user data');
@@ -250,6 +246,8 @@ function Donations() {
 
           <h2>Previous Donations</h2>
           <h4 className = 'pastDonates'></h4>
+          <br />
+          <br />
           <Link to='?request=new'>
             <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
           </Link>
