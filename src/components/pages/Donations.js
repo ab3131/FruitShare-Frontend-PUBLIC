@@ -58,8 +58,6 @@ function Donations() {
           "scheduledDate": schedDay.toString(),
           "scheduledTime": schedTime.toString(),
           "address": address.toString(),
-          "fruitType": "NA",
-          "imageURL": "",
           "isCompleted": false
         });
         alert("Your request has been submitted!");
