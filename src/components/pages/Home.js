@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useInViewport } from 'react-in-viewport';
 import '../../App.css'
 import './Home.css'
-import fpfi from '../images/fruitfestPlaceholder.png'
 import vsketch from '../images/volunteersketch.jpg'
 import fsketch from '../images/fruitsketch.jpg'
 import hsketch from '../images/homesketch.jpg'
@@ -20,8 +19,7 @@ import fillerImage from '../images/blank-pfp.png'
 
 import Typewriter from "typewriter-effect";
 
-import homepageBanner from '../images/Homepage Banner.png'
-import homepageBannerv2 from '../images/Homepage Banner V2.png'
+import homepageBannerv2 from '../images/AppleBannerv6.png'
 
 import Feedback from '../Feedback';
 import TransitionText from '../TransitionText';
