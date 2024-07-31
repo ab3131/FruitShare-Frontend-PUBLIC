@@ -16,6 +16,14 @@ import SignUpPage from './components/pages/SignUpPage'
 import Feedback from './components/pages/Feedback'
 import About from './components/pages/About'
 import PrivacyPolicy from './components/pages/PrivacyPolicy';
+import Blogs from './components/pages/Blog'
+
+import FruitsWeLove from './components/pages/Blogs Posts/FruitsWeLove'
+import RevitalizeYourGarden from './components/pages/Blogs Posts/RevitalizeYourGarden'
+import Superfruits from './components/pages/Blogs Posts/Superfruits'
+import EffectivePlantHydration from './components/pages/Blogs Posts/EffectivePlantHydration'
+import HelpingOurVolunteers from './components/pages/Blogs Posts/HelpingOurVolunteers'
+import GetLeadership from './components/pages/Blogs Posts/GetLeadership'
 
 function App() {
   
@@ -34,7 +42,16 @@ function App() {
           <Route path='/SignUpPage' element={<SignUpPage />} />
           <Route path='/Feedback' element = {<Feedback />} />
           <Route path='/About' element = {<About />} />
-          <Route path='PrivacyPolicy' element = {<PrivacyPolicy />} />
+          <Route path='/PrivacyPolicy' element = {<PrivacyPolicy />} />
+          
+          <Route path='/Blogs' element = {<Blogs />} />
+          <Route path='/Blogs/FruitsWeLove' element = {<FruitsWeLove />} />
+          <Route path='/Blogs/RevitalizeYourGarden' element = {<RevitalizeYourGarden />} />
+          <Route path='/Blogs/Superfruits' element = {<Superfruits />} />
+          <Route path='/Blogs/EffectivePlantHydration' element = {<EffectivePlantHydration />} />
+          <Route path='/Blogs/HelpingOurVolunteers' element = {<HelpingOurVolunteers />} />
+          <Route path='/Blogs/GetLeadership' element = {<GetLeadership />} />
+
         </Routes>
         <Footer />
       </Router>

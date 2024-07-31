@@ -148,6 +148,7 @@ function Home () {
             <br />
             <center>
             <h2>Resources and Blogs</h2>
+            <Link to='/Blogs'><h4 className='readAllBlogsAndsResources'>Read All</h4></Link>
             <br></br>
             <br></br>
             
@@ -190,7 +191,7 @@ function Home () {
                                     <Card.Text>
                                     Learn how to make your interaction between our volunteers and your precious trees as productive as possible.
                                     </Card.Text>
-                                    <Link to='/Volunteer'>
+                                    <Link to='/Blogs/HelpingOurVolunteers'>
                                         <Button className="variant1">Read More</Button>
                                     </Link>
                                 </Card.Body>
@@ -204,7 +205,7 @@ function Home () {
                                     <Card.Text>
                                     If you would like to take your contributions to our initiative even further, check out how you can become a part of our leadership.
                                     </Card.Text>
-                                    <Link to='/Volunteer'>
+                                    <Link to='/Blogs/GetLeadership'>
                                         <Button className="variant1">Read More</Button>
                                     </Link>
                                 </Card.Body>
@@ -227,7 +228,7 @@ function Home () {
                                 Learn more about the kinds of fruits we love collecting from homeowners and how you 
                                 can play a part in producing donation-friendly fruit.
                                 </Card.Text>
-                                <Link to='/Homeowners'>
+                                <Link to='/Blogs/FruitsWeLove'>
                                     <Button className="variant1">Read More</Button>
                                     </Link>
                             </Card.Body>
@@ -241,7 +242,7 @@ function Home () {
                                 <Card.Text>
                                 if you have given up hope of fulfilling your gardening dreams, read this short piece to find out how you can renovate your garden.
                                 </Card.Text>
-                                <Link to='/Homeowners'>
+                                <Link to='/Blogs/RevitalizeYourGarden'>
                                     <Button className="variant1">Read More</Button>
                                     </Link>
                             </Card.Body>
@@ -255,7 +256,7 @@ function Home () {
                                 <Card.Text>
                                 Many popular fruits have great benefits, but these 3 superfruits are surprisingly known by few.
                                 </Card.Text>
-                                <Link to='/Homeowners'>
+                                <Link to='/Blogs/Superfruits'>
                                     <Button className="variant1">Read More</Button>
                                     </Link>
                             </Card.Body>
@@ -269,7 +270,7 @@ function Home () {
                                 <Card.Text>
                                 Learn about a science and engineering backed way to hydrate your plants with speed and efficiency.
                                 </Card.Text>
-                                <Link to='/Homeowners'>
+                                <Link to='/Blogs/EffectivePlantHydration'>
                                     <Button className="variant1">Read More</Button>
                                     </Link>
                             </Card.Body>
