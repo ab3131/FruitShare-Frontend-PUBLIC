@@ -19,7 +19,7 @@ function LoginPage() {
   //If both line up, login and go to homepage. 
   const handleSignin = async (email) => {
     try {
-      const response1 = await axios.get(`${baseURL}/api/api/checkForUser/${email}`);
+      const response1 = await axios.get(`${baseURL}/api/checkForUser/${email}`);
       const data1 = response1.data;
       if (data1) {
         localStorage.setItem('userEmail', email.toString());
