@@ -11,6 +11,8 @@ function SignUpPage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState("");
 
+  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com/'
+
   const handleAccountSubmit = async (email) => {
     try {
       const response = await axios.get(`${baseURL}/api/api/checkForUser/${email}`);

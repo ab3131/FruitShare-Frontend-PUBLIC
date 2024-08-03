@@ -1,11 +1,9 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
 import '../pages/Donations.css';
 import Button from '../Button';
 import Popup from 'reactjs-popup';
-import createRoot from 'react-dom/client';
-import Card from 'react-bootstrap/Card';
 import emailjs from '@emailjs/browser';
 
 
