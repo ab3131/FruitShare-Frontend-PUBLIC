@@ -9,7 +9,6 @@ import { useNavigate } from 'react-router-dom'
 
 const CustomToggle = React.forwardRef(({ children, onClick }, ref) => (
   <a
-    href="#"
     ref={ref}
     onClick={(e) => {
       e.preventDefault();

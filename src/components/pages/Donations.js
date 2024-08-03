@@ -17,31 +17,31 @@ function Donations() {
   const [queryEmail, setQueryEmail] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
-  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com/'
+  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
  
   //confirmation email code
-  const sendEmail = (toName, date, time, to_email) => {
+  // const sendEmail = (toName, date, time, to_email) => {
 
-    const templateParams = {
-      to_name: toName,
-      date: date,
-      time: time,
-      to_email: to_email, 
-    };
+  //   const templateParams = {
+  //     to_name: toName,
+  //     date: date,
+  //     time: time,
+  //     to_email: to_email, 
+  //   };
 
-    emailjs.send(
-      'fruitshare',
-      'pick_request_confirm', 
-      templateParams,
-      'hw-e4NXTuzPQ4Tys-'
-    )
-    .then((response) => {
-      console.log('SUCCESS!', response.status, response.text);
-    })
-    .catch((err) => {
-      console.log('FAILED...', err);
-    });
-  };
+  //   emailjs.send(
+  //     'fruitshare',
+  //     'pick_request_confirm', 
+  //     templateParams,
+  //     'hw-e4NXTuzPQ4Tys-'
+  //   )
+  //   .then((response) => {
+  //     console.log('SUCCESS!', response.status, response.text);
+  //   })
+  //   .catch((err) => {
+  //     console.log('FAILED...', err);
+  //   });
+  // };
 
   
   // Add a new PickRequest
@@ -237,13 +237,13 @@ function Donations() {
         </div>
         <div className='donationsColumnRight'>
           <h2>Current Donation Registrations</h2>
-          <h4 className = "currentDonates"></h4>
+          <h4 className = "currentDonates">Current Donations</h4>
           <br></br>
           <br></br>
           <br></br>
 
           <h2>Previous Donations</h2>
-          <h4 className = 'pastDonates'></h4>
+          <h4 className = 'pastDonates'>Past Donations</h4>
           <br />
           <br />
           <Link to='?request=new'>

@@ -1,14 +1,8 @@
 import React from 'react'
 import '../../App.css'
 import './Homeowners.css'
-import Button from '../Button'
 import Infographic from '../Infographic'
 import { Link } from 'react-router-dom'
-import { useState} from 'react';
-import {BsCalendar2Check} from "react-icons/bs"
-import { CiApple } from "react-icons/ci";
-import { IoPieChartSharp } from "react-icons/io5";
-import { PiHandshakeDuotone } from "react-icons/pi";
 import processinfographic from '../images/theprocessinfographic.png'
 import fruitTimeline from '../images/fruitTimeline.png'
 

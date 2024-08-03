@@ -9,7 +9,7 @@ function GetLeadership() {
     <GoToTop />
     <center>
       <div className='singularBlogPostContainer'>
-      <img className='blogImage' src={fruitpickingvolunteers} />
+      <img alt = "" className='blogImage' src={fruitpickingvolunteers} />
         <h2 className='blogTitle'>Take Your Contributions to the Next Level: Join Our Leadership Team</h2>
         <h5 className='dateAuthor'>Aditya Jha | July 31st, 2024 </h5>
         <h4 className='content'>

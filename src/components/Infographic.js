@@ -29,7 +29,7 @@ const Infographic = ({ imagePath, bodyContent }) => {
 
   return (
     <div ref={infographicRef} className={`infographic ${isVisible ? 'slide-in' : ''}`}>
-      <img src={imagePath} />
+      <img alt = "" src={imagePath} />
       {bodyContent}
     </div>
   );

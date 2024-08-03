@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { useInViewport } from 'react-in-viewport';
 import '../../App.css'
 import './Home.css'
 import vsketch from '../images/volunteersketch.jpg'
@@ -77,7 +76,6 @@ function Home () {
         <>
             <div className='bodyContainer'>
                 <div className='columnLeft'>
-                    <h1></h1>
                     <h1>
                     <Typewriter
                         onInit={(typewriter) => {
@@ -105,26 +103,26 @@ function Home () {
                 </div>
                 
                 <div className='columnRight'>
-                    <img className="mainImage" src = {homepageBannerv2} alt="Cool Image"></img>
+                    <img className="mainImage" src = {homepageBannerv2} alt="Cool"></img>
                 </div>
             </div>
             <center>
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
-                        <img className="vimage" src = {vsketch} alt="Volunteer Image"></img>
+                        <img className="vimage" src = {vsketch} alt="Volunteer"></img>
                         <h2><CountUp end = {4} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
                         
 
                     </div>
                     <div className = 'homeownersStats'>
-                        <img className="himage" src = {hsketch} alt="Home Image"></img>
+                        <img className="himage" src = {hsketch} alt="Home"></img>
                         <h2><CountUp end = {4} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                         
                     </div>
                     <div className = 'fruitStats'>
-                        <img className="fimage" src = {fsketch} alt="Fruit Image"></img>
+                        <img className="fimage" src = {fsketch} alt="Fruit"></img>
                         <h2><CountUp end = {65} duration={4}></CountUp></h2>
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
@@ -317,19 +315,19 @@ function Home () {
             <center>
             <div className='profiles'>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img src={fillerImage} alt = 'Adi'></img>
                     <h3>Aditya Jha</h3>
                     <h4>Co-Founder</h4>
                     <h4>Junior at Leigh High School</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img src={fillerImage} alt = 'Arav'></img>
                     <h3>Arav Bansal</h3>
                     <h4>Co-Founder</h4>
                     <h4>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img src={fillerImage} alt = 'Aishani'></img>
                     <h3>Aishani Bansal</h3>
                     <h4>Creative Director</h4>
                     <h4>Freshman at Saint Francis High</h4>

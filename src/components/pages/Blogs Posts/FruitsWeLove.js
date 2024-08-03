@@ -8,7 +8,7 @@ function FruitsWeLove() {
     <>
     <GoToTop />
         <center><div className='singularBlogPostContainer'>
-        <img className='blogImage' src={apple} />
+        <img alt = "" className='blogImage' src={apple} />
         <h2 className='blogTitle'>The Bounty of Backyard Harvests: Fruits We Love and How You Can Contribute</h2>
         <h5 className='dateAuthor'>Arav Bansal | July 6th, 2024</h5>
         <h4 className='content'>

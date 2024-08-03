@@ -9,7 +9,7 @@ function HelpingOurVolunteers() {
     <GoToTop />
     <center>
       <div className='singularBlogPostContainer'>
-      <img className='blogImage' src={appletree} />
+      <img alt = ""  className='blogImage' src={appletree} />
         <h2 className='blogTitle'>Maximizing the Productivity of Our Fruit-Picking Volunteers: A Homeowner’s Guide</h2>
         <h5 className='dateAuthor'>Arav Bansal| July 27th, 2024</h5>
         <h4 className='content'>

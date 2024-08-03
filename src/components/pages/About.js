@@ -3,8 +3,6 @@ import './About.css'
 import banner from '../images/aboutUsBanner.png'
 import fillerImage from '../images/blank-pfp.png'
 
-import mike from '../images/mike.png'
-
 function About() {
   return (
     <>
@@ -41,19 +39,19 @@ function About() {
             <center>
             <div className='profiles'>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aditya Jha</h3>
                     <h4>Co-Founder</h4>
                     <h4>Junior at Leigh High School</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Arav Bansal</h3>
                     <h4>Co-Founder</h4>
                     <h4>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage}></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aishani Bansal</h3>
                     <h4>Creative Director</h4>
                     <h4>Freshman at Saint Francis High</h4>

@@ -8,7 +8,7 @@ function EffectivePlantHydration() {
     <>
     <GoToTop />
         <center><div className='singularBlogPostContainer'>
-    <img className='blogImage' src={sprinkler} />
+    <img alt = "" className='blogImage' src={sprinkler} />
     <h2 className='blogTitle'>Effective Plant Hydration: The Science and Engineering of Drip Irrigation</h2>
     <h5 className='dateAuthor'>Aditya Jha | July 25th, 2024</h5>
     <h4 className='content'>

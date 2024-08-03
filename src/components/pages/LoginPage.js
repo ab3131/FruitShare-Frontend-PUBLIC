@@ -10,7 +10,7 @@ import { useNavigate } from 'react-router-dom'
 
 function LoginPage() {
 
-  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com/'
+  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
 
   
   const navigate = useNavigate();

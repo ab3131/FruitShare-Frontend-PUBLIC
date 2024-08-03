@@ -24,7 +24,6 @@ import Superfruits from './components/pages/Blogs Posts/Superfruits'
 import EffectivePlantHydration from './components/pages/Blogs Posts/EffectivePlantHydration'
 import HelpingOurVolunteers from './components/pages/Blogs Posts/HelpingOurVolunteers'
 import GetLeadership from './components/pages/Blogs Posts/GetLeadership'
-import GoToTop from './components/GoToTop';
 
 function App() {
   

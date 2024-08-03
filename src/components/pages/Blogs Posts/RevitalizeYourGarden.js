@@ -8,7 +8,7 @@ function RevitalizeYourGarden() {
     <>
     <GoToTop />
         <center><div className='singularBlogPostContainer'>
-        <img className='blogImage' src={gardening} />
+        <img alt = "" className='blogImage' src={gardening} />
         <h2 className='blogTitle'>Revitalize Your Garden and Reignite Your Gardening Dreams</h2>
         <h5 className='dateAuthor'>Arav Bansal | July 11th, 2024</h5>
         <h4 className='content'>
