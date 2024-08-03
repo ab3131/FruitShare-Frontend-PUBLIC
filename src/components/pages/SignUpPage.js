@@ -13,7 +13,7 @@ function SignUpPage() {
 
   const handleAccountSubmit = async (email) => {
     try {
-      const response = await axios.get(`http://localhost:9090/api/checkForUser/${email}`);
+      const response = await axios.get(`${baseURL}/api/api/checkForUser/${email}`);
       const data = response.data;
       if(data) {
         alert("Account with this email already exists");
@@ -28,7 +28,7 @@ function SignUpPage() {
 
   const createNewAccount = async (email) => {
     try {
-      await axios.post('http://localhost:9090/api/addNewUser', {
+      await axios.post('${baseURL}/api/api/addNewUser', {
         "email": email.toString()
       });
 

@@ -18,6 +18,8 @@ function Donations() {
   const [schedTime, setSchedTime] = useState("");
   const [queryEmail, setQueryEmail] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com/'
  
   //confirmation email code
   const sendEmail = (toName, date, time, to_email) => {
@@ -50,7 +52,7 @@ function Donations() {
       try {
         var email = localStorage.getItem('userEmail');
         const dateObj = new Date();
-        await axios.post('http://localhost:9090/api/addNewPickRequest', {
+        await axios.post('${baseURL}/api/addNewPickRequest', {
           'userId': email.toString(),
           "homeownerName": name.toString(),
           "postDate": dateObj.toISOString().split('T')[0],
@@ -73,7 +75,7 @@ function Donations() {
       //create request incognito
       try {
         const dateObj = new Date();
-        await axios.post('http://localhost:9090/api/addNewPickRequest', {
+        await axios.post('${baseURL}/api/api/addNewPickRequest', {
           'userId': contactInfo.replaceAll("-", "").replaceAll(" ", "").toString(),
           "homeownerName": name.toString(),
           "postDate": dateObj.toISOString().split('T')[0],
@@ -118,17 +120,17 @@ function Donations() {
   //
   const getUserArchives = async (email) => {
     try {
-        //const response = await axios.get(`http://localhost:9090/api/findUserByEmail/${email}`);
+        //const response = await axios.get(`${baseURL}/api/api/findUserByEmail/${email}`);
         const h4Past = document.querySelector("h4.pastDonates");
         const h4Current = document.querySelector('h4.currentDonates');
         
         //const userData = response.data;
         //const id = userData.id;
         
-        const pastRequests = await axios.get(`http://localhost:9090/api/getFinishedRequests/${email}`);
+        const pastRequests = await axios.get(`${baseURL}/api/api/getFinishedRequests/${email}`);
         const pastRequestData = pastRequests.data;
         
-        const currentRequests = await axios.get(`http://localhost:9090/api/getUnfinishedRequests/${email}`);
+        const currentRequests = await axios.get(`${baseURL}/api/api/getUnfinishedRequests/${email}`);
         const currentRequestData = currentRequests.data;
         
         if (pastRequestData && pastRequestData.length > 0) {
