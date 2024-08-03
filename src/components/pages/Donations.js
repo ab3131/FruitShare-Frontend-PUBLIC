@@ -50,7 +50,7 @@ function Donations() {
       try {
         var email = localStorage.getItem('userEmail');
         const dateObj = new Date();
-        await axios.post('${baseURL}/api/addNewPickRequest', {
+        await axios.post(`${baseURL}/api/addNewPickRequest`, {
           'userId': email.toString(),
           "homeownerName": name.toString(),
           "postDate": dateObj.toISOString().split('T')[0],
@@ -73,7 +73,7 @@ function Donations() {
       //create request incognito
       try {
         const dateObj = new Date();
-        await axios.post('${baseURL}/api/api/addNewPickRequest', {
+        await axios.post(`${baseURL}/api/addNewPickRequest`, {
           'userId': contactInfo.replaceAll("-", "").replaceAll(" ", "").toString(),
           "homeownerName": name.toString(),
           "postDate": dateObj.toISOString().split('T')[0],
@@ -118,17 +118,17 @@ function Donations() {
   //
   const getUserArchives = async (email) => {
     try {
-        //const response = await axios.get(`${baseURL}/api/api/findUserByEmail/${email}`);
+        //const response = await axios.get(`${baseURL}/api/findUserByEmail/${email}`);
         const h4Past = document.querySelector("h4.pastDonates");
         const h4Current = document.querySelector('h4.currentDonates');
         
         //const userData = response.data;
         //const id = userData.id;
         
-        const pastRequests = await axios.get(`${baseURL}/api/api/getFinishedRequests/${email}`);
+        const pastRequests = await axios.get(`${baseURL}/api/getFinishedRequests/${email}`);
         const pastRequestData = pastRequests.data;
         
-        const currentRequests = await axios.get(`${baseURL}/api/api/getUnfinishedRequests/${email}`);
+        const currentRequests = await axios.get(`${baseURL}/api/getUnfinishedRequests/${email}`);
         const currentRequestData = currentRequests.data;
         
         if (pastRequestData && pastRequestData.length > 0) {
