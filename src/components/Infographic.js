@@ -16,20 +16,22 @@ const Infographic = ({ imagePath, bodyContent }) => {
       { threshold: 0.1 } // Adjust threshold as needed
     );
 
-    if (infographicRef.current) {
-      observer.observe(infographicRef.current);
+    const currentRef = infographicRef.current;
+
+    if (currentRef) {
+      observer.observe(currentRef);
     }
 
     return () => {
-      if (infographicRef.current) {
-        observer.unobserve(infographicRef.current);
+      if (currentRef) {
+        observer.unobserve(currentRef);
       }
     };
   }, []);
 
   return (
     <div ref={infographicRef} className={`infographic ${isVisible ? 'slide-in' : ''}`}>
-      <img alt = "" src={imagePath} />
+      <img alt="" src={imagePath} />
       {bodyContent}
     </div>
   );

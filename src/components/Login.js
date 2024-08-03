@@ -3,12 +3,12 @@ import { Link } from 'react-router-dom';
 import blankPfp from '../components/images/blank-pfp.png';
 import Dropdown from 'react-bootstrap/Dropdown';
 import Image from 'react-bootstrap/Image';
-import './Login.css'
+import './Login.css';
 
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom';
 
 const CustomToggle = React.forwardRef(({ children, onClick }, ref) => (
-  <a
+  <button
     ref={ref}
     onClick={(e) => {
       e.preventDefault();
@@ -17,7 +17,7 @@ const CustomToggle = React.forwardRef(({ children, onClick }, ref) => (
     style={{ border: 'none', background: 'none', padding: 0 }}
   >
     {children}
-  </a>
+  </button>
 ));
 
 function Login() {
@@ -54,60 +54,53 @@ function Login() {
       name: '',
     });
     localStorage.removeItem('userEmail');
-    navigate('/')
+    navigate('/');
   };
 
   const renderDropdownMenu = () => {
     if (user.name) {
       return (
-        <>
-          <Dropdown>
-            <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
-              <Image className='menu-links' src={blankPfp} alt='PFP' />
-            </Dropdown.Toggle>
+        <Dropdown>
+          <Dropdown.Toggle as={CustomToggle} id="dropdown-custom-components">
+            <Image className="menu-links" src={blankPfp} alt="PFP" />
+          </Dropdown.Toggle>
 
-            <Dropdown.Menu>
-              <Dropdown.Item>
-               <Link className="dropdownLinks" to="/Donations">My Donations</Link>
-              </Dropdown.Item>
-              <Dropdown.Item>
-                <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
-              </Dropdown.Item>
-              <Dropdown.Divider />
-              <Dropdown.Item onClick={handleLogout}>
-               <Link className='dropdownLinks'>Logout</Link>
-              </Dropdown.Item>
-            </Dropdown.Menu>
+          <Dropdown.Menu>
+            <Dropdown.Item>
+              <Link className="dropdownLinks" to="/Donations">My Donations</Link>
+            </Dropdown.Item>
+            <Dropdown.Item>
+              <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
+            </Dropdown.Item>
+            <Dropdown.Divider />
+            <Dropdown.Item onClick={handleLogout}>
+              Logout
+            </Dropdown.Item>
+          </Dropdown.Menu>
         </Dropdown>
-          
-          
-        </>
       );
     } else {
       return (
-        <>
-            <div className='loginButtons'>
-              <Link to='/LoginPage'>
-                <button className='loginTitle'>
-                  Login
-                </button>
-              </Link>
-              <Link to='/SignUpPage'>
-                <button className='signupTitle'>
-                      Sign Up
-                </button>
-              </Link>
-            </div>
-        </>
+        <div className="loginButtons">
+          <Link to="/LoginPage">
+            <button className="loginTitle" type="button">
+              Login
+            </button>
+          </Link>
+          <Link to="/SignUpPage">
+            <button className="signupTitle" type="button">
+              Sign Up
+            </button>
+          </Link>
+        </div>
       );
     }
   };
 
   return (
-    <div className='loginStuff'>
+    <div className="loginStuff">
       {renderDropdownMenu()}
     </div>
-    
   );
 }
 

@@ -8,7 +8,7 @@ function Superfruits() {
     <>
     <GoToTop />
         <center><div className='singularBlogPostContainer'>
-        <img className='blogImage' src={chokeberry} />
+        <img className='blogImage' src={chokeberry} alt = 'chokeberry'/>
     <h2 className='blogTitle'>Discover the Hidden Power of These 3 Superfruits</h2>
     <h5 className='dateAuthor'>Aditya Jha | July 14th, 2024</h5>
     <h4 className='content'>

@@ -4,7 +4,6 @@ import axios from 'axios';
 import '../pages/Donations.css';
 import Button from '../Button';
 import Popup from 'reactjs-popup';
-import emailjs from '@emailjs/browser';
 
 
 
