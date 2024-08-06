@@ -57,10 +57,6 @@ function Login() {
     navigate('/');
   };
 
-  const openPopup=()=>{
-    window.location.reload();
-  }
-
   const renderDropdownMenu = () => {
     if (user.name) {
       return (
