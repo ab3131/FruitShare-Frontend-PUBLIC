@@ -57,6 +57,10 @@ function Login() {
     navigate('/');
   };
 
+  const openPopup=()=>{
+    window.location.reload();
+  }
+
   const renderDropdownMenu = () => {
     if (user.name) {
       return (
@@ -69,7 +73,7 @@ function Login() {
             <Dropdown.Item>
               <Link className="dropdownLinks" to="/Donations">My Donations</Link>
             </Dropdown.Item>
-            <Dropdown.Item>
+            <Dropdown.Item onClick={openPopup}>
               <Link className="dropdownLinks" to="/Donations?request=new">New Donation</Link>
               
             </Dropdown.Item>
