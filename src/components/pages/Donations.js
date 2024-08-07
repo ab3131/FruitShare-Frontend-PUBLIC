@@ -5,8 +5,6 @@ import '../pages/Donations.css';
 import Button from '../Button';
 import Popup from 'reactjs-popup';
 
-
-
 function Donations() {
   const [ownerName, setOwnerName] = useState("");
   const [contactInfo, setContactInfo] = useState("")
@@ -17,82 +15,65 @@ function Donations() {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
- 
-  //confirmation email code
-  // const sendEmail = (toName, date, time, to_email) => {
-
-  //   const templateParams = {
-  //     to_name: toName,
-  //     date: date,
-  //     time: time,
-  //     to_email: to_email, 
-  //   };
-
-  //   emailjs.send(
-  //     'fruitshare',
-  //     'pick_request_confirm', 
-  //     templateParams,
-  //     'hw-e4NXTuzPQ4Tys-'
-  //   )
-  //   .then((response) => {
-  //     console.log('SUCCESS!', response.status, response.text);
-  //   })
-  //   .catch((err) => {
-  //     console.log('FAILED...', err);
-  //   });
-  // };
-
   
   // Add a new PickRequest
   const addRequest = async (name, contactInfo, address, schedDay, schedTime) => {
-    if(localStorage.getItem('userEmail') != null) {
-      try {
-        var email = localStorage.getItem('userEmail');
-        const dateObj = new Date();
-        await axios.post(`${baseURL}/api/addNewPickRequest`, {
-          'userId': email.toString(),
-          "homeownerName": name.toString(),
-          "postDate": dateObj.toISOString().split('T')[0],
-          "postTime": dateObj.toTimeString().split(' ')[0],
-          "scheduledDate": schedDay.toString(),
-          "scheduledTime": schedTime.toString(),
-          "address": address.toString(),
-          "isCompleted": false
-        });
-        alert("Your request has been submitted!");
-        window.location.reload()
-        
-        console.log('request for signed in user sent');
-      } catch (error) {
-        console.error("Something went wrong:", error);
-        alert("Something went wrong: " + error.message);
+    if(contactInfo.includes('@') || /^[-\d]+$/.test(contactInfo)) {
+      if(localStorage.getItem('userEmail') != null) {
+        try {
+          var email = localStorage.getItem('userEmail');
+          const dateObj = new Date();
+          await axios.post(`${baseURL}/api/addNewPickRequest`, {
+            'userId': email.toString(),
+            "homeownerName": name.toString(),
+            "postDate": dateObj.toISOString().split('T')[0],
+            "postTime": dateObj.toTimeString().split(' ')[0],
+            "scheduledDate": schedDay.toString(),
+            "scheduledTime": schedTime.toString(),
+            "address": address.toString(),
+            "isCompleted": false
+          });
+          alert("Your request has been submitted!");
+          window.location.reload()
+          
+          console.log('request for signed in user sent');
+        } catch (error) {
+          console.error("Something went wrong:", error);
+          alert("Something went wrong: " + error.message);
+        }
+      }
+      else {
+        //create request incognito
+        try {
+          const dateObj = new Date();
+          await axios.post(`${baseURL}/api/addNewPickRequest`, {
+            'userId': contactInfo.replaceAll("-", "").replaceAll(" ", "").toString(),
+            "homeownerName": name.toString(),
+            "postDate": dateObj.toISOString().split('T')[0],
+            "postTime": dateObj.toTimeString().split(' ')[0],
+            "scheduledDate": schedDay.toString(),
+            "scheduledTime": schedTime.toString(),
+            "address": address.toString(),
+            "fruitType": "NA",
+            "imageURL": "",
+            "isCompleted": false
+          });
+          
+          alert("Request Submitted");
+          window.location.reload()
+          
+          console.log('request for non-signed in user sent');
+        } catch (error) {
+          console.error("Something went wrong:", error);
+          alert("Something went wrong: " + error.message);
+        }
       }
     }
     else {
-      //create request incognito
-      try {
-        const dateObj = new Date();
-        await axios.post(`${baseURL}/api/addNewPickRequest`, {
-          'userId': contactInfo.replaceAll("-", "").replaceAll(" ", "").toString(),
-          "homeownerName": name.toString(),
-          "postDate": dateObj.toISOString().split('T')[0],
-          "postTime": dateObj.toTimeString().split(' ')[0],
-          "scheduledDate": schedDay.toString(),
-          "scheduledTime": schedTime.toString(),
-          "address": address.toString(),
-          "fruitType": "NA",
-          "imageURL": "",
-          "isCompleted": false
-        });
-        alert("Request Submitted");
-        window.location.reload()
-        
-        console.log('request for non-signed in user sent');
-      } catch (error) {
-        console.error("Something went wrong:", error);
-        alert("Something went wrong: " + error.message);
-      }
+      //set the content of a string in red color below to "invalid email or phone number"
+      alert("Invalid email or phone number")
     }
+    
   };
 
   const closePopup = (close) => {
@@ -178,6 +159,7 @@ function Donations() {
   }
 
   return (
+    <>
     <div className={`mainContent ${isPopupOpen ? 'shrink' : ''}`}>
       <Popup open={isPopupOpen} onClose={() => setIsPopupOpen(false)} modal nested>
         {close => (
@@ -257,6 +239,7 @@ function Donations() {
         </div>
       </div>
     </div>
+    </>
   );
 }
 
