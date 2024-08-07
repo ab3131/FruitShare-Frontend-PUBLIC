@@ -18,7 +18,7 @@ function Donations() {
   
   // Add a new PickRequest
   const addRequest = async (name, contactInfo, address, schedDay, schedTime) => {
-    if(contactInfo.includes('@') || /^[-\d]+$/.test(contactInfo)) {
+    if(contactInfo.includes('@') || /^\d{3}-?\d{3}-?\d{4}$/.test(contactInfo)) {
       if(localStorage.getItem('userEmail') != null) {
         try {
           var email = localStorage.getItem('userEmail');
@@ -58,7 +58,7 @@ function Donations() {
             "imageURL": "",
             "isCompleted": false
           });
-          
+
           alert("Request Submitted");
           window.location.reload()
           
