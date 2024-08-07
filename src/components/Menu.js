@@ -63,15 +63,21 @@ function Menu() {
                       <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
 
                       <Dropdown.Menu className='dropdownMobile'>
-                        <Dropdown.Item>
-                          <Link to='/Blogs' className='submenuLink'>Blog</Link>
+                      <Link to='/Blogs' className='submenuLink'>
+                        <Dropdown.Item as = 'span'>
+                          Blog
                         </Dropdown.Item>
-                        <Dropdown.Item>
-                          <Link to='/Feedback' className='submenuLink'>Feedback</Link>
+                      </Link>
+                      <Link to='/Feedback' className='submenuLink'>
+                        <Dropdown.Item as = 'span'>
+                          Feedback
                         </Dropdown.Item>
-                        <Dropdown.Item>
-                          <Link to='/FAQ' className='submenuLink'>FAQ</Link>
+                      </Link>
+                      <Link to='/FAQ' className='submenuLink'>
+                        <Dropdown.Item as = 'span'>
+                          FAQ
                         </Dropdown.Item>
+                      </Link>
                       </Dropdown.Menu>
                     </Dropdown>
                   </li>
@@ -110,15 +116,21 @@ function Menu() {
                     <Dropdown.Toggle className='customDropDownToggle' split id="dropdown-split-basic" />
 
                     <Dropdown.Menu>
-                      <Dropdown.Item>
-                        <Link to='/Blogs' className='submenuLink'>Blog</Link>
+                    <Link to='/Blogs' className='submenuLink'>
+                      <Dropdown.Item as = 'span'>
+                        Blog
                       </Dropdown.Item>
-                      <Dropdown.Item>
-                        <Link to='/Feedback' className='submenuLink'>Feedback</Link>
+                    </Link>
+                    <Link to='/Feedback' className='submenuLink'>
+                      <Dropdown.Item as = 'span'>
+                        Feedback
                       </Dropdown.Item>
-                      <Dropdown.Item>
-                        <Link to='/FAQ' className='submenuLink'>FAQ</Link>
+                    </Link>
+                    <Link to='/FAQ' className='submenuLink'>
+                      <Dropdown.Item as = 'span'>
+                        FAQ
                       </Dropdown.Item>
+                    </Link>
                     </Dropdown.Menu>
                   </Dropdown>
                 </li>
