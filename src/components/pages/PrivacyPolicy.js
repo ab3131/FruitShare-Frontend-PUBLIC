@@ -12,7 +12,7 @@ function PrivacyPolicy() {
             We acknowledge this concern and have minimized the amount of information required to ensure a smooth interaction between homeowners and volunteers. All information requested on this 
             website is strictly necessary for the successful coordination of our services. The information you provide is only accessible to the assigned volunteer. 
             If you prefer not to store your information on our servers, you may submit a pick request without providing an address. In this case, we will only request the address through your 
-            preferred mode of contact shortly before the scheduled pick-up date and time. If you ave any questions or would like to know more about our organization and credibility, please feel free to email us at aditya2008jha@gmail.com.</i>
+            preferred mode of contact shortly before the scheduled pick-up date and time. If you ave any questions or would like to know more about our organization and credibility, please feel free to email us at contact.fruitshare@gmail.com.</i>
         </p>
         <p><i>Thanks for your understanding, trust, and support</i></p>
         
@@ -57,7 +57,7 @@ function PrivacyPolicy() {
           <li>Request corrections to any inaccurate or incomplete information.</li>
           <li>Request the deletion of your personal information, subject to legal requirements.</li>
         </ul>
-        <p>To exercise these rights, please contact us at aditya2008jha@gmail.com.</p>
+        <p>To exercise these rights, please contact us at contact.fruitshare@gmail.com.</p>
         
         <h2>6. Changes to This Privacy Policy</h2>
         <p>
@@ -71,7 +71,7 @@ function PrivacyPolicy() {
         <p>
           FruitShare <br />
           Santa Clara Cty. California <br />
-          aditya2008jha@gmail.com
+          contact.fruitshare@gmail.com
         </p>
       </div>
     </>
