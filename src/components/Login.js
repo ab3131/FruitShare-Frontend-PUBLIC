@@ -89,7 +89,7 @@ function Login() {
         <div className="loginButtons">
           <Link to="/LoginPage">
             <button className="loginTitle" type="button">
-              My Account
+              Account
             </button>
           </Link>
         <div className = 'donateTitle' onClick={openPopup}>
