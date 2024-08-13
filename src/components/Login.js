@@ -58,7 +58,7 @@ function Login() {
   };
 
   const openPopup=()=>{
-    window.location.reload();
+      window.location.reload();
   }
 
   const renderDropdownMenu = () => {
@@ -89,14 +89,16 @@ function Login() {
         <div className="loginButtons">
           <Link to="/LoginPage">
             <button className="loginTitle" type="button">
-              Login
+              My Account
             </button>
           </Link>
-          <Link to="/SignUpPage">
+        <div className = 'donateTitle' onClick={openPopup}>
+          <Link to="/Donations?request=new">
             <button className="signupTitle" type="button">
-              Sign Up
+              Donate
             </button>
           </Link>
+        </div>
         </div>
       );
     }
