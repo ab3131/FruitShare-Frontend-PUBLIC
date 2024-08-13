@@ -119,7 +119,12 @@ function Home () {
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
                     <div className = 'homeownersStats'>
+                        <br></br>
+                        <br></br>
                         <img className="himage" src = {hsketch} alt="Home"></img>
+                        
+                        <br></br>
+                        <br></br>
                         <h2><CountUp end = {10} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                     </div>
