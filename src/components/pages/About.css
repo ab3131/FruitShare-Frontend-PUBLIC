@@ -40,7 +40,7 @@
 /* profile -> person -> bioImageContainer */
 .profiles {
     display: grid;
-    grid-template-columns: repeat(3, auto);
+    grid-template-columns: repeat(4, auto);
     align-content: center;
     justify-items: center;
     margin-top: 5%;
@@ -67,7 +67,16 @@
     object-fit: cover;
 }
 
-@media screen and (max-width: 850px) {
+.title {
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.school {
+    font-size: 1.2rem;
+}
+
+@media screen and (max-width: 1000px) {
     .profiles {
         display: grid;
         grid-template-columns: repeat(2, auto);

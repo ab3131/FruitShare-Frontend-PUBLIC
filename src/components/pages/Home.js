@@ -110,7 +110,7 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer"></img>
-                        <h2><CountUp end = {5} duration={3} className = "vstats"></CountUp></h2>
+                        <h2><CountUp end = {7} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
                     </div>
                     <div className = 'fruitStats'>
@@ -120,7 +120,7 @@ function Home () {
                     </div>
                     <div className = 'homeownersStats'>
                         <img className="himage" src = {hsketch} alt="Home"></img>
-                        <h2><CountUp end = {6} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {9} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                     </div>
                 </div>
@@ -314,29 +314,29 @@ function Home () {
 
             <center>
             <div className='profiles'>
-                <div className='person'>
-                    <img src={fillerImage} alt = 'Adi'></img>
+            <div className='person'>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aditya Jha</h3>
-                    <h4>Co-Founder</h4>
-                    <h4>Junior at Leigh High School</h4>
+                    <h4 className='title'>Co-Founder</h4>
+                    <h4 className='school'>Junior at Leigh High School</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage} alt = 'Arav'></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Arav Bansal</h3>
-                    <h4>Co-Founder</h4>
-                    <h4>Junior at Saint Francis High</h4>
+                    <h4 className='title'>Co-Founder</h4>
+                    <h4 className='school'>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage} alt = "Aryan"></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aryan Mohanty</h3>
-                    <h4>Outreach Lead</h4>
-                    <h4>Sophomore at Leigh High School</h4>
+                    <h4 className='title'>Outreach Lead</h4>
+                    <h4 className='school'>Sophomore at Leigh High School</h4>
                 </div>
                 <div className='person'>
-                    <img src={fillerImage} alt = 'Aishani'></img>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aishani Bansal</h3>
-                    <h4>Creative Director</h4>
-                    <h4>Freshman at Saint Francis High</h4>
+                    <h4 className='title'>Creative Director</h4>
+                    <h4 className='school'>Freshman at Saint Francis High</h4>
                 </div>
             </div>
             </center>
