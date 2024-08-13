@@ -52,6 +52,12 @@ function About() {
                 </div>
                 <div className='person'>
                     <img alt = "" src={fillerImage}></img>
+                    <h3>Aryan Mohanty</h3>
+                    <h4>Outreach Lead</h4>
+                    <h4>Sophomore at Leigh High School</h4>
+                </div>
+                <div className='person'>
+                    <img alt = "" src={fillerImage}></img>
                     <h3>Aishani Bansal</h3>
                     <h4>Creative Director</h4>
                     <h4>Freshman at Saint Francis High</h4>

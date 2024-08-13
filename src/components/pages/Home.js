@@ -110,21 +110,18 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer"></img>
-                        <h2><CountUp end = {4} duration={3} className = "vstats"></CountUp></h2>
+                        <h2><CountUp end = {5} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
-                        
-
-                    </div>
-                    <div className = 'homeownersStats'>
-                        <img className="himage" src = {hsketch} alt="Home"></img>
-                        <h2><CountUp end = {6} duration={3}></CountUp></h2>
-                        <h4 className = 'volunteerss'>Homeowners</h4>
-                        
                     </div>
                     <div className = 'fruitStats'>
                         <img className="fimage" src = {fsketch} alt="Fruit"></img>
                         <h2><CountUp end = {330} duration={5}></CountUp></h2>
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
+                    </div>
+                    <div className = 'homeownersStats'>
+                        <img className="himage" src = {hsketch} alt="Home"></img>
+                        <h2><CountUp end = {6} duration={3}></CountUp></h2>
+                        <h4 className = 'volunteerss'>Homeowners</h4>
                     </div>
                 </div>
             </center>
@@ -132,10 +129,13 @@ function Home () {
             <br />
             <br />
             <br />
+            <br />
+            <br />
 
             <center>
             <div className='feedbackBody'>
-                <TransitionText text="What Homeowners Have to Say" Tag="h1" />
+                <TransitionText text="What Homeowners Have to Say" Tag="h1" className='header80'/>
+                <br />
                 <Feedback />
             </div>
             </center>
@@ -327,12 +327,17 @@ function Home () {
                     <h4>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
+                    <img src={fillerImage} alt = "Aryan"></img>
+                    <h3>Aryan Mohanty</h3>
+                    <h4>Outreach Lead</h4>
+                    <h4>Sophomore at Leigh High School</h4>
+                </div>
+                <div className='person'>
                     <img src={fillerImage} alt = 'Aishani'></img>
                     <h3>Aishani Bansal</h3>
                     <h4>Creative Director</h4>
                     <h4>Freshman at Saint Francis High</h4>
                 </div>
-                
             </div>
             </center>
         </div>

@@ -44,6 +44,8 @@
     align-content: center;
     justify-items: center;
     margin-top: 5%;
+
+    width: 90%;
 }
 
 .person {
@@ -85,7 +87,7 @@
     }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 700px) {
     .profiles {
         display: grid;
         grid-template-columns: repeat(1, auto);
