@@ -26,6 +26,11 @@ function Feedback() {
         <div className='feedbackContainer'>
             <Carousel className='feedbackCarousel' show={show}>
                 <div className='feedback'>
+                    <h3 className='name'>Edith T.</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='content'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>MaryAnn W</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
                     <h4 className='content'>Please allow me to Compliment your Wonderful, Thoughtful, Caring, Compassionate idea to reach out to our Communities to help them!</h4>
@@ -54,6 +59,7 @@ function Feedback() {
                     <h4 className='ref'>Nextdoor.com</h4>
                     <h4 className='content'>What an amazing idea you kids have come up with🙏</h4>
                 </div>
+                
             </Carousel>
         </div>
     </>
