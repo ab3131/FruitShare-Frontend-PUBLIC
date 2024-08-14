@@ -140,6 +140,8 @@ function Home () {
             <center>
             <div className='feedbackBody'>
                 <TransitionText text="What Homeowners Have to Say" Tag="h1" className='header80'/>
+                <Link to='/Feedback'><h4 className='readAllBlogsAndsResources'>Give Feedback</h4></Link>
+                
                 <br />
                 <Feedback />
             </div>
