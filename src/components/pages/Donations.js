@@ -185,6 +185,10 @@ function Donations() {
               <div className='columnRight2'>
                 <label>
                   Enter a day for pickup (Optional):
+                  {'\n'}
+                  <h5 className='busy'>Since this organization is run by high schoolers, we aren't available for fruit pickings on school days, please schedule to 
+                    have your fruits picked anytime on a <strong>weekend</strong>
+                  </h5>
                   <input id="scheduledDay" value={schedDay} onChange={(e) => setSchedDay(e.target.value)} type="date" />
                 </label>
                 <label>
