@@ -13,11 +13,12 @@ function Donations() {
   const [schedTime, setSchedTime] = useState("");
   const [queryEmail, setQueryEmail] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
+  const [additionalInfo, setAdditionalInfo] = useState("");
 
   const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
   
   // Add a new PickRequest
-  const addRequest = async (name, contactInfo, address, schedDay, schedTime) => {
+  const addRequest = async (name, contactInfo, address, schedDay, schedTime, additionalInfo) => {
     if(contactInfo.includes('@') || /^\d{3}-?\d{3}-?\d{4}$/.test(contactInfo)) {
       if(localStorage.getItem('userEmail') != null) {
         try {
@@ -31,7 +32,9 @@ function Donations() {
             "scheduledDate": schedDay.toString(),
             "scheduledTime": schedTime.toString(),
             "address": address.toString(),
-            "isCompleted": false
+            "isCompleted": false,
+            'additionalInfo': additionalInfo.toString()
+
           });
           alert("Your request has been submitted!");
           window.location.reload()
@@ -56,7 +59,8 @@ function Donations() {
             "address": address.toString(),
             "fruitType": "NA",
             "imageURL": "",
-            "isCompleted": false
+            "isCompleted": false,
+            'additionalInfo': additionalInfo.toString()
           });
 
           alert("Request Submitted");
@@ -195,11 +199,15 @@ function Donations() {
                   Enter a time for pickup (Optional):
                   <input id="scheduledTime" value={schedTime} onChange={(e) => setSchedTime(e.target.value)} type="time" />
                 </label>
+                <label>
+                  Special Instructions(Optional):
+                  <input id="specialInstructions" value={additionalInfo} onChange={(e) => setAdditionalInfo(e.target.value)} type="text" />
+                </label>
               </div>
             </div>
             <div className='buttons'>
               <Button className='variant1' onClick={() => {
-                addRequest(ownerName, contactInfo, address, schedDay, schedTime);
+                addRequest(ownerName, contactInfo, address, schedDay, schedTime, additionalInfo);
                 close();
               }}>
                 Submit Request
