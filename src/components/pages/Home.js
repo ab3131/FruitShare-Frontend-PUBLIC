@@ -100,13 +100,13 @@ function Home () {
                     <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate Fruits</Button>
                     </Link>
-                    <a href='https://www.paypal.com/donate/?business=XRUTB6J4HD2FS&no_recurring=0&item_name=Donations+needed+for+tools%2C+advertising%2C+and+holding+events+to+expand+our+impact+and+reduce+fruit+waste+in+more+communities.&currency_code=USD' target='_blank'>
+                    <a href='https://www.paypal.com/donate/?business=XRUTB6J4HD2FS&no_recurring=0&item_name=Donations+needed+for+tools%2C+advertising%2C+and+holding+events+to+expand+our+impact+and+reduce+fruit+waste+in+more+communities.&currency_code=USD' target='_blank' rel="noopener noreferrer">
                         <Button className='variant1'>
                             Donate Money {'  '}
-                            <a data-tooltip-id="my-tooltip" data-tooltip-place="bottom">ⓘ</a>
+                            <button id='invisible' data-tooltip-id="my-tooltip" data-tooltip-place="bottom">ⓘ</button>
                             <Tooltip id="my-tooltip">
                             <h6>
-                                Monetary donations are used to fund materials and supplies to grow our initiative.
+                                Donations are used to buy materials to grow our organization.
                             </h6>
                             </Tooltip>
                         </Button>

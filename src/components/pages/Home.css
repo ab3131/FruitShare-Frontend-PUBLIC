@@ -132,6 +132,12 @@ h5 {
     max-width: 35%;
 }
 
+#invisible {
+    border: none;
+    background-color: inherit;
+    color: white;
+}
+
 .blogs{
     display: flex;
     justify-content: space-evenly;
