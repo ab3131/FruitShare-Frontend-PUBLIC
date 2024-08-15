@@ -28,6 +28,7 @@
     "react-responsive": "^10.0.0",
     "react-router-dom": "^6.25.1",
     "react-scripts": "5.0.1",
+    "react-tooltip": "^5.28.0",
     "reactjs-popup": "^2.0.6",
     "tailwind-merge": "^2.4.0",
     "typewriter-effect": "^2.21.0",

@@ -219,6 +219,7 @@ function Donations() {
             <input id="queryEmail" value={queryEmail} placeholder='example@email.com or xxx-xxx-xxxx' onChange={(e) => setQueryEmail(e.target.value)} type="text" />
             <Button className='variant1' onClick={() => handleQueryEmail(queryEmail)}>Submit</Button>
           </label>
+
         </div>
         <div className='donationsColumnRight'>
           <h2>Current Donation Registrations</h2>

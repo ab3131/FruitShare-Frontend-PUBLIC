@@ -23,6 +23,9 @@ import homepageBannerv2 from '../images/AppleBannerv6.png'
 import Feedback from '../Feedback';
 import TransitionText from '../TransitionText';
 
+import { Tooltip } from 'react-tooltip'
+import 'react-tooltip/dist/react-tooltip.css'
+
 
 function Home () {
     const [show, setShow] = useState(3);
@@ -95,11 +98,23 @@ function Home () {
                     <h4>Join our mission to link homeowners who have a surplus of fruits to communities and organizations that could benefit from that extra produce. </h4>
                     
                     <Link to='/Donations?request=new'>
-                        <Button className='variant1'>Donate</Button>
+                        <Button className='variant1'>Donate Fruits</Button>
                     </Link>
+                    <a href='https://www.paypal.com/donate/?business=XRUTB6J4HD2FS&no_recurring=0&item_name=Donations+needed+for+tools%2C+advertising%2C+and+holding+events+to+expand+our+impact+and+reduce+fruit+waste+in+more+communities.&currency_code=USD' target='_blank'>
+                        <Button className='variant1'>
+                            Donate Money {'  '}
+                            <a data-tooltip-id="my-tooltip">ⓘ</a>
+                            <Tooltip id="my-tooltip">
+                            <h6>
+                                Monetary donations are used to fund materials and supplies to grow our initiative.
+                            </h6>
+                            </Tooltip>
+                        </Button>
+                    </a>
                     <Link to='/Homeowners'>
                         <Button className='variant2'>Learn More</Button>
                     </Link>
+                    
                 </div>
                 
                 <div className='columnRight'>
