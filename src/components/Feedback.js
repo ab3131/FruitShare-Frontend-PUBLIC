@@ -26,6 +26,11 @@ function Feedback() {
         <div className='feedbackContainer'>
             <Carousel className='feedbackCarousel' show={show}>
                 <div className='feedback'>
+                    <h3 className='name'>Arleen G.</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='content'>What a great team and service!! Arrived on time with all the needed equipment. Were super respectful and polite, were quick, and appreciative. My trees had a lot of fruit, So I’m very happy this is going to a good cause. I never could’ve done this myself. Thank you so much for offering this wonderful service!!! I highly recommend!!!</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>Edith T.</h3>
                     <h4 className='ref'>FruitSharer</h4>
                     <h4 className='content'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
