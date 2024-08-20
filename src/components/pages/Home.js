@@ -154,7 +154,7 @@ function Home () {
 
             <center>
             <div className='feedbackBody'>
-                <TransitionText text="What Homeowners Have to Say" Tag="h1" className='header80'/>
+                <center><TransitionText text="What Homeowners Have to Say" Tag="h1" className='header80'/></center>
                 <Link to='/Feedback'><h4 className='readAllBlogsAndsResources'>Give Feedback</h4></Link>
                 
                 <br />
@@ -330,7 +330,7 @@ function Home () {
                     <img src={banner} alt='About banner'></img>
                 </div>
             </div>
-            <center><TransitionText text="Meet Our Team" Tag="h2" /></center>
+            <TransitionText text="Meet Our Team" Tag="h2" />
             {/* <center><h2>Meet Our Team</h2></center> */}
             </center>
 
