@@ -128,9 +128,6 @@ li img {
         flex-direction: column;
 
         padding-left: 5%;
-        padding-top: 5%;
-        margin-bottom: none;
-        padding-bottom: none;
 
         position: absolute;
         left: 0%;
@@ -141,7 +138,7 @@ li img {
 
         background-color: white;
         color: black;
-        align-items:left;
+        /* align-items:left; */
     }
 
     .mobileMenuBar {
@@ -150,16 +147,23 @@ li img {
         align-items: center;
 
         padding: 5%;
+        padding-top: 2%;
+        padding-bottom: 2%;
         padding-top: none;
+
+        position: relative;
     }
 
     .mobile-menu-right-column {
         display: flex;
         flex-direction: row;
         margin-left: 5%;
-        margin-top: -3%;
+        margin-top: -1%;
 
         scale: 0.8;
+
+        position: absolute; 
+        right: 0; 
     }
 
     .menu-toggle-button {
@@ -192,8 +196,7 @@ li img {
         padding: none;
 
         position: relative;
-        top: 10px;
-        right: 2px;
+        top: 18px;
     }
 }
 
