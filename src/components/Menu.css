@@ -150,7 +150,8 @@ li img {
         padding-top: 2%;
         padding-bottom: 2%;
 
-        margin: 4%;
+        /* this margin dictates the margin of the entire mobile menu bar */
+        margin: 2%;
 
         position: relative;
     }
