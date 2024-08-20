@@ -10,14 +10,14 @@ import ButtonGroup from 'react-bootstrap/ButtonGroup';
 import Dropdown from 'react-bootstrap/Dropdown';
 
 function Menu() {
-  const [isMobile, setIsMobile] = useState(window.innerWidth < 1000);
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 1270);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
     const handleResize = () => {
-      setIsMobile(window.innerWidth < 1000);
-      if (window.innerWidth >= 1000) {
+      setIsMobile(window.innerWidth < 1270);
+      if (window.innerWidth >= 1270) {
         setIsMenuOpen(false);
       }
     };

@@ -2,6 +2,8 @@
 .transition-text {
     display: inline-block;
     overflow: hidden;
+
+    width: 80%;
   }
   
   .letter {
