@@ -149,7 +149,8 @@ li img {
         padding: 5%;
         padding-top: 2%;
         padding-bottom: 2%;
-        padding-top: none;
+
+        margin: 4%;
 
         position: relative;
     }
