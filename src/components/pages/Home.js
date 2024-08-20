@@ -95,7 +95,7 @@ function Home () {
                         }}
                     />
                     </h1>
-                    <h4>Join us in our mission to collect surplus fruits from homeowners and share them with individuals and communities who would greatly benefit from the extra produce.</h4>
+                    <h4>Join our mission to collect surplus fruits from homeowners and redistribute them to communities and organizations that could benefit from that extra fruit. </h4>
                     
                     <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate Fruits</Button>
