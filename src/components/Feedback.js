@@ -38,7 +38,7 @@ function Feedback() {
                 <div className='feedback'>
                     <h3 className='name'>Laura D.</h3>
                     <h4 className='ref'>FruitSharer</h4>
-                    <h4 className='content'>These guys are so awesome. They came by and picked all the plums even cleaned up the ones that were on the ground! I am so glad to have something like this in the neighborhood to do good for others❤️ </h4>
+                    <h4 className='content'>These guys are so awesome. They came by and picked all the plums even cleaned up the ones that were on the ground! I am so glad to have something like this in the neighborhood to do good for others </h4>
                 </div>
                 <div className='feedback'>
                     <h3 className='name'>MaryAnn W</h3>
