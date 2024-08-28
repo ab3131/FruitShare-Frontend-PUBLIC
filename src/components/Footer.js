@@ -6,7 +6,7 @@ const Footer = () => {
         <div className='footer'>
         <center>
             
-            <h3 className='footerTitle'>Fruit Distribution</h3>
+            <h3 className='footerTitle'>FruitShare</h3>
             <h5>Copyright © 2024</h5>
             <div className='footerLinks'>
                 <Link className='customLink' to='/PrivacyPolicy'>
