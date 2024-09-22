@@ -95,7 +95,7 @@ function Home () {
                         }}
                     />
                     </h1>
-                    <h4>Help us collect extra fruit from local homeowners and donate it to communities and organizations in need. Join our mission to reduce food waste and provide fresh, nutritious fruits to those who need it most. </h4>
+                    <h4>Join us in our mission to collect extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
                     
                     <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate Fruits</Button>
@@ -316,7 +316,7 @@ function Home () {
                         to the ground? We have, and we’ve realized that many homeowners have more fruits than they 
                         can use. <br /><br />
 
-                        Our mission is to reduce this waste by providing homeowners with the resources they need to 
+                        Our mission is to reduce this wastage by providing homeowners with the resources they need to 
                         put their surplus fruits to good use. If you have extra fruits and want to help your community, 
                         register to get your fruits picked and make a difference today. <br /><br />
 
