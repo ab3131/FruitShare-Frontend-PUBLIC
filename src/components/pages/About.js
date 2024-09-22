@@ -19,7 +19,7 @@ function About() {
                         to the ground? We have, and we’ve realized that many homeowners have more fruits than they 
                         can use. <br /><br />
 
-                        Our mission is to reduce this wastage by providing homeowners with the resources they need to 
+                        Our mission is to reduce this waste by providing homeowners with the resources they need to 
                         put their surplus fruits to good use. If you have extra fruits and want to help your community, 
                         register to get your fruits picked and make a difference today. <br /><br />
 
