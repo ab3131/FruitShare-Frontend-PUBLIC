@@ -12,7 +12,7 @@ function PrivacyPolicy() {
             We acknowledge this concern and have minimized the amount of information required to ensure a smooth interaction between homeowners and volunteers. All information requested on this 
             website is strictly necessary for the successful coordination of our services. The information you provide is only accessible to the assigned volunteer. 
             If you prefer not to store your information on our servers, you may submit a pick request without providing an address. In this case, we will only request the address through your 
-            preferred mode of contact shortly before the scheduled pick-up date and time. If you ave any questions or would like to know more about our organization and credibility, please feel free to email us at contact.fruitshare@gmail.com.</i>
+            preferred mode of contact shortly before the scheduled pick-up date and time. If you have any questions or would like to know more about our organization and credibility, please feel free to email us at contact.fruitshare@gmail.com.</i>
         </p>
         <p><i>Thanks for your understanding, trust, and support</i></p>
         
