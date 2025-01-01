@@ -38,9 +38,13 @@ function FAQ() {
                 </>
             } 
         />
+
+        <Question ask="Where do the fruits go?" 
+            answer="The fruits go to local fruit/food banks such as West Valley Community Services or Martha's Kitchen, where they donate the fruit to people in need."
+        />
     
         <Question ask="How long does the picking take?" 
-            answer="The picking process can take anywhere from 30 minutes to up to an hour and a half, depending on the number of volunteers and fruits."
+            answer="The picking process can take anywhere from 30 minutes to up to 2 hours, depending on the number of volunteers and fruits."
         />
     
         <Question ask="When will the volunteers arrive?" 
@@ -58,6 +62,7 @@ function FAQ() {
         <Question ask="Which regions do you serve?" 
             answer="We currently only serve the San Francisco Bay Area, but hope to expand in the future."
         />
+        
     </>
     
 
