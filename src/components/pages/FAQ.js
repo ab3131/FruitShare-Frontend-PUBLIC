@@ -7,9 +7,14 @@ import Question from '../Question'
 function FAQ() {
     return (
         <>
+        <div className = "header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        
         <Question ask="How do I submit a pick request?" 
             answer={
                 <>
+                    
                     You can submit a pick request {'\t'}
                     <Link to='/Donations?request=new'>here</Link>.
                     {'\t'}
@@ -34,7 +39,7 @@ function FAQ() {
                 <>
                     Visit our Homeowners page {'\t'}
                     <Link to='/Homeowners'>here</Link>
-                    {'\t'} to check the calendar on fruits we pick.
+                    {'\t'} to check the calendar on fruits we pick. If your fruit is not listed, you can email us at contact.fruitshare@gmail.com to check if we'll pick it.
                 </>
             } 
         />
