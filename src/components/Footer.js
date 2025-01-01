@@ -25,7 +25,7 @@ const Footer = () => {
                 <Link className='customLink' to='/FAQ'>
                 FAQ{' '}{' '}|{' '}{' '}
                 </Link>
-                <Link className='customLink' to='/Volunteer'>
+                <Link className='customLink' to='mailto: contact.fruitshare@gmail.com'>
                 Contact
                 </Link>
             </div>
