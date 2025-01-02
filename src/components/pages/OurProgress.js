@@ -63,7 +63,7 @@ function Volunteer() {
         />
 
         <ProgressItem
-          heading="Fruit Picking: Publication: November 14, 2024"
+          heading="Publication: November 14, 2024"
           firstline="Feature about FruitShare published in Cambrian Living magazine"
           secondline=""
           image={img1114}
@@ -160,7 +160,7 @@ function Volunteer() {
         />
 
         <ProgressItem
-          heading="Fruit Picking: April 2024"
+          heading="Founding: April 2024"
           firstline="FruitShare is founded"
           secondline=""
           image=""
