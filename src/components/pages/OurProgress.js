@@ -36,125 +36,125 @@ function Volunteer() {
         
         <ProgressItem
           heading="Fruit Picking: December 27, 2024"
-          firstline="Lemons, 132 lbs"
+          firstline="132 lbs of lemons"
           secondline=""
           image={img1227}
         />
 
         <ProgressItem
           heading="Fruit Picking: December 23, 2024"
-          firstline="Persimmons, 201 lbs"
+          firstline="201 lbs of persimmons"
           secondline=""
           image={img1223}
         />
 
         <ProgressItem
           heading="Fruit Picking: December 21, 2024"
-          firstline="Lemons, 80 lbs"
+          firstline="80 lbs of lemons"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Fruit Picking: December 7, 2024"
-          firstline="Lemons, 125 lbs"
+          firstline="125 lbs of lemons"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Publication: November 14, 2024"
-          firstline="Feature about FruitShare published in Cambrian Living magazine"
+          firstline="FruitShare featured in Cambrian Living magazine"
           secondline=""
           image={img1114}
         />
         <ProgressItem
           heading="Fruit Picking: November 11, 2024"
-          firstline="Persimmons, 115 lbs"
+          firstline="115 lbs of persimmons"
           secondline=""
           image={img1111}
         />
 
         <ProgressItem
           heading="Fruit Picking: October 13, 2024"
-          firstline="Pineapple Guava, 55 lbs"
+          firstline="55 lbs of pineapple guavas"
           secondline=""
           image={img1013}
         />
 
         <ProgressItem
           heading="Fruit Picking: September 8, 2024"
-          firstline="Pomegranates, 35 lbs"
+          firstline="35 lbs of pomegranates"
           secondline=""
           image={img0908}
         />
 
         <ProgressItem
           heading="Fruit Picking: August 15, 2024"
-          firstline="Apples, 10 lbs"
+          firstline="10 lbs of apples"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Fruit Picking: August 14, 2024"
-          firstline="Lemons, 50 lbs"
+          firstline="50 lbs of lemons"
           secondline=""
           image={img0814}
         />
 
         <ProgressItem
           heading="Fruit Picking: August 13, 2024"
-          firstline="Oranges, 10 lbs"
+          firstline="10 lbs of oranges"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Fruit Picking: August 13, 2024"
-          firstline="Grapes, 90 lbs"
+          firstline="90 lbs of grapes"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Fruit Picking: August 12, 2024"
-          firstline="Plums, 50 lbs"
+          firstline="50 lbs of plums"
           secondline=""
           image={img08122}
         />
 
         <ProgressItem
           heading="Fruit Picking: August 12, 2024"
-          firstline="Plums, 32 lbs"
+          firstline="32 lbs of plums"
           secondline=""
           image={img0812}
         />
 
         <ProgressItem
           heading="Fruit Picking: August 6, 2024"
-          firstline="Plums, lemons, oranges, 95 lbs"
+          firstline="95 lbs of lums, lemons, and oranges"
           secondline=""
           image={img0806}
         />
 
         <ProgressItem
           heading="Fruit Picking: July 15, 2024"
-          firstline="Plums, 15 lbs"
+          firstline="15 lbs of plums"
           secondline=""
           image={img0715}
         />
 
         <ProgressItem
           heading="Fruit Picking: June 30, 2024"
-          firstline="Oranges, 25 lbs"
+          firstline="25 lbs of oranges"
           secondline=""
           image=""
         />
 
         <ProgressItem
           heading="Fruit Picking: June 30, 2024"
-          firstline="Apricots, 25 lbs"
+          firstline="25 lbs of apricots"
           secondline=""
           image={img0630}
         />
