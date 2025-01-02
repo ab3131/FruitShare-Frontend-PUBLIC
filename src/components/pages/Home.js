@@ -6,8 +6,8 @@ import fsketch from '../images/fruitsketch.jpg'
 import hsketch from '../images/homesketch.jpg'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
-import CountUp from 'react-countup';
-import Card from 'react-bootstrap/Card';
+import CountUp from 'react-countup'
+import Card from 'react-bootstrap/Card'
 import Carousel from '../Carousel'
 
 import Infographic from '../Infographic';

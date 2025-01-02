@@ -7,11 +7,11 @@ import './index.css'
 import Home from './components/pages/Home';
 import Homeowners from './components/pages/Homeowners';
 import Donations from './components/pages/Donations';
-import Volunteer from './components/pages/Volunteer';
+import OurProgress from './components/pages/OurProgress';
 import PageNotFound from './components/pages/PageNotFound';
 import Footer from './components/Footer'
 import FAQ from './components/pages/FAQ';
-import LoginPage from './components/pages/LoginPage'
+import LoginPage from './components/pages/LoginPage' 
 import SignUpPage from './components/pages/SignUpPage'
 import Feedback from './components/pages/Feedback'
 import About from './components/pages/About'
@@ -33,9 +33,9 @@ function App() {
         <Menu />
         <Routes>
           <Route path='/' element={<Home />} />
+          <Route path='/OurProgress' element={<OurProgress />} />
           <Route path = "/Homeowners" element={<Homeowners />} />
           <Route path='/Donations' element={<Donations />} />
-          <Route path='/Volunteer' element={<Volunteer />} />
           <Route path='/PageNotFound' element={<PageNotFound />} />
           <Route path='/FAQ' element={<FAQ />}/>
           <Route path='/LoginPage' element={<LoginPage />} />

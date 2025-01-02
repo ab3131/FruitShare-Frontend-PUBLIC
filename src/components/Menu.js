@@ -87,8 +87,8 @@ function Menu() {
                     </Link>
                   </li>
                   <li className='menu-item'>
-                    <Link to='/Volunteer' className='menu-links'>
-                      Volunteer
+                    <Link to='/OurProgress' className='menu-links'>
+                      Our Progress
                     </Link>
                   </li>
                   <li className='menu-item'>
@@ -140,8 +140,8 @@ function Menu() {
                    </Link>
                  </li>
                  <li className='menu-item'>
-                   <Link to='/Volunteer' className='menu-links'>
-                     Volunteer
+                   <Link to='/OurProgress' className='menu-links'>
+                     Our Progress
                    </Link>
                  </li>
                  <li className='menu-item'>
