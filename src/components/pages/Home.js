@@ -23,7 +23,6 @@ import homepageBannerv2 from '../images/AppleBannerv6.png'
 import Feedback from '../Feedback';
 import TransitionText from '../TransitionText';
 
-import { Tooltip } from 'react-tooltip'
 import 'react-tooltip/dist/react-tooltip.css'
 
 

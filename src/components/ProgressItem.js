@@ -1,6 +1,5 @@
 import React from 'react';
 
-import Timeline from '@mui/lab/Timeline';
 import TimelineItem from '@mui/lab/TimelineItem';
 import TimelineSeparator from '@mui/lab/TimelineSeparator';
 import TimelineConnector from '@mui/lab/TimelineConnector';
@@ -10,7 +9,7 @@ import TimelineDot from '@mui/lab/TimelineDot';
 import './ProgressItem.css';
 
 const ProgressItem = ({ heading, firstline, secondline, image }) => {
-  if(image == "") {
+  if(image === "") {
     return (
     
         <TimelineItem>
