@@ -42,6 +42,13 @@ function Volunteer() {
         />
 
         <ProgressItem
+          heading="Milestone: 1000 lbs donated"
+          firstline="Reached December 23, 2024"
+          secondline=""
+          image=""
+        />
+
+        <ProgressItem
           heading="Fruit Picking: December 23, 2024"
           firstline="201 lbs of persimmons"
           secondline=""
@@ -133,7 +140,7 @@ function Volunteer() {
 
         <ProgressItem
           heading="Fruit Picking: August 6, 2024"
-          firstline="95 lbs of lums, lemons, and oranges"
+          firstline="95 lbs of plums, lemons, and oranges"
           secondline=""
           image={img0806}
         />

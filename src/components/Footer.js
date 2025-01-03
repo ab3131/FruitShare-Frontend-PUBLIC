@@ -16,7 +16,7 @@ const Footer = () => {
                 <Link className='customLink' to='/Homeowners'>
                 For Homeowners{' '}{' '}|{' '}{' '}
                 </Link>
-                <Link className='customLink' to='/Volunteer'>
+                <Link className='customLink' to='mailto: contact.fruitshare@gmail.com'>
                 For Volunteers{' '}{' '}|{' '}{' '}
                 </Link>
                 <Link className='customLink' to='/Blogs'>
