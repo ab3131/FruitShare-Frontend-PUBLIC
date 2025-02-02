@@ -119,7 +119,7 @@ function Home () {
                     </div>
                     <div className = 'fruitStats'>
                         <img className="fimage" src = {fsketch} alt="Fruit"></img>
-                        <h2><CountUp end = {1342} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {1430} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
                     <div className = 'homeownersStats'>
@@ -129,7 +129,7 @@ function Home () {
                         
                         <br></br>
                         <br></br>
-                        <h2><CountUp end = {25} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {26} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                     </div>
                 </div>
