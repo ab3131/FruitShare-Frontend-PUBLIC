@@ -36,6 +36,11 @@ function Feedback() {
                     <h4 className='longcontent'>I'm so happy to have found out about this organization through Nextdoor. They did an excellent job picking my abundnace of persimmons from my tree for donation. Will look forward to having them come again next year. They were prompt and very kind. Great organization-highly recommend!</h4>
                 </div>
                 <div className='feedback'>
+                    <h3 className='name'>Cass K.</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='longcontent'>Excellent communication and clarity. Clarified which trees needed to be picked, whether any fruit was to be retained for the homeowner, and they picked carefully and cleaned up afterwards.</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>Edith T.</h3>
                     <h4 className='ref'>FruitSharer</h4>
                     <h4 className='content'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
