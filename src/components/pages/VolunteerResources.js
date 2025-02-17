@@ -1,4 +1,8 @@
 import React from 'react'
+import "../pages/VolunteerResources.css";
+
+import PickingPDF from '../PDFs/PickingGuide.pdf';
+import NextdoorPostPDF from '../PDFs/NextdoorPosts.pdf';
 
 function VolunteerResources() {
   return (
@@ -6,13 +10,19 @@ function VolunteerResources() {
         <br />
         <br />
         <br />
-        <center>
-            <h2>Volunteer Resources</h2>
+        <center><h2>Volunteer Resources</h2></center>
 
-            <object data="http://africau.edu/images/default/sample.pdf" type="application/pdf" width="100%" height="100%">
-                <p>Picking Guide for Volunteers <a href="http://africau.edu/images/default/sample.pdf">to the PDF!</a></p>
+        <div className="contentContainer">
+            <h4>Picking Guide</h4>
+            <object data={PickingPDF} type="application/pdf" className="PDFContainer">
+                <p>Picking Guide for Volunteers</p>
             </object>
-        </center>
+
+            <h4>Nextdoor Post Guide</h4>
+            <object data={NextdoorPostPDF} type="application/pdf" className="PDFContainer">
+                <p>Nextdoor Post Guide for Volunteers</p>
+            </object>
+        </div>
     </>
   )
 }

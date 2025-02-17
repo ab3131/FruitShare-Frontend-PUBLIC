@@ -1,0 +1,14 @@
+.PDFContainer {
+    width: 80%;
+    height: 400%;
+    margin: auto;
+
+    padding-bottom: 10%;
+
+    overflow: none;
+}
+
+.contentContainer {
+    display: grid;
+    align-items: center;
+}
