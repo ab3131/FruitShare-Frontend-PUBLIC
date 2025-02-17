@@ -9,8 +9,6 @@ import fruitTimeline from '../images/fruitTimeline.png'
 
 function Homeowners() {
 
-  
-
   return (
     <>
       <div className = "header">

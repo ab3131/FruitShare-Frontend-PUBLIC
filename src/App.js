@@ -17,6 +17,7 @@ import Feedback from './components/pages/Feedback'
 import About from './components/pages/About'
 import PrivacyPolicy from './components/pages/PrivacyPolicy';
 import Blogs from './components/pages/Blog'
+import VolunteerResources from './components/pages/VolunteerResources';
 
 import FruitsWeLove from './components/pages/Blogs Posts/FruitsWeLove'
 import RevitalizeYourGarden from './components/pages/Blogs Posts/RevitalizeYourGarden'
@@ -36,6 +37,7 @@ function App() {
           <Route path='/OurProgress' element={<OurProgress />} />
           <Route path = "/Homeowners" element={<Homeowners />} />
           <Route path='/Donations' element={<Donations />} />
+          <Route path='/VolunteerResources' element={<VolunteerResources />} />
           <Route path='/PageNotFound' element={<PageNotFound />} />
           <Route path='/FAQ' element={<FAQ />}/>
           <Route path='/LoginPage' element={<LoginPage />} />

@@ -3,6 +3,10 @@ import './About.css'
 import banner from '../images/aboutUsBanner.png'
 import fillerImage from '../images/blank-pfp.png'
 
+import AdiHeadshot from '../images/headshots/AdiHeadshot.jpg';
+import ArshHeadshot from '../images/headshots/ArshHeadshot.jpg';
+import Aryanheadshot from '../images/headshots/AryanHeadshot.jpg';
+
 function About() {
   return (
     <>
@@ -39,7 +43,7 @@ function About() {
             <center>
             <div className='profiles'>
                 <div className='person'>
-                    <img alt = "" src={fillerImage}></img>
+                    <img alt = "" src={AdiHeadshot}></img>
                     <h3>Aditya Jha</h3>
                     <h4 className='title'>Co-Founder</h4>
                     <h4 className='school'>Junior at Leigh High School</h4>
@@ -51,10 +55,16 @@ function About() {
                     <h4 className='school'>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img alt = "" src={fillerImage}></img>
+                    <img alt = "" src={Aryanheadshot}></img>
                     <h3>Aryan Mohanty</h3>
                     <h4 className='title'>Outreach Lead</h4>
                     <h4 className='school'>Sophomore at Leigh High School</h4>
+                </div>
+                <div className='person'>
+                    <img alt = "" src={ArshHeadshot}></img>
+                    <h3>Arsh Bhardwaj</h3>
+                    <h4 className='title'>Sunnyvale Rep.</h4>
+                    <h4 className='school'>Freshman at Saint Francis High</h4>
                 </div>
                 <div className='person'>
                     <img alt = "" src={fillerImage}></img>
