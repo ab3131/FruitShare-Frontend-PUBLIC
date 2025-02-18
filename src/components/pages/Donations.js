@@ -104,7 +104,7 @@ function Donations() {
   const getUserArchives = async (email) => {
     try {
         //const response = await axios.get(`${baseURL}/api/findUserByEmail/${email}`);
-        const h4Past = document.querySelector("h4.pastDonates");
+        //const h4Past = document.querySelector("h4.pastDonates");
         const h4Current = document.querySelector('h4.currentDonates');
         
         //const userData = response.data;
