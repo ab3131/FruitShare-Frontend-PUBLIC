@@ -12,6 +12,7 @@ function Donations() {
   const [schedDay, setSchedDay] = useState("");
   const [schedTime, setSchedTime] = useState("");
   const [queryEmail, setQueryEmail] = useState("");
+  const [referHomeowner, setReferHomeowner] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const [additionalInfo, setAdditionalInfo] = useState("");
 
@@ -163,6 +164,11 @@ function Donations() {
     }
   }
 
+  //TODO --> Need to send automated email to homeowner saying: "Hi, your neighbor has refered you to fruitshare"
+  async function handleReferHomeowner(referHomeowner) {
+    alert("Sorry, this feature is currently unavailable");
+  }
+
   return (
     <>
     <div className={`mainContent ${isPopupOpen ? 'shrink' : ''}`}>
@@ -224,22 +230,35 @@ function Donations() {
       
       <div className='myDonationsBodyContent'>
         <div className='donationsColumnLeft'>
+          <h2>Actions</h2>
+          <br />
           <label className='queryEmailForm'>
-            <h3>Enter your email or phone number to see your request history:</h3>
+            <h4>See your request history</h4>
             <input id="queryEmail" value={queryEmail} placeholder='example@email.com or xxx-xxx-xxxx' onChange={(e) => setQueryEmail(e.target.value)} type="text" />
             <Button className='variant1' onClick={() => handleQueryEmail(queryEmail)}>Submit</Button>
+          </label>
+          <br />
+
+          <hr />
+
+          <br />
+          <label className='queryEmailForm'>
+            <h4>Refer a homeowner</h4>
+            <p>This will send them an email recommending our service</p>
+            <input id="referHomeowner" value={referHomeowner} placeholder='example@email.com' onChange={(e) => setReferHomeowner(e.target.value)} type="text" />
+            <Button className='variant1' onClick={() => handleReferHomeowner(referHomeowner)}>Submit</Button>
           </label>
 
         </div>
         <div className='donationsColumnRight'>
-          <Link to='?request=new'>
-            <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
-          </Link>
-          <br />
           
           <h2>Current Donation Registrations</h2>
           <h4 className = "currentDonates">Current Donations</h4>
           <br></br>
+
+          <Link to='?request=new'>
+            <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
+          </Link>
 
           {/* <h2>Previous Donations</h2>
           <h4 className = 'pastDonates'>Past Donations</h4>

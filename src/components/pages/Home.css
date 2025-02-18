@@ -2,6 +2,11 @@ body {
     font-size: 16px;
 }
 
+p {
+    font-family: var(--body-font);
+    font-size: var(--small-font-size);
+}
+
 h1 {
     font-family: var(--large-font);
     font-weight: bold;
