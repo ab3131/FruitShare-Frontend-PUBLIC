@@ -18,6 +18,7 @@ h4 {
     font-family: var(--body-font);
     color: var(--text-color);
     font-size: var(--content-text-size-laptop);
+    letter-spacing: 0.8px;
 }
 
 h5 {
@@ -42,6 +43,8 @@ h5 {
     align-self: center;
     margin-left: auto;
 
+    margin-top: 10px;
+
 }
 
 .columnRight {
@@ -53,9 +56,6 @@ h5 {
     position: relative;
     left: 10%;
     top: -5%;
-
-
-    /* border: 1px solid black; */
 }
 
 .mainImage {
@@ -99,6 +99,12 @@ h5 {
 
 .contactButton:hover {
     border: 1px solid black;
+}
+
+.subText {
+    margin-top: 20px;
+    font-size: 20px;
+    letter-spacing: 2px;
 }
 
 .stats {

@@ -98,7 +98,7 @@ function Home () {
                         }}
                     />
                     </h1>
-                    <h4>Join us in our mission to pick extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
+                    <h4 className='subText'>Join us in our mission to pick extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
                     
                     
                     <Link to='/Donations?request=new'>
