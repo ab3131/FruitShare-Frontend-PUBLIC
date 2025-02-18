@@ -27,7 +27,7 @@ import 'react-tooltip/dist/react-tooltip.css'
 
 import AdiHeadshot from '../images/headshots/AdiHeadshot.jpg';
 import ArshHeadshot from '../images/headshots/ArshHeadshot.jpg';
-import Aryanheadshot from '../images/headshots/AryanHeadshot.jpg';
+import AryanHeadshot from '../images/headshots/AryanHeadshot.jpg';
 
 
 function Home () {
@@ -342,8 +342,8 @@ function Home () {
                     <h4 className='school'>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img alt = "" src={Aryanheadshot}></img>
-                    <h3>Aryan Mohanty</h3>
+                    <img alt = "" src={AryanHeadshot}></img>
+                    <h3>Aditya Jha</h3>
                     <h4 className='title'>Outreach Lead</h4>
                     <h4 className='school'>Sophomore at Leigh High School</h4>
                 </div>

@@ -109,18 +109,19 @@ function Donations() {
         //const userData = response.data;
         //const id = userData.id;
         
-        const pastRequests = await axios.get(`${baseURL}/api/getFinishedRequests/${email}`);
-        const pastRequestData = pastRequests.data;
+        //commented code 
+        // const pastRequests = await axios.get(`${baseURL}/api/getFinishedRequests/${email}`);
+        // const pastRequestData = pastRequests.data;
         
         const currentRequests = await axios.get(`${baseURL}/api/getUnfinishedRequests/${email}`);
         const currentRequestData = currentRequests.data;
         
-        if (pastRequestData && pastRequestData.length > 0) {
-            const pastRequestDisplay = pastRequestData.map((obj, index) => `${index + 1}. Date: ${obj.scheduledDate}. Time: ${obj.scheduledTime}`).join('\n');
-            h4Past.innerText = pastRequestDisplay;
-        } else {
-            h4Past.innerText = "You do not have any past donations.";
-        }
+        // if (pastRequestData && pastRequestData.length > 0) {
+        //     const pastRequestDisplay = pastRequestData.map((obj, index) => `${index + 1}. Date: ${obj.scheduledDate}. Time: ${obj.scheduledTime}`).join('\n');
+        //     h4Past.innerText = pastRequestDisplay;
+        // } else {
+        //     h4Past.innerText = "You do not have any past donations.";
+        // }
 
         if (currentRequestData && currentRequestData.length > 0) {
             const currentRequestDisplay = currentRequestData.map((obj, index) => `${index + 1}. Date: ${obj.scheduledDate}. Time: ${obj.scheduledTime}`).join('\n');
@@ -137,11 +138,11 @@ function Donations() {
   useEffect(() => {
     const email = localStorage.getItem('userEmail');
     const h4Current = document.querySelector("h4.currentDonates");
-    const h4Past = document.querySelector('h4.pastDonates');
+    //const h4Past = document.querySelector('h4.pastDonates');
     if(email == null) {
       //give the user options
       h4Current.innerText = "Enter your email or log in to view your current donations.";
-      h4Past.innerText = "Enter your email or log in to view your past donations."
+      //h4Past.innerText = "Enter your email or log in to view your past donations."
       //check DB by email
 
     }
@@ -220,6 +221,7 @@ function Donations() {
         )}
       </Popup>
 
+      
       <div className='myDonationsBodyContent'>
         <div className='donationsColumnLeft'>
           <label className='queryEmailForm'>
@@ -233,13 +235,11 @@ function Donations() {
           <h2>Current Donation Registrations</h2>
           <h4 className = "currentDonates">Current Donations</h4>
           <br></br>
-          <br></br>
-          <br></br>
 
-          <h2>Previous Donations</h2>
+          {/* <h2>Previous Donations</h2>
           <h4 className = 'pastDonates'>Past Donations</h4>
           <br />
-          <br />
+          <br /> */}
           <Link to='?request=new'>
             <center><Button className="variant1" onClick={() => setIsPopupOpen(true)}>Register to Have your Fruits Picked!</Button></center>
           </Link>

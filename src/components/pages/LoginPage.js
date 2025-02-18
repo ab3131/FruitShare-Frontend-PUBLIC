@@ -23,7 +23,7 @@ function LoginPage() {
       const data1 = response1.data;
       if (data1) {
         localStorage.setItem('userEmail', email.toString());
-        alert("Login succesful")
+        alert("Login successful")
         navigate('/')
       } else {
         alert("Account with this email does not exist");
