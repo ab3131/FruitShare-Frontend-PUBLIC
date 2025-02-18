@@ -94,12 +94,12 @@ function Menu() {
                   </li>
                   <li className='menu-item'>
                     <Link to='/OurProgress' className='menu-links'>
-                      Our Progress
+                      Progress
                     </Link>
                   </li>
                   <li className='menu-item'>
                     <Link to='/About' className='menu-links'>
-                      About Us
+                      About
                     </Link>
                   </li>
                 </ul>
@@ -152,12 +152,12 @@ function Menu() {
                  </li>
                  <li className='menu-item'>
                    <Link to='/OurProgress' className='menu-links'>
-                     Our Progress
+                     Progress
                    </Link>
                  </li>
                  <li className='menu-item'>
                   <Link to='/About' className='menu-links'>
-                    About Us
+                    About
                   </Link>
                 </li>
                  <li>

@@ -31,7 +31,7 @@ function Volunteer() {
     <>
       <div class="contentContainer">
         <center>
-          <h1>Our Progress</h1>
+          <h2>Our Progress</h2>
           <h4>View our latest donations and what we've been up to recently</h4>
         </center>
 

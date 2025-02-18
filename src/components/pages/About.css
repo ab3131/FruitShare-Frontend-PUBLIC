@@ -43,10 +43,10 @@
     grid-template-columns: repeat(4, auto);
     align-content: center;
     justify-items: center;
-
+    gap: 15px;
     width: 90%;
 }
-    
+
 .person {
     width: 250px;
     height: 400px;

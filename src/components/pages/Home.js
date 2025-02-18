@@ -98,7 +98,8 @@ function Home () {
                         }}
                     />
                     </h1>
-                    <h4>Join us in our mission to collect extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
+                    <h4>Join us in our mission to pick extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
+                    
                     
                     <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate Fruits</Button>
@@ -147,7 +148,7 @@ function Home () {
 
             <center>
             <div className='feedbackBody'>
-                <center><TransitionText text="What Homeowners Have to Say" Tag="h1" className='header80'/></center>
+                <center><TransitionText text="What Homeowners Have to Say" Tag="h2" className='header80'/></center>
                 <Link to='/Feedback'><h4 className='readAllBlogsAndsResources'>Give Feedback</h4></Link>
                 
                 <br />
@@ -343,7 +344,7 @@ function Home () {
                 </div>
                 <div className='person'>
                     <img alt = "" src={AryanHeadshot}></img>
-                    <h3>Aditya Jha</h3>
+                    <h3>Aryan Mohanty</h3>
                     <h4 className='title'>Outreach Lead</h4>
                     <h4 className='school'>Sophomore at Leigh High School</h4>
                 </div>

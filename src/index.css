@@ -10,7 +10,7 @@ code {
 }
  
 :root {
-  --title-size-laptop: 3.5vw;
+  --title-size-laptop: 4vw;
   --header-size-laptop: 3vw;
   --content-text-size-laptop: 1.5vw;
 
@@ -23,7 +23,7 @@ code {
   --body-color: hsl(0, 0%, 6%);
   --body-font: Arial;
   --large-font-modern: Bebas Neue;
-  --large-font: Arial; /* title font */
+  --large-font: Arial; /* heading and title font */
   --second-font: "Dancing Script", cursive;
   --h2-font-size: 1.25rem;
   --small-font-size: 0.813rem;
