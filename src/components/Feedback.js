@@ -43,35 +43,35 @@ function Feedback() {
                 <div className='feedback'>
                     <h3 className='name'>Edith T.</h3>
                     <h4 className='ref'>FruitSharer</h4>
-                    <h4 className='content'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
+                    <h4 className='longcontent'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
                 </div>
                 <div className='feedback'>
                     <h3 className='name'>Laura D.</h3>
                     <h4 className='ref'>FruitSharer</h4>
-                    <h4 className='content'>These guys are so awesome. They came by and picked all the plums even cleaned up the ones that were on the ground! I am so glad to have something like this in the neighborhood to do good for others </h4>
+                    <h4 className='longcontent'>These guys are so awesome. They came by and picked all the plums even cleaned up the ones that were on the ground! I am so glad to have something like this in the neighborhood to do good for others </h4>
                 </div>
                 <div className='feedback'>
                     <h3 className='name'>MaryAnn W.</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
-                    <h4 className='content'>Please allow me to Compliment your Wonderful, Thoughtful, Caring, Compassionate idea to reach out to our Communities to help them!</h4>
+                    <h4 className='longcontent'>Please allow me to Compliment your Wonderful, Thoughtful, Caring, Compassionate idea to reach out to our Communities to help them!</h4>
                 </div>
 
                 <div className='feedback'>
                     <h3 className='name'>Sharon S.</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
-                    <h4 className='content'>That is a great service that you are providing!  Many people benefit!</h4>
+                    <h4 className='longcontent'>That is a great service that you are providing!  Many people benefit!</h4>
                 </div>
                 
                 <div className='feedback'>
                     <h3 className='name'>Mary F.</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
-                    <h4 className='content'>Thank you for doing this. Something I’ve always thought about doing. So many homeowners just ignore their fruit trees.</h4>
+                    <h4 className='longcontent'>Thank you for doing this. Something I’ve always thought about doing. So many homeowners just ignore their fruit trees.</h4>
                 </div>
 
                 <div className='feedback'>
                     <h3 className='name'>Denise H.</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
-                    <h4 className='content'>Thank you for doing this</h4>
+                    <h4 className='longcontent'>Thank you for doing this</h4>
                 </div>
 
                 <div className='feedback'>

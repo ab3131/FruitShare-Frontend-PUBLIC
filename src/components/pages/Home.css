@@ -109,7 +109,7 @@ h5 {
 .subText {
     margin-top: 20px;
     font-size: 20px;
-    letter-spacing: 2px;
+    letter-spacing: 1.8px;
 }
 
 .stats {
@@ -132,12 +132,19 @@ h5 {
     align-items: center;
 }
 
+.homeownersStats {
+    position: relative;
+    top: -18px;
+}
+
 .vimage{
     max-width: 35%;
+    scale: 1.1;
 }
 
 .himage{
     max-width: 35%;
+    scale: 1.2;
 }
 .fimage{
     max-width: 35%;
