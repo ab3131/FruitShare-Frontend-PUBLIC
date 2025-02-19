@@ -7,6 +7,8 @@ import Button from '../Button.js';
 
 import { useNavigate } from 'react-router-dom'
 
+import wallpaper from '../images/FruitShare_Login_Background.png';
+
 function SignUpPage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState("");
@@ -45,6 +47,7 @@ function SignUpPage() {
     
   return (
     <div className='parentdiv'>
+      <img className='wallpaper' src={wallpaper}></img>
       <div className='signUpContainer'>
         <h1>Create a FruitShare Account</h1>
         <div className='inputElementsParent'>

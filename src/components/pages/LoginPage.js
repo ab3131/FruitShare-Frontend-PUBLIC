@@ -7,6 +7,8 @@ import Button from '../Button.js';
 
 import { useNavigate } from 'react-router-dom';
 
+import Tilt from 'react-parallax-tilt';
+
 import wallpaper from '../images/FruitShare_Login_Background.png';
 
 
