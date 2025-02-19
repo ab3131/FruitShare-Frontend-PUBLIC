@@ -1,7 +1,6 @@
 import React from 'react'
 import './About.css'
 import banner from '../images/aboutUsBanner.png'
-import fillerImage from '../images/blank-pfp.png'
 
 import AdiHeadshot from '../images/headshots/AdiHeadshot.jpg';
 import ArshHeadshot from '../images/headshots/ArshHeadshot.jpg';

@@ -170,10 +170,10 @@ function Donations() {
   //this is the function that sends the automated email
   const sendReferHomeownerEmail = async (email, name) => {
     //if one of the things are empty alert them
-    if(email == ""){
+    if(email === ""){
       alert("Please enter the email of the person you are referring")
     }
-    else if(name == ""){
+    else if(name === ""){
       alert("Please enter your name")
     }
     else {

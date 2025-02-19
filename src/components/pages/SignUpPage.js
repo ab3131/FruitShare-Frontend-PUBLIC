@@ -47,7 +47,7 @@ function SignUpPage() {
     
   return (
     <div className='parentdiv'>
-      <img className='wallpaper' src={wallpaper}></img>
+      <img className='wallpaper' alt="fruit background" src={wallpaper}></img>
       <div className='signUpContainer'>
         <h1>Create a FruitShare Account</h1>
         <div className='inputElementsParent'>

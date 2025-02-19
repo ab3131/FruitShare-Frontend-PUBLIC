@@ -7,8 +7,6 @@ import Button from '../Button.js';
 
 import { useNavigate } from 'react-router-dom';
 
-import Tilt from 'react-parallax-tilt';
-
 import wallpaper from '../images/FruitShare_Login_Background.png';
 
 
@@ -41,7 +39,7 @@ function LoginPage() {
   return (
     <>
       <div className = 'parentdiv1'>
-        <img className='wallpaper' src={wallpaper}></img>
+        <img className='wallpaper' alt="fruit background" src={wallpaper}></img>
         <div className='loginContainer'>
         
           <h1>Log In</h1>

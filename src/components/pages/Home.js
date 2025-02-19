@@ -14,7 +14,6 @@ import Infographic from '../Infographic';
 
 import './About.css'
 import banner from '../images/aboutUsBanner.png'
-import fillerImage from '../images/blank-pfp.png'
 
 import Typewriter from "typewriter-effect";
 
