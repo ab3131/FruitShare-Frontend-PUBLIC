@@ -5,6 +5,8 @@ import '../pages/Donations.css';
 import Button from '../Button';
 import Popup from 'reactjs-popup';
 
+import emailjs from 'emailjs-com';
+
 function Donations() {
   const [ownerName, setOwnerName] = useState("");
   const [contactInfo, setContactInfo] = useState("")
@@ -15,6 +17,7 @@ function Donations() {
   const [referHomeowner, setReferHomeowner] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const [additionalInfo, setAdditionalInfo] = useState("");
+  const [refererName, setRefererName] = useState("");
 
   const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
   
@@ -164,10 +167,35 @@ function Donations() {
     }
   }
 
-  //TODO --> Need to send automated email to homeowner saying: "Hi, your neighbor has refered you to fruitshare"
-  async function handleReferHomeowner(referHomeowner) {
-    alert("Sorry, this feature is currently unavailable");
-  }
+  //this is the function that sends the automated email
+  const sendReferHomeownerEmail = async (email, name) => {
+    //if one of the things are empty alert them
+    if(email == ""){
+      alert("Please enter the email of the person you are referring")
+    }
+    else if(name == ""){
+      alert("Please enter your name")
+    }
+    else {
+      const templateParams = {
+        to_email: email,
+        name: name
+      }
+
+      emailjs.send(
+        "service_l1ujpkg",
+        "template_kbi2jps",
+        templateParams,
+        "wKq0Yi0Dc1OYySLQk"
+      )
+      .then((response) => {
+        alert("Email sent successfully!");
+      })
+      .catch((error) => {
+        alert("Error sending email, please contact us");
+      });
+    }
+  };
 
   return (
     <>
@@ -245,8 +273,9 @@ function Donations() {
           <label className='queryEmailForm'>
             <h4>Refer a homeowner</h4>
             <p>This will send them an email recommending our service</p>
-            <input id="referHomeowner" value={referHomeowner} placeholder='example@email.com' onChange={(e) => setReferHomeowner(e.target.value)} type="text" />
-            <Button className='variant1' onClick={() => handleReferHomeowner(referHomeowner)}>Submit</Button>
+            <input id="referHomeowner" value={refererName} placeholder='Your name' onChange={(e) => setRefererName(e.target.value)} type="text" />
+            <input id="referHomeowner" value={referHomeowner} placeholder='referal@email.com' onChange={(e) => setReferHomeowner(e.target.value)} type="text" />
+            <Button className='variant1' onClick={() => sendReferHomeownerEmail(referHomeowner, refererName)}>Submit</Button>
           </label>
 
         </div>

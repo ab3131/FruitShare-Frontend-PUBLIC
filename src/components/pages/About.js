@@ -5,7 +5,9 @@ import fillerImage from '../images/blank-pfp.png'
 
 import AdiHeadshot from '../images/headshots/AdiHeadshot.jpg';
 import ArshHeadshot from '../images/headshots/ArshHeadshot.jpg';
-import Aryanheadshot from '../images/headshots/AryanHeadshot.jpg';
+import AryanHeadshot from '../images/headshots/AryanHeadshot.jpg';
+import AravHeadshot from '../images/headshots/AravHeadshot.jpg';
+import AishaniHeadshot from '../images/headshots/AishaniHeadshot.jpg'
 
 function About() {
   return (
@@ -49,13 +51,13 @@ function About() {
                     <h4 className='school'>Junior at Leigh High School</h4>
                 </div>
                 <div className='person'>
-                    <img alt = "" src={fillerImage}></img>
+                    <img alt = "" src={AravHeadshot}></img>
                     <h3>Arav Bansal</h3>
                     <h4 className='title'>Co-Founder</h4>
                     <h4 className='school'>Junior at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img alt = "" src={Aryanheadshot}></img>
+                    <img alt = "" src={AryanHeadshot}></img>
                     <h3>Aryan Mohanty</h3>
                     <h4 className='title'>Outreach Lead</h4>
                     <h4 className='school'>Sophomore at Leigh High School</h4>
@@ -67,7 +69,7 @@ function About() {
                     <h4 className='school'>Freshman at Saint Francis High</h4>
                 </div>
                 <div className='person'>
-                    <img alt = "" src={fillerImage}></img>
+                    <img alt = "" src={AishaniHeadshot}></img>
                     <h3>Aishani Bansal</h3>
                     <h4 className='title'>Creative Director</h4>
                     <h4 className='school'>Freshman at Saint Francis High</h4>
