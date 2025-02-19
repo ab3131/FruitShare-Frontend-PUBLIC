@@ -274,7 +274,7 @@ function Donations() {
             <h4>Refer a homeowner</h4>
             <p>This will send them an email recommending our service</p>
             <input id="referHomeowner" value={refererName} placeholder='Your name' onChange={(e) => setRefererName(e.target.value)} type="text" />
-            <input id="referHomeowner" value={referHomeowner} placeholder='referal@email.com' onChange={(e) => setReferHomeowner(e.target.value)} type="text" />
+            <input id="referHomeowner" value={referHomeowner} placeholder='Referral email' onChange={(e) => setReferHomeowner(e.target.value)} type="text" />
             <Button className='variant1' onClick={() => sendReferHomeownerEmail(referHomeowner, refererName)}>Submit</Button>
           </label>
 
