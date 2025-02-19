@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
-import '../../App.css'
-import './LoginPage.css'
-import Button from '../Button.js'
+import '../../App.css';
+import './LoginPage.css';
+import Button from '../Button.js';
 
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom';
+
+import wallpaper from '../images/FruitShare_Login_Background.png';
 
 
 function LoginPage() {
@@ -36,18 +38,18 @@ function LoginPage() {
 
   return (
     <>
-
-    <div className = 'parentdiv1'>
-      <div className='loginContainer'>
-      
-        <h1>Log In</h1>
-        <h4>Email:</h4>
-        <input className='inputfield' id="email" value={email} type="text" onChange={(e) => setEmail(e.target.value)}/>
-        <div clasName='loginButtons'>
-          <Button className='variant1' onClick={() => handleSignin(email)}>Login</Button>
-          <Link to='/SignUpPage'>Don't have an account?</Link>
+      <div className = 'parentdiv1'>
+        <img className='wallpaper' src={wallpaper}></img>
+        <div className='loginContainer'>
+        
+          <h1>Log In</h1>
+          <h4>Email:</h4>
+          <input className='inputfield' id="email" value={email} type="text" onChange={(e) => setEmail(e.target.value)}/>
+          <div clasName='loginButtons'>
+            <Button className='variant1' onClick={() => handleSignin(email)}>Login</Button>
+            <Link to='/SignUpPage'>Don't have an account?</Link>
+          </div>
         </div>
-      </div>
       </div>
     </>
   )

@@ -7,7 +7,7 @@ const Footer = () => {
         <center>
             
             <h3 className='footerTitle'>FruitShare</h3>
-            <h5>Copyright © 2024</h5>
+            <h5>Copyright © 2025</h5>
             <div className='footerLinks'>
                 <Link className='customLink' to='/PrivacyPolicy'>
                 Privacy Policy{' '}{' '}|{' '}{' '}
