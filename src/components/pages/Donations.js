@@ -13,7 +13,7 @@ function Donations() {
   const [address, setAddress] = useState("");
   const [schedDay, setSchedDay] = useState("");
   const [schedTime, setSchedTime] = useState("");
-  const [queryEmail, setQueryEmail] = useState("");
+  //const [queryEmail, setQueryEmail] = useState("");
   const [referHomeowner, setReferHomeowner] = useState("");
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const [additionalInfo, setAdditionalInfo] = useState("");
@@ -197,7 +197,7 @@ function Donations() {
     }
   };
   const QueryEmailForm = ({ handleQueryEmail }) => {
-    const [userEmail, setUserEmail] = useState(() => localStorage.getItem('userEmail'));
+    const [userEmail] = useState(() => localStorage.getItem('userEmail'));
     const [queryEmail, setQueryEmail] = useState('');
   
     if (userEmail) return null;
