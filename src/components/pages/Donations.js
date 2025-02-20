@@ -196,6 +196,33 @@ function Donations() {
       });
     }
   };
+  const QueryEmailForm = ({ handleQueryEmail }) => {
+    const [userEmail, setUserEmail] = useState(() => localStorage.getItem('userEmail'));
+    const [queryEmail, setQueryEmail] = useState('');
+  
+    if (userEmail) return null;
+  
+    return (
+      <div>
+      <br></br>
+      <label className='queryEmailForm'>
+        <h4>See your request history</h4>
+        <input 
+          id="queryEmail" 
+          value={queryEmail} 
+          placeholder='example@email.com or xxx-xxx-xxxx' 
+          onChange={(e) => setQueryEmail(e.target.value)} 
+          type="text" 
+        />
+        <Button className='variant1' onClick={() => handleQueryEmail(queryEmail)}>
+          Submit
+        </Button>
+      </label>
+      <br></br>
+      </div>
+    );
+  };
+  
 
   return (
     <>
@@ -259,13 +286,15 @@ function Donations() {
       <div className='myDonationsBodyContent'>
         <div className='donationsColumnLeft'>
           <h2>Actions</h2>
+          {/*
           <br />
           <label className='queryEmailForm'>
             <h4>See your request history</h4>
             <input id="queryEmail" value={queryEmail} placeholder='example@email.com or xxx-xxx-xxxx' onChange={(e) => setQueryEmail(e.target.value)} type="text" />
             <Button className='variant1' onClick={() => handleQueryEmail(queryEmail)}>Submit</Button>
           </label>
-          <br />
+          <br /> */}
+          <QueryEmailForm handleQueryEmail={handleQueryEmail} />
 
           <hr />
 
