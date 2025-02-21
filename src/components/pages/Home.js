@@ -4,6 +4,7 @@ import './Home.css'
 import vsketch from '../images/volunteersketch.jpg'
 import fsketch from '../images/fruitsketch.jpg'
 import hsketch from '../images/homesketch.jpg'
+import hsketchnew from '../images/hsketchnew.png'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
 import CountUp from 'react-countup'
@@ -131,7 +132,7 @@ function Home () {
                     <div className = 'homeownersStats'>
                         <br></br>
                         <br></br>
-                        <img className="himage" src = {hsketch} alt="Home"></img>
+                        <img className="himage" src = {hsketchnew} alt="Home"></img>
                         
                         <br></br>
                         <br></br>
