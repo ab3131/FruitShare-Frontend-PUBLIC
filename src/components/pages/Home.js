@@ -101,14 +101,15 @@ function Home () {
                     />
                     </h1>
                     <h4 className='subText'>Join us in our mission to pick extra fruits from local homeowners and deliver them to communities, and charities. Together, we reduce food waste and support those who can benefit from fresh, healthy produce.</h4>
+
                     
                     
                     <Link to='/Donations?request=new'>
                         <Button className='variant1'>Donate Fruits</Button>
                     </Link>
                     
-                    <Link to='/Homeowners'>
-                        <Button className='variant2'>Learn More</Button>
+                    <Link target="_blank" to='https://www.wvcommunityservices.org/'>
+                        <Button className='variant2'>Where we donate</Button>
                     </Link>
                     
                 </div>
