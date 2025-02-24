@@ -41,6 +41,11 @@ function Feedback() {
                     <h4 className='longcontent'>Excellent communication and clarity. Clarified which trees needed to be picked, whether any fruit was to be retained for the homeowner, and they picked carefully and cleaned up afterwards.</h4>
                 </div>
                 <div className='feedback'>
+                    <h3 className='name'>Kathleen B.</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='longcontent'>They were great and prompt. Made sure to inquire how much I wanted picked. Very professional and careful with the tree. I will use them again!</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>Edith T.</h3>
                     <h4 className='ref'>FruitSharer</h4>
                     <h4 className='longcontent'>The staff arrived promptly, picked the fruit with impressive efficiency, and even took care to clean up most of the fallen fruit.</h4>
