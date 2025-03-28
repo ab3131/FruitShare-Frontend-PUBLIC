@@ -29,6 +29,7 @@ import img22325 from '../images/TimelinePhotos/2_23_25 Picking.jpg';
 import img3225 from '../images/TimelinePhotos/3_2_25 Picking.jpg';
 import img31525 from '../images/TimelinePhotos/3_15 Picking.jpg';
 import img32225 from '../images/TimelinePhotos/3_22_25Picking.jpg';
+import img32625 from '../images/TimelinePhotos/3_26_25 Picking.jpg';
 
 import './OurProgress.css'
 
@@ -45,6 +46,13 @@ function Volunteer() {
         <br />
 
         <Timeline position="alternate-reverse">
+        
+        <ProgressItem
+          heading="Fruit Picking: March 26, 2025"
+          firstline="180 pounds of oranges"
+          secondline=""
+          image={img32625}
+        />
         
         <ProgressItem
           heading="Fruit Picking: March 22, 2025"
