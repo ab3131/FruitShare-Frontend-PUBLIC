@@ -61,6 +61,11 @@ function Feedback() {
                     <h4 className='longcontent'>These guys are so awesome. They came by and picked all the plums even cleaned up the ones that were on the ground! I am so glad to have something like this in the neighborhood to do good for others </h4>
                 </div>
                 <div className='feedback'>
+                    <h3 className='name'>Anonymous</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='longcontent'>The persons picking the fruit were efficient and friendly. They cleaned up the area nicely.</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>MaryAnn W.</h3>
                     <h4 className='ref'>Nextdoor.com</h4>
                     <h4 className='longcontent'>Please allow me to Compliment your Wonderful, Thoughtful, Caring, Compassionate idea to reach out to our Communities to help them!</h4>
