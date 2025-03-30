@@ -32,6 +32,7 @@ import img32225 from '../images/TimelinePhotos/3_22_25Picking.jpg';
 import img32625 from '../images/TimelinePhotos/3_26_25 Picking.jpg';
 import img32925adi from '../images/TimelinePhotos/3_29_25_Adi Picking.jpg';
 import img329arav from '../images/TimelinePhotos/3_29_25_Arav Picking.jpg';
+import img330arav from '../images/TimelinePhotos/3_30_25Arav Picking.jpg';
 
 import './OurProgress.css'
 
@@ -49,6 +50,20 @@ function Volunteer() {
 
         <Timeline position="alternate-reverse">
         
+        <ProgressItem
+          heading="Milestone: 3000 lbs donated"
+          firstline="Reached March 30, 2025"
+          secondline=""
+          image=""
+        />
+        
+        <ProgressItem
+          heading="Fruit Picking: March 23, 2025"
+          firstline="250 pounds of citrus"
+          secondline=""
+          image={img330arav}
+        />
+
         <ProgressItem
           heading="Fruit Picking: March 29, 2025"
           firstline="65 pounds of grapefruit"
@@ -92,7 +107,7 @@ function Volunteer() {
         />
         <ProgressItem
           heading="Milestone: 2000 lbs donated"
-          firstline="Reached February 23, 2024"
+          firstline="Reached February 23, 2025"
           secondline=""
           image=""
         />
