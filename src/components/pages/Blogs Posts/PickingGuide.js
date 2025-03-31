@@ -1,7 +1,7 @@
 import React from 'react'
 import './blogPosts.css'
 import GoToTop from '../../GoToTop'
-import pickingImage from '/Users/ayaanjha/fruitdistribution/src/components/images/TimelinePhotos/2_9_25 Picking 2.jpg';
+import pickingImage from './postImages/pickingGuideImage.jpg'
 
 function PickingGuide() {
   return (

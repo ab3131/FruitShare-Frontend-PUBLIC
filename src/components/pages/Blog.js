@@ -7,7 +7,7 @@ import apple from './Blogs Posts/postImages/apple.jpg'
 import appletree from './Blogs Posts/postImages/appletree.jpg'
 import gardening from './Blogs Posts/postImages/gardening.jpg'
 import fruitpickingvolunteers from './Blogs Posts/postImages/fruitpickingvolunteers.png'
-import picking from '../images/TimelinePhotos/2_9_25 Picking 2.jpg';
+import picking from './Blogs Posts/postImages/pickingGuideImage.jpg';
 import GoToTop from '../GoToTop';
 
 
