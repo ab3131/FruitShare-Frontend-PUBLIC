@@ -25,6 +25,7 @@ import Superfruits from './components/pages/Blogs Posts/Superfruits'
 import EffectivePlantHydration from './components/pages/Blogs Posts/EffectivePlantHydration'
 import HelpingOurVolunteers from './components/pages/Blogs Posts/HelpingOurVolunteers'
 import GetLeadership from './components/pages/Blogs Posts/GetLeadership'
+import PickingGuide from './components/pages/Blogs Posts/PickingGuide'
 
 function App() {
   
@@ -53,7 +54,7 @@ function App() {
           <Route path='/Blogs/EffectivePlantHydration' element = {<EffectivePlantHydration />} />
           <Route path='/Blogs/HelpingOurVolunteers' element = {<HelpingOurVolunteers />} />
           <Route path='/Blogs/GetLeadership' element = {<GetLeadership />} />
-
+          <Route path='/Blogs/PickingGuide' element = {<PickingGuide />} />
         </Routes>
         <Footer />
       </Router>

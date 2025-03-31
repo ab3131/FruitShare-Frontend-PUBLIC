@@ -7,6 +7,7 @@ import apple from './Blogs Posts/postImages/apple.jpg'
 import appletree from './Blogs Posts/postImages/appletree.jpg'
 import gardening from './Blogs Posts/postImages/gardening.jpg'
 import fruitpickingvolunteers from './Blogs Posts/postImages/fruitpickingvolunteers.png'
+import picking from '../images/TimelinePhotos/2_9_25 Picking 2.jpg';
 import GoToTop from '../GoToTop';
 
 
@@ -18,6 +19,7 @@ function Blog() {
     <GoToTop />
         <center><h1 className='blogPostsTitle'>Blog Posts</h1></center>
         <div className='postContainer'>
+            <BlogSummary linkPath = '/Blogs/PickingGuide' image={picking} title='The Ultimate Guide to a Fruit Picking Experience: Tips, Tools, and Techniques' content="Fruit picking is not just a task—it's a joyful experience that connects you with nature and gives back to the community. Whether you're new to picking or an experienced pro, understanding the best techniques, tools, and mindset can make the whole process much more enjoyable and efficient. Here's how to ensure the best fruit-picking experience."/>
             <BlogSummary linkPath = '/Blogs/FruitsWeLove' image={apple} title='The Bounty of Backyard Harvests: Fruits We Love and How You Can Contribute' content="At Fruit Share, we're passionate about collecting surplus fruits from generous homeowners to share with those in need. The fruits we gather are diverse, reflecting the rich variety of backyard gardens. Some of our favorites include apples, oranges, lemons, pears, and peaches. Each fruit not only adds delicious flavors to meals but also provides essential nutrients to those who might not otherwise have access to fresh produce."/>
             <BlogSummary linkPath = '/Blogs/EffectivePlantHydration' image={sprinkler} title="Efficient Plant Hydration: The Science and Engineering of Drip Irrigation" content="In the quest for a thriving garden, efficient and consistent hydration is crucial. Traditional watering methods like sprinklers or hoses can be wasteful and uneven. Fortunately, a science and engineering-backed solution, known as drip irrigation, offers a more efficient way to hydrate your plants with precision and minimal waste."/>
             <BlogSummary linkPath = '/Blogs/RevitalizeYourGarden' image={gardening} title="Revitalize Your Garden and Reignite Your Gardening Dreams" content="It's easy to feel overwhelmed when your garden isn't thriving as you hoped. But don't give up on your gardening dreams just yet! With a few thoughtful steps, you can transform your space into a beautiful and productive oasis. Here's how to renovate your garden and rekindle your passion for gardening."/>
