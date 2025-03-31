@@ -1,5 +1,5 @@
 .menu {
-    height: 80px;
+    height: 90px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,11 +9,15 @@
     z-index: 998;
     align-items: center;
 
-    padding-top: 1.5%;
+    padding-top: 0.5%;
 
     background-color: white;
 }
 
+.menu-shadow {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+}
 
 .menu-container {
     display: flex;

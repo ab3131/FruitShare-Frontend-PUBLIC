@@ -13,6 +13,17 @@ function Menu() {
   const [isMobile, setIsMobile] = useState(window.innerWidth < 1270);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
+  const [hasShadow, setHasShadow] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setHasShadow(window.scrollY > 10); // Adds shadow when scrolled down 10px
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
 
   useEffect(() => {
     const handleResize = () => {
@@ -109,7 +120,7 @@ function Menu() {
           )}
         </>
       ) : (
-        <nav className="menu">
+        <nav className={`menu ${hasShadow ? "menu-shadow" : ""}`}>
           <div className="menu-container">
              <Link to="/" className="menu-logo">
                FruitShare
