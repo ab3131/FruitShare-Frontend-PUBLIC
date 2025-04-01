@@ -194,7 +194,7 @@ function Home () {
                                     <Card.Text>
                                     Learn about what it means to be a volunteer and how you can get started helping your community.
                                     </Card.Text>
-                                    <Link to='/Volunteer'>
+                                    <Link to='/VolunteerResources'>
                                         <Button className="variant1">Read More</Button>
                                     </Link>
                                 </Card.Body>

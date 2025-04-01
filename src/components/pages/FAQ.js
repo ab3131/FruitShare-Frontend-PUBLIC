@@ -28,7 +28,7 @@ function FAQ() {
             answer={
                 <>
                     Visit our volunteers page {'\t'}
-                    <Link to='/Volunteer'>here</Link>
+                    <Link to='/VolunteerResources'>here</Link>
                     {'\t'} to contact us about volunteering.
                 </>
             } 
