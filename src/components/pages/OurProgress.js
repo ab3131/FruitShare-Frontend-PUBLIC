@@ -53,7 +53,7 @@ function Volunteer() {
         
         <ProgressItem
           heading="Fruit Picking: March 30, 2025"
-          firstline="100 pounds of oranges"
+          firstline="110 pounds of oranges"
           secondline=""
           image={img4125}
         />
