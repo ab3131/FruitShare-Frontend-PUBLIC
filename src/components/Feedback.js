@@ -36,6 +36,11 @@ function Feedback() {
                     <h4 className='longcontent'>I'm so happy to have found out about this organization through Nextdoor. They did an excellent job picking my abundnace of persimmons from my tree for donation. Will look forward to having them come again next year. They were prompt and very kind. Great organization-highly recommend!</h4>
                 </div>
                 <div className='feedback'>
+                    <h3 className='name'>Kindel L.</h3>
+                    <h4 className='ref'>FruitSharer</h4>
+                    <h4 className='longcontent'>This year was a banner year for our kumquat tree and FruitShare really helped us - both with picking and with getting fruit to families in need.</h4>
+                </div>
+                <div className='feedback'>
                     <h3 className='name'>Marilyn</h3>
                     <h4 className='ref'>FruitSharer</h4>
                     <h4 className='longcontent'>A nice high school student and his father came to pick my fruit, including a huge quantity of grapefruit and some tangerines and lemons. They were on time and cleaned up the yard afterward. I was very impressed by their work!</h4>
