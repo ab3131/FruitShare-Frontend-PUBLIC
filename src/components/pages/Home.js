@@ -37,9 +37,9 @@ import AishaniHeadshot from '../images/headshots/AishaniHeadshot.jpg'
 function Home () {
     const [show, setShow] = useState(3);
     
-    {/* ------------------------------------------------------------------------------------------------
+    /* ------------------------------------------------------------------------------------------------
     THIS IS WHERE THE STATS (TOTAL LBS, NUMBER OF HOMEOWNERS, AND NUMBER OF VOLUNTEERS) ARE UPDATED
-    ------------------------------------------------------------------------------------------------ */}
+    ------------------------------------------------------------------------------------------------ */
     const totalLbsPicked = 3400;
     const totalHomeowners = 44;
     const totalVolunteers = 11;
