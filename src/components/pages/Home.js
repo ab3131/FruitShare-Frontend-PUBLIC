@@ -11,6 +11,8 @@ import CountUp from 'react-countup'
 import Card from 'react-bootstrap/Card'
 import Carousel from '../Carousel'
 
+import {ProgressBar} from "react-progressbar-fancy";
+
 import Infographic from '../Infographic';
 
 import './About.css'
@@ -34,6 +36,13 @@ import AishaniHeadshot from '../images/headshots/AishaniHeadshot.jpg'
 
 function Home () {
     const [show, setShow] = useState(3);
+    
+    {/* ------------------------------------------------------------------------------------------------
+    THIS IS WHERE THE STATS (TOTAL LBS, NUMBER OF HOMEOWNERS, AND NUMBER OF VOLUNTEERS) ARE UPDATED
+    ------------------------------------------------------------------------------------------------ */}
+    const totalLbsPicked = 3400;
+    const totalHomeowners = 44;
+    const totalVolunteers = 11;
 
     const handleResize = () => {
         if (window.innerWidth < 700) {
@@ -111,6 +120,9 @@ function Home () {
                     <Link target="_blank" to='https://www.wvcommunityservices.org/'>
                         <Button className='variant2'>Where we donate</Button>
                     </Link>
+
+                    {/* summer goal of 5,000 lbs progress bar */}
+                    <ProgressBar className='summerGoalProgressBar' primaryColor='#f09819' secondaryColor='#edde5d' label="☀️ Summer Goal: 5,000 lbs ☀️" score={totalLbsPicked/5000*100}/>
                     
                 </div>
                 
@@ -122,12 +134,12 @@ function Home () {
                 <div className = 'stats'>
                     <div className = 'volunteerStats'>
                         <img className="vimage" src = {vsketch} alt="Volunteer"></img>
-                        <h2><CountUp end = {11} duration={3} className = "vstats"></CountUp></h2>
+                        <h2><CountUp end = {totalVolunteers} duration={3} className = "vstats"></CountUp></h2>
                         <h4 className = 'volunteerss'>Volunteers</h4>
                     </div>
                     <div className = 'fruitStats'>
                         <img className="fimage" src = {fsketch} alt="Fruit"></img>
-                        <h2><CountUp end = {3400} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {totalLbsPicked} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Lbs of fruit donated</h4>
                     </div>
                     <div className = 'homeownersStats'>
@@ -137,7 +149,7 @@ function Home () {
                         
                         <br></br>
                         <br></br>
-                        <h2><CountUp end = {44} duration={3}></CountUp></h2>
+                        <h2><CountUp end = {totalHomeowners} duration={3}></CountUp></h2>
                         <h4 className = 'volunteerss'>Homeowners</h4>
                     </div>
                 </div>
