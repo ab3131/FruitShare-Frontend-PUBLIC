@@ -36,6 +36,10 @@ import img330arav from '../images/TimelinePhotos/3_30_25Arav Picking.jpg';
 import img4125 from '../images/TimelinePhotos/4_1_2025 Picking.jpg';
 import img41525 from '../images/TimelinePhotos/4_15_25 Picking.jpg';
 import img5325 from '../images/TimelinePhotos/5_3 Picking.jpg';
+import img629251 from '../images/TimelinePhotos/6_29_25 Picking 1.jpg';
+import img629252 from '../images/TimelinePhotos/6_29_25 Picking 2.png';
+import img629253 from '../images/TimelinePhotos/6_29_25 Picking 3.jpg';
+
 
 import './OurProgress.css'
 
@@ -54,11 +58,32 @@ function Volunteer() {
         <Timeline position="alternate-reverse">
         
         <ProgressItem
+          heading="Fruit Picking: June 29, 2025"
+          firstline="135 pounds of citrus"
+          secondline=""
+          image={img629253}
+        />
+
+        <ProgressItem
+          heading="Fruit Picking: June 29, 2025"
+          firstline="153 pounds of grapefruits"
+          secondline=""
+          image={img629252}
+        />
+
+        <ProgressItem
+          heading="Fruit Picking: June 29, 2025"
+          firstline="85 pounds of oranges"
+          secondline=""
+          image={img629251}
+        />
+
+        <ProgressItem
           heading="Fruit Picking: May 3, 2025"
           firstline="80 pounds of citrus"
           secondline=""
           image={img5325}
-        />
+        />  
         
         <ProgressItem
           heading="Fruit Picking: April 15, 2025"
