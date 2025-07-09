@@ -40,8 +40,8 @@ function Home () {
     /* ------------------------------------------------------------------------------------------------
     THIS IS WHERE THE STATS (TOTAL LBS, NUMBER OF HOMEOWNERS, AND NUMBER OF VOLUNTEERS) ARE UPDATED
     ------------------------------------------------------------------------------------------------ */
-    const totalLbsPicked = 3800;
-    const totalHomeowners = 48;
+    const totalLbsPicked = 3900;
+    const totalHomeowners = 49;
     const totalVolunteers = 11;
 
     const handleResize = () => {
