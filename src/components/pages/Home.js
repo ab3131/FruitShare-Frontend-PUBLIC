@@ -122,7 +122,7 @@ function Home () {
                     </Link>
 
                     {/* summer goal of 5,000 lbs progress bar */}
-                    <ProgressBar className='summerGoalProgressBar' primaryColor='#f09819' secondaryColor='#edde5d' label="☀️ Summer Goal: 5,000 lbs ☀️" score={totalLbsPicked/5000*100}/>
+                    <ProgressBar className='summerGoalProgressBar' primaryColor='#f09819' secondaryColor='#edde5d' label="☀️ Summer Goal: 5,000 lbs ☀️" score={parseFloat((totalLbsPicked/5000*100).toFixed(1))}/>
                     
                 </div>
                 
