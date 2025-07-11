@@ -58,7 +58,12 @@ function Volunteer() {
         <br />
 
         <Timeline position="alternate-reverse">
-
+        <ProgressItem
+          heading="Milestone: 4000 lbs donated"
+          firstline="Reached July 10, 2025"
+          secondline=""
+          image=""
+        />
 
         <ProgressItem
           heading="Fruit Picking: July 11, 2025"
