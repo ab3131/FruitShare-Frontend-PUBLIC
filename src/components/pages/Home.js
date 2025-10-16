@@ -40,8 +40,8 @@ function Home () {
     /* ------------------------------------------------------------------------------------------------
     THIS IS WHERE THE STATS (TOTAL LBS, NUMBER OF HOMEOWNERS, AND NUMBER OF VOLUNTEERS) ARE UPDATED
     ------------------------------------------------------------------------------------------------ */
-    const totalLbsPicked = 4065;
-    const totalHomeowners = 50;
+    const totalLbsPicked = 4150;
+    const totalHomeowners = 51;
     const totalVolunteers = 11;
 
     const handleResize = () => {
@@ -122,7 +122,7 @@ function Home () {
                     </Link>
 
                     {/* summer goal of 5,000 lbs progress bar */}
-                    <ProgressBar className='summerGoalProgressBar' primaryColor='#f09819' secondaryColor='#edde5d' label="☀️ Summer Goal: 5,000 lbs ☀️" score={parseFloat((totalLbsPicked/5000*100).toFixed(1))}/>
+                    <ProgressBar className='summerGoalProgressBar' primaryColor='#f09819' secondaryColor='#edde5d' label="☀️ 2025 Goal: 5,000 lbs ☀️" score={parseFloat((totalLbsPicked/5000*100).toFixed(1))}/>
                     
                 </div>
                 
