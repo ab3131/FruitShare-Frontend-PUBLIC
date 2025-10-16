@@ -42,6 +42,7 @@ import img629253 from '../images/TimelinePhotos/6_29_25 Picking 3.jpg';
 import img62025 from '../images/TimelinePhotos/6_20_25 Picking.jpg';
 import img7925 from '../images/TimelinePhotos/7_9_25 Picking.jpg';
 import img71025 from '../images/TimelinePhotos/7_10_25 Picking.jpg';
+import img1018 from '../images/TimelinePhotos/10_18 Picking.jpg';
 
 import './OurProgress.css'
 
@@ -58,6 +59,13 @@ function Volunteer() {
         <br />
 
         <Timeline position="alternate-reverse">
+        <ProgressItem
+          heading="Fruit Picking: October 11, 2025"
+          firstline="85 pounds of citrus"
+          secondline=""
+          image={img1018}
+        />
+        
         <ProgressItem
           heading="Milestone: 4000 lbs donated"
           firstline="Reached July 10, 2025"
