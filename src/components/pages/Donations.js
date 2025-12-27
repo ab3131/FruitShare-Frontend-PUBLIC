@@ -19,7 +19,7 @@ function Donations() {
   const [additionalInfo, setAdditionalInfo] = useState("");
   const [refererName, setRefererName] = useState("");
 
-  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
+  const baseURL = 'PRIVATE DATABASE URL'
   
   // Add a new PickRequest
   const addRequest = async (name, contactInfo, address, schedDay, schedTime, additionalInfo) => {
@@ -183,10 +183,7 @@ function Donations() {
       }
 
       emailjs.send(
-        "service_l1ujpkg",
-        "template_kbi2jps",
-        templateParams,
-        "wKq0Yi0Dc1OYySLQk"
+        "PRIVATE PARAMETERS"
       )
       .then((response) => {
         alert("Email sent successfully!");

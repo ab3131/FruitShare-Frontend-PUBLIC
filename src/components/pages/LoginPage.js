@@ -12,7 +12,7 @@ import wallpaper from '../images/FruitShare_Login_Background.png';
 
 function LoginPage() {
 
-  const baseURL = 'https://fruit-share-a392364d7985.herokuapp.com'
+  const baseURL = 'PRIVATE DATABASE URL'
 
   
   const navigate = useNavigate();
